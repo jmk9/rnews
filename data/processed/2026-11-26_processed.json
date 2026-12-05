@@ -541,59 +541,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.32639",
-    "source": "arxiv",
-    "title": "ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning",
-    "url": "http://arxiv.org/abs/2611.32639v1",
-    "summary": "ReFocus alternates between full-task reinforcement learning and targeted practice for long-horizon robotic manipulation, using a reward derived from a graph of subtasks to track progress and identify where the policy gets stuck. It then spends extra rollouts practicing segments that lead into those bottlenecks, updating the entire vision-language-action policy before returning to the full task. Compared with the π₀.₅ baseline, ReFocus raised success from 90.6% to 97.8% on LIBERO-Long, from 39.3% to 51.3% on RoboCasa365, and from 30% to 95% on the real-world BreadBaker task.",
-    "published": "2026-11-24T14:00:18+00:00",
-    "updated": "2026-11-24T14:00:18+00:00",
-    "authors": [
-      "Haoyuan Li",
-      "Wei Huang",
-      "Jiehong Lin",
-      "Shengrong Zhang",
-      "Chenzhi Liu",
-      "Shengchao Zhou",
-      "Hehe Fan",
-      "Xiaojuan Qi",
-      "Yi Yang"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32639v1",
-      "comment": "27 pages, 15 figures",
-      "first_seen": "2026-11-26",
-      "full_text": "Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/failure feedback provides little information about where policies encounter bottlenecks. Moreover, repeated full-task rollouts also leave these bottlenecks weakly analyzed and insufficiently practiced. To this end, we introduce ReFocus, a progress-guided multi-round RL framework that alternates between Global and Local RL to identify task-specific bottlenecks and allocate additional practice to them. Specifically, during Global RL, we decompose each task into a Directed Acyclic Graph (DAG) of subtasks. Then a DAG-based Progress Reward is leveraged for both policy training and bottleneck diagnosis. Based on the identified bottlenecks, ReFocus selects Adaptive Practice Windows, defining task segments from an entry stage to a target stage. It allocates additional interaction to these segments during Local RL while updating the entire policy. After that, it evaluates the policy to perform the full task for the next round of RL, forming an iteration between Global and Local RL. Experiments on LIBERO-Long and RoboCasa365 show that ReFocus achieves success rates of 97.8% and 51.3%, respectively, compared with 90.6% and 39.3% for the $π_{0.5}$ baseline. Furthermore, we evaluate a real-world adaptation on three long-horizon tasks. On BreadBaker, ReFocus achieves 95% success, compared with 30% for the $π_{0.5}$. Project page: https://refocus-robotics.github.io.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#RL",
-      "#VLA",
-      "#Manipulator"
-    ],
-    "score": 37.666,
-    "score_breakdown": {
-      "title_keyword": 12.0,
-      "abstract_keyword": 5.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 4.0,
-      "recency": 2.666243583630952,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:iit-DLSLab/sim2real-robot-identification",
     "source": "github",
     "title": "iit-DLSLab/sim2real-robot-identification",
@@ -907,7 +854,8 @@
       "license": "MIT",
       "first_seen": "2026-05-18",
       "full_text": "Collections of robotics environments geared towards benchmarking multi-task and meta reinforcement learning",
-      "summary_kind": "llm"
+      "summary_kind": "llm",
+      "thumbnail": "https://raw.githubusercontent.com/Farama-Foundation/Metaworld/main/readme-logo-grey.png"
     },
     "tags": [
       "#RL",
@@ -1343,7 +1291,7 @@
       "first_seen": "2026-08-24",
       "full_text": "SuperDex brings together a purpose-built physics engine, robotics authoring tools, and a scalable reinforcement learning interface in a unified simulation platform, with VR-based teleoperation and additional capabilities planned for future releases.",
       "summary_kind": "llm",
-      "thumbnail": "https://private-user-images.githubusercontent.com/65318034/638617740-ddac8a5f-2f72-4ca0-b555-a090513f224a.webp?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYzMzE1OTgsIm5iZiI6MTc5NjMzMTI5OCwicGF0aCI6Ii82NTMxODAzNC82Mzg2MTc3NDAtZGRhYzhhNWYtMmY3Mi00Y2EwLWI1NTUtYTA5MDUxM2YyMjRhLndlYnA_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwM1QyMDU0NThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xZTBlZjZlOGI0ZDMyNDQ3ZDQwMmI0YjJhZDlhMGUyZWUxZGZjZjM5MjU5NTJlNTM4NTc4NTg3NGI0ZGJmN2FhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZ3ZWJwIn0.gfHbjMu9JJjNDAktdJ_nvltfXsFIQQDarF4g8ILl0OA"
+      "thumbnail": "https://private-user-images.githubusercontent.com/65318034/638617740-ddac8a5f-2f72-4ca0-b555-a090513f224a.webp?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY0MzkxNTcsIm5iZiI6MTc5NjQzODg1NywicGF0aCI6Ii82NTMxODAzNC82Mzg2MTc3NDAtZGRhYzhhNWYtMmY3Mi00Y2EwLWI1NTUtYTA5MDUxM2YyMjRhLndlYnA_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjA1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwNVQwMjQ3MzdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05OGI4ODM5MzI2MDJlMjliODQ0YjA5ZGZjOGY4MTdhMzk0NTJmYzU0YzIwY2FjOTZiMmMyMWUwNmFjMzFkNjExJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZ3ZWJwIn0.DVXRJxuL2qtXS1WkFw-469cDvSRisxmALvCgfDEsHq4"
     },
     "tags": [
       "#RL",
@@ -2028,48 +1976,6 @@
     "priority": "must_read"
   },
   {
-    "id": "github:Kingzein/WeaveVLA",
-    "source": "github",
-    "title": "Kingzein/WeaveVLA",
-    "url": "https://github.com/Kingzein/WeaveVLA",
-    "summary": "WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models",
-    "published": "2026-11-23T16:35:38Z",
-    "updated": "2026-11-24T10:43:28Z",
-    "authors": [
-      "Kingzein"
-    ],
-    "extra": {
-      "stars": 13,
-      "forks": 0,
-      "language": "Python",
-      "topics": [],
-      "open_issues": 0,
-      "license": null,
-      "first_seen": "2026-11-25",
-      "full_text": "WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#VLA",
-      "#Other"
-    ],
-    "score": 28.368,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 4.0,
-      "recency": 2.6369529012251984,
-      "has_code": 6.0,
-      "github_stars_log": 5.73064017839119,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "arxiv:2611.33993",
     "source": "arxiv",
     "title": "Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation",
@@ -2514,55 +2420,6 @@
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
       "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.32642",
-    "source": "arxiv",
-    "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
-    "url": "http://arxiv.org/abs/2611.32642v1",
-    "summary": "BARE helps humanoid robots dodge incoming objects by moving the body parts at risk while keeping the whole body stable. It selects a retargeted human evasion motion based on which body part is threatened, adjusts its timing to the urgency of the collision, and uses a reinforcement learning policy to coordinate the dodge with balance. The robot demonstrated targeted evasive movements while maintaining stability in both simulation and hardware experiments.",
-    "published": "2026-11-24T14:01:29+00:00",
-    "updated": "2026-11-24T14:01:29+00:00",
-    "authors": [
-      "Zihao Li",
-      "Tong Chen",
-      "Hua Song",
-      "Zitong Ding",
-      "Zihao Xu",
-      "Ce Hao",
-      "Weibang Bai"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32642v1",
-      "comment": null,
-      "first_seen": "2026-11-26",
-      "full_text": "Dynamic obstacle avoidance is essential for safely deploying humanoid robots in real-world environments, where rapidly approaching objects require immediate evasive responses. Recent advances in reflexive evasion have focused primarily on quadrupeds, which typically rely on large-scale whole-body maneuvers. In contrast, humanoids can exploit their rich body articulation to evade through small, localized body adjustments. By moving threatened body regions without repositioning the entire body, these responses may require less execution time and less surrounding free space. However, local adjustments can alter mass distribution or support conditions, making it challenging to achieve rapid evasion while maintaining whole-body stability. To this end, we propose BARE (Body-Aware Reflexive Evasion), a humanoid reflexive evasion framework guided by human motion priors that enables rapid local evasion while maintaining whole-body stability. A risk-guided motion adapter is designed to select reference motions from a retargeted human evasive motion library based on the threatened body region and to adjust their temporal phases based on collision urgency, allowing the robot to reach evasive postures before potential contact. Conditioned on the adapted reference and link-level collision risk, a reflexive evasion policy learns through reinforcement learning to coordinate local body adjustments with whole-body stabilization. We validate BARE in simulation and real-world experiments, demonstrating its ability to perform targeted local evasion while maintaining whole-body stability.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#RL",
-      "#Humanoid"
-    ],
-    "score": 24.666,
-    "score_breakdown": {
-      "title_keyword": 6.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 4.0,
-      "recency": 2.6664196750942457,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
       "trusted_feed": 0.0,
       "demote": -0.0
     },
@@ -4500,42 +4357,6 @@
     "priority": "must_read"
   },
   {
-    "id": "news:a654db982844",
-    "source": "news",
-    "title": "삼성전자, 2027년 임원 인사 131명 승진…AI 메모리·피지컬 AI·파운드리 기술 인재 전진 배치",
-    "url": "https://www.aitimes.kr/news/articleView.html?idxno=42864",
-    "summary": "Samsung Electronics promoted 131 executives and technical specialists in its 2027 reshuffle, down from 161 the previous year. It rewarded semiconductor engineers who helped deliver record AI memory results and elevated technical leaders in physical AI, humanoid robotics, and chip foundry technology, signaling where it sees room for future growth.",
-    "published": "2026-11-24T09:36:33+00:00",
-    "updated": "2026-11-24T09:36:33+00:00",
-    "authors": [
-      "전미준 기자"
-    ],
-    "extra": {
-      "feed": "인공지능신문",
-      "first_seen": "2026-11-24",
-      "full_text": "삼성전자가 인공지능(AI) 메모리 시장에서 역대 최대 실적을 이끈 반도체 기술 인재를 중용하고, 피지컬 AI(Physical AI)와 휴머노이드, 파운드리 등 미래 성장동력 확보를 위한 차세대 기술리더를 전진 배치했다.삼성전자는 24일, 부사장 39명, 상무 78명, 펠로우(Fellow) 2명, 마스터(Master) 12명 등 총 131명을 승진시키는 2027년 정기 임원 인사를 단행했다.지난해 161명과 비교해 전체 승진 규모는 30명(18.6%) 감소했지만, AI 반도체 사업 성과에 대한 보상과 미래 기술 경쟁력 확보에 인사의",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#Humanoid"
-    ],
-    "score": 14.627,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 1.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 6.0,
-      "recency": 2.6269950498040675,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "news:9d5eb02a76c0",
     "source": "news",
     "title": "Angelini Technologies acquires stake in Oversonic Robotics to support international expansion",
@@ -4837,40 +4658,6 @@
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
       "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "news:9a6f68e13a68",
-    "source": "news",
-    "title": "Before Buying a Humanoid Robot: Five Questions Every Factory Should Ask",
-    "url": "http://www.RoboticsTomorrow.com/news/2026/11/24/before-buying-a-humanoid-robot-five-questions-every-factory-should-ask/27431",
-    "summary": "",
-    "published": "2026-11-24T12:34:28+00:00",
-    "updated": "2026-11-24T12:34:28+00:00",
-    "authors": [],
-    "extra": {
-      "feed": "Robotics Tomorrow",
-      "first_seen": "2026-11-25",
-      "full_text": "",
-      "summary_kind": "truncation"
-    },
-    "tags": [
-      "#Humanoid"
-    ],
-    "score": 13.653,
-    "score_breakdown": {
-      "title_keyword": 6.0,
-      "abstract_keyword": 0.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.6534707469766863,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
       "trusted_feed": 0.0,
       "demote": -0.0
     },
