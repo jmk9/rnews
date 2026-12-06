@@ -1218,59 +1218,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.32683",
-    "source": "arxiv",
-    "title": "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation",
-    "url": "http://arxiv.org/abs/2611.32683v1",
-    "summary": "DeCoNav-Act puts robot teams through 500 language-guided mobile manipulation tasks in a shared physics simulation, testing whether they can work in parallel and whether one robot can leave the world in a state its teammate can use. With GPT-5.6-luna, none of the tested methods completed a task or pulled off a handoff, even when started from a verified pre-handoff state. With GPT-6.1-sol, CoMoMa established the physical condition for a handoff in 26.5% of trials, but completed the handoff in only 4.1%.",
-    "published": "2026-11-24T14:24:37+00:00",
-    "updated": "2026-11-24T14:24:37+00:00",
-    "authors": [
-      "Yunzi Wu",
-      "Sunyao Zhou",
-      "Xiaotao Zhang",
-      "Yucheng Deng",
-      "Yuehao Huang",
-      "Lin Qian",
-      "Xuanrui Cui",
-      "Xinhai Li",
-      "Chenjia Bai",
-      "Hongqing Chu",
-      "Xuelong Li"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32683v1",
-      "comment": "33 pages, 6 figures, 14 tables, including appendices",
-      "first_seen": "2026-11-26",
-      "full_text": "Robot teams can split workloads or combine complementary bodies, but only if each robot leaves the shared world in a state its teammate can use. Existing multi-robot benchmarks emphasize task allocation and skill sequencing, rarely testing whether the resulting physical states are usable. To evaluate collective physical capability, we introduce DeCoNav-Act, a benchmark for language-guided multi-robot mobile manipulation in a shared physics simulation. Its 350 homogeneous and 150 heterogeneous tasks, each verified by joint reference execution, span two coordination mechanisms: parallel workloads in shared space and physical dependencies in which one robot establishes a condition for a teammate to use. Beyond team success, DeCoNav-Act measures path efficiency and handoff coverage and success, and adds a diagnostic from verified pre-handoff states. Evaluating sensor-grounded adaptations of ASPIRE and RAX and our agent CoMoMa, we find that with GPT-5.6-luna no method completes a task, at most 8.8% of dependencies are reached, and even from pre-handoff states no handoff is completed; with GPT-6.1-sol, CoMoMa establishes the condition in 26.5% of trials, but only 4.1% succeed.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32683.jpg"
-    },
-    "tags": [
-      "#Manipulator",
-      "#MobileManipulator"
-    ],
-    "score": 32.67,
-    "score_breakdown": {
-      "title_keyword": 12.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 10.0,
-      "research_interest_abstract": 4.0,
-      "recency": 2.6698621361160715,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:facebookresearch/project_superdex",
     "source": "github",
     "title": "facebookresearch/project_superdex",
@@ -1568,56 +1515,6 @@
       "has_code": 6.0,
       "github_stars_log": 15.030189774986587,
       "github_forks_log": 4.1655707406329,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.32665",
-    "source": "arxiv",
-    "title": "DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models",
-    "url": "http://arxiv.org/abs/2611.32665v1",
-    "summary": "DiffGR00T trains the GR00T N1.7 vision-language-action model to generate motions that its frozen SONIC whole-body controller can execute. A learned dynamics model lets errors from several steps of simulated execution backpropagate through SONIC and the flow-matching sampler into the VLA’s action head. Across four HumanoidArena simulation tasks, average success rose from 59.2% for the supervised baseline to 71.7% with DiffGR00T.",
-    "published": "2026-11-24T14:15:38+00:00",
-    "updated": "2026-11-24T14:15:38+00:00",
-    "authors": [
-      "Sichen Wu",
-      "Qian Sun",
-      "Mengfan Liu",
-      "Weikai Qin",
-      "Bike Zhu",
-      "Hesheng Wang"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32665v1",
-      "comment": "14 pages, 6 figures, 8 tables. Conference preprint. Corresponding author: Hesheng Wang",
-      "first_seen": "2026-11-26",
-      "full_text": "Vision-language-action (VLA) models have achieved strong results in arm-centric manipulation, yet humanoid whole-body control (WBC) requires dynamic balance and tightly coupled full-body coordination. Existing hierarchical humanoid VLAs typically decouple motion generation from physical execution, leaving tracking and balance errors unable to directly optimize the VLA generator. We propose DiffGR00T, an end-to-end differentiable training framework that couples GR00T N1.7 with SONIC, a pretrained whole-body behavior foundation model. To enable execution-aware differentiable training, we replace the non-differentiable simulator with a learned, action-conditioned world model, allowing multi-step body-execution losses to backpropagate through the frozen whole-body controller and the flow-matching sampler directly into the VLA action head. On four HumanoidArena simulation tasks, DiffGR00T improves average task success by 12.5 percentage points over the supervised base VLA (59.2% to 71.7%), demonstrating that execution-aware gradients effectively align high-level motion generation with closed-loop whole-body dynamics.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32665.jpg"
-    },
-    "tags": [
-      "#RL",
-      "#VLA",
-      "#Manipulator",
-      "#Humanoid"
-    ],
-    "score": 30.669,
-    "score_breakdown": {
-      "title_keyword": 6.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 10.0,
-      "research_interest_abstract": 8.0,
-      "recency": 2.6685253304265872,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
       "real_robot": 0.0,
       "trusted_feed": 0.0,
       "demote": -0.0
@@ -2675,55 +2572,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.32803",
-    "source": "arxiv",
-    "title": "MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation",
-    "url": "http://arxiv.org/abs/2611.32803v1",
-    "summary": "MRBench tests whether multi-robot agents can tell which robots a manipulation task actually needs, using eight tasks with different reach and concurrency constraints and five configurations per task that vary the resources needed while keeping the goal fixed. Existing agents coordinate well with reference teams but struggle when robot embodiments change or passive objects can replace robotic support. MRScissors matches task requirements to measured physical capabilities and uses constrained search to find the smallest feasible team, reaching 85.4% and 91.2% selection accuracy across two model backbones and beating the strongest baselines by 10.4 and 9.5 percentage points, respectively.",
-    "published": "2026-11-24T15:25:53+00:00",
-    "updated": "2026-11-24T15:25:53+00:00",
-    "authors": [
-      "Yanzhe Chen",
-      "Zhijun Cao",
-      "Ruihe An",
-      "Chang Gong",
-      "Mike Zheng Shou"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.MA"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32803v1",
-      "comment": "Project website: https://showlab.github.io/MRBench/",
-      "first_seen": "2026-11-26",
-      "full_text": "Recent advances in multi-robot manipulation have shown how robots can collaborate to accomplish complex tasks. However, successful coordination does not reveal which robots are actually needed. The same task may require different teams as robot capabilities change, resources become unavailable, or objects replace robotic support. We argue that reliable multi-robot manipulation requires physical necessity reasoning: understanding what a task demands, which resources can fulfill those demands, and which are truly necessary. We introduce MRBench, a benchmark for physical necessity reasoning in heterogeneous multi-robot manipulation. It comprises eight tasks with distinct concurrency and reach constraints, each evaluated under five configurations that change the required resources while preserving the task goal. Our evaluation reveals that existing coordination agents perform well with reference teams but struggle when robot embodiments change or passive objects can replace robotic support. To address this gap, we propose MRScissors, which separates task requirements from measured physical capabilities and identifies minimal feasible teams through constrained search. Across two model backbones, MRScissors achieves 85.4% and 91.2% team-selection accuracy, outperforming the strongest baselines by 10.4 and 9.5 points, respectively. Together, these findings expose a critical gap between coordinating robots and understanding their physical necessity.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32803.jpg"
-    },
-    "tags": [
-      "#RL",
-      "#Manipulator"
-    ],
-    "score": 22.679,
-    "score_breakdown": {
-      "title_keyword": 9.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.6789792005505952,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:martin-sedlacek/REALM",
     "source": "github",
     "title": "martin-sedlacek/REALM",
@@ -2856,58 +2704,6 @@
       "research_interest_title": 5.0,
       "research_interest_abstract": 4.0,
       "recency": 2.808956885753968,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.32654",
-    "source": "arxiv",
-    "title": "DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation",
-    "url": "http://arxiv.org/abs/2611.32654v1",
-    "summary": "DexWAC trains a dexterous manipulation policy, a world model, and a critic together so they can share features that capture both how actions change the scene and whether those changes advance the task. The world model predicts the visual state, robot state, reward, and continuation at the end of each action chunk, giving the policy imagined rollouts to learn from without generating intermediate video frames. DexWAC outperformed pretrained vision-language-action and world-action models in simulation and averaged 75% success across two real-world tasks, compared with 45% for π₀.₅.",
-    "published": "2026-11-24T14:09:49+00:00",
-    "updated": "2026-11-24T14:09:49+00:00",
-    "authors": [
-      "Hongjia Liu",
-      "Dacheng Zhou",
-      "Minghao Fu",
-      "Chuanjun Guo",
-      "Tianze Wang",
-      "Qingtao Liu",
-      "He Wang",
-      "Li Yi"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32654v1",
-      "comment": null,
-      "first_seen": "2026-11-26",
-      "full_text": "Robot demonstrations provide more than actions to imitate: they reveal how actions change the world and how those changes contribute to task success. Recent world-action models (WAMs) extend vision-language-action (VLA) models with the first signal by jointly predicting actions and future observations, yet this predictive ability serves only as an auxiliary loss for policy learning. Meanwhile, most policy improvement methods learn dynamics and values in separate models, increasing training overhead and limiting representation sharing between these complementary objectives. We introduce DexWAC, a unified world-actor-critic model that jointly learns an actor, an action-conditioned world model, and a bootstrapped critic in a single robot pretraining stage. Our key insight is that visual prediction encourages control-relevant features, while value supervision promotes task-relevant representations; together, they shape a representation suited to policy learning. Built on an image-editing backbone, DexWAC predicts, for each action chunk, the visual latent and proprioception at its endpoint together with its reward and continuation, so the world model alone efficiently yields complete imagined transitions without generating intermediate video frames. After adapting the world model and critic on real rollouts, we improve the pretrained actor through either PPO on imagined rollouts or critic-guided best-of-$N$ selection. DexWAC surpasses the large-scale pretrained VLA and WAM baselines in simulation and achieves 75% average success on two real-world tasks, compared with 45% for $π_{0.5}$. Its world model is more accurate and faster than video-based baselines, and ablations confirm that learning dynamics and value together improves the policy.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32654.jpg"
-    },
-    "tags": [
-      "#RL",
-      "#VLA",
-      "#Manipulator"
-    ],
-    "score": 21.668,
-    "score_breakdown": {
-      "title_keyword": 6.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 6.0,
-      "recency": 2.6676597548313494,
       "has_code": 0.0,
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
@@ -4094,107 +3890,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.32813",
-    "source": "arxiv",
-    "title": "Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning",
-    "url": "http://arxiv.org/abs/2611.32813v1",
-    "summary": "Atomic Policy uses a vision-language model to infer the scene state and task goal, then a PDDL planner to turn them into a sequence of learned manipulation skills. It steers each skill with language, visual pointing, or both, and checks the outcome before advancing or replanning. In simulation and on a real robot, this feedback helped robots follow long-horizon tasks and recover when execution went off plan.",
-    "published": "2026-11-24T15:32:27+00:00",
-    "updated": "2026-11-24T15:32:27+00:00",
-    "authors": [
-      "Kaidi Zhang",
-      "Pengyuan Guo",
-      "Zhengtong Xu",
-      "Caiyi Zhang",
-      "Huayi Gou",
-      "Guanlin Huang",
-      "Aaron Lim",
-      "Anas Rafei",
-      "Yu She"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32813v1",
-      "comment": null,
-      "first_seen": "2026-11-26",
-      "full_text": "Long-horizon manipulation requires robots to translate task intent into physical interactions as the scene changes. Vision-language models (VLMs) offer semantic and spatial reasoning, while visuomotor policies provide fine-grained control. Yet ambiguous goals and dependencies between actions make their integration challenging. We introduce Atomic Policy, a framework that composes learned manipulation skills through grounded steering and execution feedback. A VLM estimates the symbolic state and goal, and a PDDL solver constructs a skill plan. An agentic harness steers each skill through language, visual pointing, or both, and verifies its outcome to guide phase transitions and replanning. A common phase-level interface supports specialized policies and generalist action models. Experiments in simulation and on a real robot show how Atomic Policy improves task following and supports recovery in complex, long-horizon manipulation. Project page: https://aaronzkd.github.io/atomic-policy/",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32813.jpg"
-    },
-    "tags": [
-      "#RL",
-      "#Manipulator"
-    ],
-    "score": 16.68,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.6799563832242064,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.32786",
-    "source": "arxiv",
-    "title": "Simulator-as-Proxy World Model for Robot Manipulation",
-    "url": "http://arxiv.org/abs/2611.32786v1",
-    "summary": "SimPWM reconstructs a 3D proxy of the robot and nearby objects from the first camera frame, then uses a rule-based simulator to advance the scene under robot actions and a video model to render it. On DROID episodes from unseen setups, all three tested video models followed the simulated arm, and adding objects to the proxy cut missed pickups from 54% to 38%. When the simulator held rigid objects fixed while the arm moved as recorded, the fraction of videos showing a lift fell from 42% to 10% for MiniMax-H3 but only from 57% to 49% for LTX-2.3, suggesting that LTX-2.3 often inferred the pickup from arm motion.",
-    "published": "2026-11-24T15:14:07+00:00",
-    "updated": "2026-11-24T15:14:07+00:00",
-    "authors": [
-      "Tingting Liao",
-      "Mingjia Huo",
-      "Hao Li",
-      "Zhengzhong Liu",
-      "Eric P. Xing",
-      "Guangyi Liu"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32786v1",
-      "comment": "27 pages. Project page: https://sim-pwm.pages.dev Code: https://github.com/TingtingLiao/SimPWM",
-      "first_seen": "2026-11-26",
-      "full_text": "Video world models for robots are increasingly conditioned on a simulated or rendered proxy of the scene, on the assumption that the video will show what the proxy shows. Testing this assumption requires a proxy whose state is explicit and can be perturbed. We present SimPWM (Simulator-as-Proxy World Model): given a calibrated camera, it represents, from the first frame alone, the robot by its 3D model and the objects the gripper may touch as 3D points; a rule-based simulator with no trained parameters moves them under the actions, and a video model renders the result. SimPWM returns the realistic video together with the simulated state. We then freeze the simulated objects while the arm moves as recorded and check whether the video still shows the object lifted. On DROID episodes from unseen setups, the answer differs for the arm and for the objects. With each of three base video models, the arm follows the proxy (robot IoU 0.75-0.78, against at most 0.69 for end-to-end models); rendering the robot alone already gives this. What the simulated objects add is the object state: against a robot-only proxy, they cut missed pick-ups from 54% to 38%, and the video follows them only with some base models: on rigid objects, freezing them lowers the lift rate of MiniMax-H3, fine-tuned on episodes whose simulation agrees with the real video, from 42% to 10%, but that of LTX-2.3, trained on the same episodes, only from 57% to 49%, as if it inferred the grasp from the arm motion; more than half of the remaining lifts of MiniMax-H3 are of cloth and rope, which the simulator carries rigidly. With any base model, the simulated state records what the simulation did; under perturbed actions, a video that disagrees with it reveals that the video ignores the simulated state.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32786.jpg"
-    },
-    "tags": [
-      "#RL",
-      "#Manipulator"
-    ],
-    "score": 16.677,
-    "score_breakdown": {
-      "title_keyword": 6.0,
-      "abstract_keyword": 1.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.6772282080381946,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "news:d735a6785cc0",
     "source": "news",
     "title": "[기획특집 ②] 중국, 피지컬 AI 핵심 기술로 '삼지일체' 제시…로봇 생산성 평가할 'Worken' 주목",
@@ -4315,42 +4010,6 @@
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
       "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "news:357b2810678c",
-    "source": "news",
-    "title": "과기정통부, 5년간 535억원 투입해 국가대표 휴머노이드 육성 추진",
-    "url": "https://www.irobotnews.com/news/articleView.html?idxno=49771",
-    "summary": "South Korea’s Ministry of Science and ICT plans to invest 53.5 billion won over five years to identify and develop a flagship humanoid robot platform. The program will fund technical upgrades and real-world trials and support deployment and commercialization, with the aim of building a domestic humanoid robotics industry that can compete globally.",
-    "published": "2026-11-24T16:25:30+00:00",
-    "updated": "2026-11-24T16:25:30+00:00",
-    "authors": [
-      "조규남 전문기자"
-    ],
-    "extra": {
-      "feed": "로봇신문 (irobotnews)",
-      "first_seen": "2026-11-25",
-      "full_text": "과학기술정보통신부(과기정통부)가 내년부터 5년간 총 535억원을 투입해 우리나라를 대표하는 휴머노이드 로봇 플랫폼을 발굴하고, 기술 고도화와 실증·보급, 사업화까지 연계하는 대규모 휴머노이드 육성 사업을 추진한다.단순히 우수한 성능을 갖춘 로봇을 선발하는 일회성 경진대회에서 벗어나 휴머노이드 로봇을 국가 전략자산으로 확보하고, 글로벌 시장에서 경쟁할 수 있는 기업과 산업 생태계를 육성하겠다는 구상이다.과학기술정보통신부와 한국로봇학회, 한국연구재단, 국가과학기술연구회는 24일 오전 서울 스페이스쉐어 서울역3센터에서 산학연 로봇 연구자",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#Humanoid"
-    ],
-    "score": 14.688,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.68785070484375,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
       "trusted_feed": 0.0,
       "demote": -0.0
     },
@@ -4756,100 +4415,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.32858",
-    "source": "arxiv",
-    "title": "What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions",
-    "url": "http://arxiv.org/abs/2611.32858v1",
-    "summary": "Movement Prototype Quantization (MPQ) wraps a trained robot policy without retraining, snapping each predicted action chunk to the nearest demonstrated motion and nudging it back toward the prediction within a fixed bound. The wrapper preserved closed-loop performance across six architectures, including a 7B vision-language-action model, giving the authors a baseline for isolating where skill selectors lose performance. On LIBERO-90, skill choice cost at most 2 percentage points under the reference policy’s placement and correction, while the selectors’ own placement and correction accounted for nearly all of the remaining gap, up to 12 points.",
-    "published": "2026-11-24T15:58:53+00:00",
-    "updated": "2026-11-24T15:58:53+00:00",
-    "authors": [
-      "Maximilian Xiling Li",
-      "Nils Blank",
-      "Paul Mattes",
-      "Pankhuri Vanjani",
-      "Rudolf Lioutikov"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32858v1",
-      "comment": "27 pages, 7 figures, 18 tables. Project page: https://intuitive-robots.github.io/mpq",
-      "first_seen": "2026-11-26",
-      "full_text": "Discrete skill policies execute motions drawn from a finite vocabulary. In most current methods, this vocabulary is a latent codebook learned jointly with a selector and a decoder. When such a policy fails in closed loop, the failure cannot be traced to the vocabulary, to the choice of skill or to its execution. We present Movement Prototype Quantization (MPQ), which places a library of demonstrated motions after a trained policy instead of inside it. MPQ replaces each predicted action chunk with its nearest library element, corrects that element toward the prediction within a bound, and trains no parameters. Across six architectures, including a 7B vision-language-action model, the wrapped policy is statistically equivalent to the original. A reference policy executed through the library is therefore a baseline for any selector over the same library. Substituting a selector's components one at a time attributes its shortfall to them. On LIBERO-90, with selectors on three backbones, quantization costs nothing and the choice of skill costs at most 2 points under the reference's placement and correction. The selectors' own placement and correction account for nearly all of the remaining gap, up to 12 points. Offline reconstruction predicts none of these differences and misjudges library size, design and transfer across benchmark suites. Project page: https://intuitive-robots.github.io/mpq.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32858.jpg"
-    },
-    "tags": [
-      "#VLA",
-      "#Other"
-    ],
-    "score": 12.684,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.683889915109127,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.32718",
-    "source": "arxiv",
-    "title": "Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation",
-    "url": "http://arxiv.org/abs/2611.32718v1",
-    "summary": "An attention-free ResNet-34 U-Net distilled from Depth Anything V2-Large turns a single camera into a depth sensor for a ground robot, running at 27.1 FPS on a Raspberry Pi 5 with a Hailo-8L accelerator. The student preserves its floating-point predictions after int8 quantization, while direct quantization of the teacher loses parts of the scene because many small attention weights round away. The robot estimates obstacle distances from where they meet the ground and reaches its goal without contact in about 8 of 10 scenes in hardware-in-the-loop tests in a reconstructed yard.",
-    "published": "2026-11-24T14:39:05+00:00",
-    "updated": "2026-11-24T14:39:05+00:00",
-    "authors": [
-      "Itai Mizlish",
-      "Boaz Ben-Moshe"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.32718v1",
-      "comment": "13 pages, 14 figures, 5 tables. Code, models and data: https://github.com/itaim18/DANIEL",
-      "first_seen": "2026-11-26",
-      "full_text": "A small ground robot can carry one camera and a few watts of compute, but the depth foundation models that could turn that camera into a range sensor are vision transformers sized for GPUs. We bring one to a Raspberry Pi 5 with the Hailo-8L, an accelerator that runs every layer in integer arithmetic, attention included. Quantised for it, Depth Anything V2 loses large parts of the scene, and we measure why: at 449 tokens, 91% of softmax weights fall below one int8 step while carrying 17-33% of the attention mass. Our answer is to distil, not quantise. An attention-free ResNet-34 U-Net student of Depth Anything V2-Large (24.5M parameters) runs at 27.1 FPS on the chip, its int8 output matches its float twin (Pearson 0.99993), and on held-out scenes of its simulated yard it is the most accurate depth network on the chip (AbsRel 0.269 against 0.354-0.530). On 1,000 stereo-verified points of a real outdoor drive it is not resolvably different from the vendor's Depth Anything V2-Small build, while running faster (27.1 vs 21.6 FPS). Ranging obstacles by where they meet the floor needs only the camera height, so mapping, hybrid-A* planning and SLAM run on the Pi's own CPU. In real-time hardware-in-the-loop tests in a Gaussian-splat reconstruction of a real yard, the stack reaches the goal without contact in 7.9$\\pm$1.1 of 10 scenes, against 9.2$\\pm$0.4 with exact obstacles, and in 7.7$\\pm$0.7 on its own pose with simulated wheel odometry (ten seeds each; 8.2$\\pm$0.4 with the real Pi and Hailo-8L in the loop, five seeds). The source code, pre-trained models and data are available at https://github.com/itaim18/DANIEL.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32718.jpg"
-    },
-    "tags": [
-      "#VLA",
-      "#Other"
-    ],
-    "score": 12.672,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 1.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.6720149140327383,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "news:e56f760381c1",
     "source": "news",
     "title": "CLOBOT Unveils Boston Dynamics Spot Live Demo Room in South Korea, Expands Industrial Robotics Business",
@@ -5160,54 +4725,6 @@
       "research_interest_title": 0.0,
       "research_interest_abstract": 0.0,
       "recency": 2.8337212720982143,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
-    "id": "arxiv:2611.32780",
-    "source": "arxiv",
-    "title": "C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems",
-    "url": "http://arxiv.org/abs/2611.32780v1",
-    "summary": "Multimodal LLM recommenders can give disproportionate weight to signals that survive compression and agree across modalities, even when those mechanisms are expected to improve robustness. C3H demonstrates the ranking bias at inference time, with experiments showing that a target item can gain substantially more exposure while overall recommendation utility is maintained.",
-    "published": "2026-11-24T15:10:20+00:00",
-    "updated": "2026-11-24T15:10:20+00:00",
-    "authors": [
-      "Guowei Guan",
-      "Yurong Hao",
-      "Jiaming Zhang",
-      "Fuyao Zhang",
-      "Wei Yang Bryan Lim"
-    ],
-    "extra": {
-      "categories": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "primary_category": "cs.CR",
-      "pdf_url": "https://arxiv.org/pdf/2611.32780v1",
-      "comment": "Accepted at NeurIPS 2026",
-      "first_seen": "2026-11-26",
-      "full_text": "Multimodal large language models (MLLMs) are transforming recommender systems into content-aware decision systems. In these systems, multimodal compression and cross-modal fusion are often viewed as robustness-enhancing mechanisms against content manipulation, as compression can filter noisy signals and cross-modal consensus can suppress inconsistent anomalies. We challenge this assumption by showing that the same process can expose a compression-to-consensus (C2C) bias in ranking decisions. Signals that remain salient after compression and receive consistent support across modalities can gain disproportionate influence in candidate comparison, offering an exploitable direction for content manipulation. In this paper, we introduce C3H, a novel inference-time attack that exploits this vulnerability. Rather than relying on noisy perturbations or training-time poisoning, C3H promotes a target item by tailoring its multimodal content to align with the decision criteria implicitly expressed by the recommender. Extensive experiments demonstrate that C3H substantially increases target-item exposure while maintaining overall recommendation utility. Code is available at https://github.com/GuoweiGuan666/C3H.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2611.32780.jpg"
-    },
-    "tags": [
-      "#RL",
-      "#Manipulator"
-    ],
-    "score": 9.677,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 1.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.676665207981151,
       "has_code": 6.0,
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
