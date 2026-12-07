@@ -470,7 +470,8 @@
       "license": "Apache-2.0",
       "first_seen": "2026-05-18",
       "full_text": "Isaac Lab API, powered by MuJoCo-Warp, for RL and robotics research",
-      "summary_kind": "llm"
+      "summary_kind": "llm",
+      "thumbnail": "https://raw.githubusercontent.com/mujocolab/mjlab/main/docs/source/_static/mjlab-banner.jpg"
     },
     "tags": [
       "#RL",
@@ -3275,52 +3276,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.33828",
-    "source": "arxiv",
-    "title": "Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid",
-    "url": "http://arxiv.org/abs/2611.33828v1",
-    "summary": "A single reinforcement-learning policy coordinates a humanoid’s steps, balance, and manipulation to move a heavy box through alternating pivots. During training, the gait phase advances with the box’s displacement, while the version deployed on the robot follows a periodic clock without directly sensing the box. The humanoid moved the box forward more than a meter in all five trials, each of which ended when the robot reached its base-tilt safety limit.",
-    "published": "2026-11-25T05:59:20+00:00",
-    "updated": "2026-11-25T05:59:20+00:00",
-    "authors": [
-      "Rikuto Hidaka",
-      "Tsung-Yuan Chen",
-      "Kento Kawaharazuka"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33828v1",
-      "comment": "Accepted to IEEE-RAS Humanoids 2026. 8 pages, 7 figures, 3 tables. Project page: https://uni963.github.io/pivot-walking/ Video: https://youtu.be/8lKDYrlzyZ4",
-      "first_seen": "2026-11-26",
-      "full_text": "Through pivot walking, humans can transport objects that are too heavy to lift. Previous humanoid studies have relied on planned sequences in which object manipulation and stepping are executed separately and the object is brought to rest between successive rotations. However, few studies have developed a single learned controller for humanoid pivot walking. In this paper, we propose a single reinforcement-learning policy that jointly coordinates stepping, balance control, and object manipulation. The policy is trained using rewards that promote alternating pivot motions and a phase reference that progresses according to the displacement of the object. In simulation, we confirmed that the humanoid can pivot a box. For deployment, we fine-tuned the policy into an object-blind version that follows a periodic clock instead of the progress reference. On the real robot, the deployed policy transported the box forward by more than 1 m in all five trials; each trial ended at a base-tilt safety stop. These results demonstrate that coordinated humanoid pivot walking can be learned with reinforcement learning and transferred to a physical humanoid robot without direct object-state sensing.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#RL",
-      "#Manipulator",
-      "#Humanoid"
-    ],
-    "score": 20.96,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 4.0,
-      "recency": 1.9601451044568454,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:tanvirnwu/SUREFlow_IROS_2026",
     "source": "github",
     "title": "tanvirnwu/SUREFlow_IROS_2026",
@@ -4142,49 +4097,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.33880",
-    "source": "arxiv",
-    "title": "Integration of Vision-Language-Action Control for Autonomous Forklift Unloading with Limited Real-World Data",
-    "url": "http://arxiv.org/abs/2611.33880v1",
-    "summary": "A vision–language–action model pretrained mainly on robotic manipulator data was adapted to autonomous forklift unloading, generating control actions from visual observations and language prompts. Using 9.38 hours of simulated forklift data and just 48 minutes of real-world demonstrations, the system showed it could complete the unloading task in an evaluation spanning 72 real-world trials across four model variants.",
-    "published": "2026-11-25T06:58:46+00:00",
-    "updated": "2026-11-25T06:58:46+00:00",
-    "authors": [
-      "Koshi Oishi",
-      "Seigo Ito"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33880v1",
-      "comment": "accepted SII2027",
-      "first_seen": "2026-11-26",
-      "full_text": "Forklifts play a critical role in warehousing and distribution, but existing automation systems remain limited in handling complex tasks that require sequential decision-making. Recently, vision--language--action (VLA) models have emerged as a promising approach for multi-step decision-making by directly generating control actions from visual observations and language prompts. Although VLA-based control has been extensively researched for manipulators, to the best of our knowledge, its application to forklifts remains unexplored. Therefore, this study demonstrates the integration of VLA control for an autonomous forklift unloading task with limited real-world data. Moreover, training VLA models typically requires large-scale datasets. As there is currently no public dataset for forklift operations, we use a VLA model pretrained primarily on robotic manipulator data and construct a training dataset via simulation, which can be scaled up at low cost. We then adapt the pretrained VLA model to forklift control using 9.38 h of simulation data and 0.8 h of real-world demonstrations, with the latter accounting for approximately 8% of the collected forklift data by duration. The integrated system was validated through 72 real-world trials across four model variants. The results show that the proposed system can accomplish an unloading task even with limited real-world data.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#VLA",
-      "#Manipulator"
-    ],
-    "score": 17.969,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 3.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 2.0,
-      "recency": 1.9689893507688492,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "news:9d9215975682",
     "source": "news",
     "title": "The ‘Iron’ age: XPeng prepares for mass production of its humanoid robot",
@@ -4531,53 +4443,6 @@
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
       "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.33816",
-    "source": "arxiv",
-    "title": "$\\widetilde{\\varepsilon}$: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?",
-    "url": "http://arxiv.org/abs/2611.33816v1",
-    "summary": "In diffusion-based vision-language-action models, the initial noise consistently biases predicted robot motions in a direction that closely tracks the noise’s mean across time. The authors train the model to predict the same actions from a noise sample and its negation, then subtract the temporal mean from the initial noise at inference. This reduces action deviations and improves task performance in simulation, while raising π₀.₅’s average success rate on real-robot tasks from 40% to 68%.",
-    "published": "2026-11-25T05:46:45+00:00",
-    "updated": "2026-11-25T05:46:45+00:00",
-    "authors": [
-      "Junmyeong Lee",
-      "Dongmin Shin",
-      "Wooseok Jeon",
-      "JunGyu Lee",
-      "Seunghyun Shin",
-      "Hae-Gon Jeon"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33816v1",
-      "comment": "Project page: https://june65.github.io/Epsilon-Tilde",
-      "first_seen": "2026-11-26",
-      "full_text": "Vision-language-action models (VLAs) have widely adopted diffusion-based action generation for continuous robot motions, enabling fine-grained control across diverse tasks. However, recent studies have shown that their performance is highly sensitive to initial noise, with resulting action errors that make recovery difficult during execution. Existing approaches search for favorable noise initializations to improve performance, yet the action expert itself remains sensitive to noise. In this work, we reveal that initial noise induces a consistent directional bias in action space that closely aligns with the noise's temporal mean. We thus introduce a simple yet effective framework that improves robustness to initial noise through interventions during both training and inference. During training, we enforce consistent action predictions from antithetic noise pairs $(ε, -ε)$ and, at inference, remove the noise's temporal mean. Our method substantially reduces action deviation and improves task performance across simulation benchmarks. In real-robot experiments, our method increases the average task success rate of $π_{0.5}$ from 40% to 68%, with more stable and consistent execution.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#VLA",
-      "#Other"
-    ],
-    "score": 16.958,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 3.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 4.0,
-      "recency": 1.9582725844742064,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
       "trusted_feed": 0.0,
       "demote": -0.0
     },
@@ -6216,44 +6081,6 @@
       "github_forks_log": 0.0,
       "real_robot": 0.0,
       "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
-    "id": "news:6bd0f866d9b0",
-    "source": "news",
-    "title": "It’s time to think bigger!",
-    "url": "https://www.youtube.com/shorts/fS8Itw4yM4g",
-    "summary": "LimX Dynamics announced LimX Day 2026 for November 30 in Shenzhen. The announcement tags the event as embodied AI and gives no details about the program or planned demos.",
-    "published": "2026-11-25T03:00:26+00:00",
-    "updated": "2026-11-25T03:00:26+00:00",
-    "authors": [
-      "LimX Dynamics"
-    ],
-    "extra": {
-      "feed": "LimX Dynamics (YouTube)",
-      "trusted": true,
-      "thumbnail": "https://i3.ytimg.com/vi/fS8Itw4yM4g/hqdefault.jpg",
-      "first_seen": "2026-11-25",
-      "full_text": "LIMX DAY 2026 See you in Shenzhen on 30 November. 👋 #LimXDynamics #LIMXDAY2026 #EmbodiedAI",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 6.934,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 0.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 1.9335230611011904,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 5.0,
       "demote": -0.0
     },
     "priority": "save_for_later"

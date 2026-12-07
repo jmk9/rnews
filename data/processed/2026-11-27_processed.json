@@ -691,59 +691,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.33635",
-    "source": "arxiv",
-    "title": "FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models",
-    "url": "http://arxiv.org/abs/2611.33635v1",
-    "summary": "FreshVLA learns continuous latent actions from videos without action labels, using a high-pass prior to focus on moving regions and frequency regularization to separate slow task progress from fine-grained execution. It trains a vision-language-action policy by jointly modeling the learned latents and robot actions with flow matching. FreshVLA reaches 98.0% success on LIBERO-Long and 80.4% on zero-shot LIBERO-PLUS, and improves average real-world success by a reported 7.5% over π₀.₅.",
-    "published": "2026-11-25T02:03:41+00:00",
-    "updated": "2026-11-25T02:03:41+00:00",
-    "authors": [
-      "Jiaming Liang",
-      "Yifeng Zhan",
-      "Rongyi He",
-      "Mu Li",
-      "Jiaqi Fan",
-      "Zhiyuan Zhang",
-      "Qiwei Liang",
-      "Zhengjie Zhang",
-      "Boyang Cai",
-      "Ningyuan Zhang",
-      "Xingjian Jing",
-      "Qiang Nie"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33635v1",
-      "comment": "20 pages",
-      "first_seen": "2026-11-26",
-      "full_text": "Learning reusable latent actions from action-free videos offers an effective route to improving Vision-Language-Action (VLA) policies. However, reconstruction-oriented latent actions do not necessarily benefit policy learning: as they may encode task-irrelevant static appearance with scene identity, or entangle slowly varying task progress with fine-grained execution dynamics in limited discrete code. We propose FreshVLA, a VLA framework built on a frequency-guided, dynamics-sensitive learning paradigm for acquiring temporally hierarchical continuous latent actions. FreshVLA uses a high-pass prior to guide visual transition encoding toward dynamical regions, thereby reducing reliance on static appearance cues. It further organizes latent actions into coarse-grained task progress and fine-grained execution dynamics through cross-timescale sampling and frequency-domain regularization, enhancing their capacity to represent long-horizon behaviors. During policy training, we freeze the pretrained latent action encoder and transfer its representations to robot control through joint flow-matching of latent and robot actions. FreshVLA achieves 98.2% average success on LIBERO and 98.0% on LIBERO-Long, exceeding GR00T-N1.6 on the latter by 3.6%. It also reaches an average sequence length of 4.52 on CALVIN and strong overall success rate of 80.4% in the zero-shot LIBERO-PLUS evaluation. Furthermore, FreshVLA exhibits greater robustness to visual perturbations and a more distinct division of roles between two branches in modeling low- and high-frequency motion, respectively. In 35-step action regression, it achieves a 51.3-percentage-point higher relative error reduction than its hierarchical discrete counterpart. Real-world experiments demonstrate that FreshVLA improves the average success rate over $π_{0.5}$ by 7.5%. The FreshVLA project page is available at https://freshvla.github.io/.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#VLA",
-      "#Other"
-    ],
-    "score": 35.559,
-    "score_breakdown": {
-      "title_keyword": 6.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 10.0,
-      "research_interest_abstract": 4.0,
-      "recency": 2.5586146225173607,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:ImChong/Robotics_Notebooks",
     "source": "github",
     "title": "ImChong/Robotics_Notebooks",
@@ -2982,52 +2929,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.33828",
-    "source": "arxiv",
-    "title": "Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid",
-    "url": "http://arxiv.org/abs/2611.33828v1",
-    "summary": "A single reinforcement-learning policy coordinates a humanoid’s steps, balance, and manipulation to move a heavy box through alternating pivots. During training, the gait phase advances with the box’s displacement, while the version deployed on the robot follows a periodic clock without directly sensing the box. The humanoid moved the box forward more than a meter in all five trials, each of which ended when the robot reached its base-tilt safety limit.",
-    "published": "2026-11-25T05:59:20+00:00",
-    "updated": "2026-11-25T05:59:20+00:00",
-    "authors": [
-      "Rikuto Hidaka",
-      "Tsung-Yuan Chen",
-      "Kento Kawaharazuka"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33828v1",
-      "comment": "Accepted to IEEE-RAS Humanoids 2026. 8 pages, 7 figures, 3 tables. Project page: https://uni963.github.io/pivot-walking/ Video: https://youtu.be/8lKDYrlzyZ4",
-      "first_seen": "2026-11-26",
-      "full_text": "Through pivot walking, humans can transport objects that are too heavy to lift. Previous humanoid studies have relied on planned sequences in which object manipulation and stepping are executed separately and the object is brought to rest between successive rotations. However, few studies have developed a single learned controller for humanoid pivot walking. In this paper, we propose a single reinforcement-learning policy that jointly coordinates stepping, balance control, and object manipulation. The policy is trained using rewards that promote alternating pivot motions and a phase reference that progresses according to the displacement of the object. In simulation, we confirmed that the humanoid can pivot a box. For deployment, we fine-tuned the policy into an object-blind version that follows a periodic clock instead of the progress reference. On the real robot, the deployed policy transported the box forward by more than 1 m in all five trials; each trial ended at a base-tilt safety stop. These results demonstrate that coordinated humanoid pivot walking can be learned with reinforcement learning and transferred to a physical humanoid robot without direct object-state sensing.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#RL",
-      "#Manipulator",
-      "#Humanoid"
-    ],
-    "score": 21.594,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 4.0,
-      "recency": 2.593681589486607,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "news:04d128fd76c8",
     "source": "news",
     "title": "美 뉴저지공대, 3D 프린터로 제작하는 저비용 휴머노이드 로봇 손 개발",
@@ -3706,49 +3607,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.33880",
-    "source": "arxiv",
-    "title": "Integration of Vision-Language-Action Control for Autonomous Forklift Unloading with Limited Real-World Data",
-    "url": "http://arxiv.org/abs/2611.33880v1",
-    "summary": "A vision–language–action model pretrained mainly on robotic manipulator data was adapted to autonomous forklift unloading, generating control actions from visual observations and language prompts. Using 9.38 hours of simulated forklift data and just 48 minutes of real-world demonstrations, the system showed it could complete the unloading task in an evaluation spanning 72 real-world trials across four model variants.",
-    "published": "2026-11-25T06:58:46+00:00",
-    "updated": "2026-11-25T06:58:46+00:00",
-    "authors": [
-      "Koshi Oishi",
-      "Seigo Ito"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33880v1",
-      "comment": "accepted SII2027",
-      "first_seen": "2026-11-26",
-      "full_text": "Forklifts play a critical role in warehousing and distribution, but existing automation systems remain limited in handling complex tasks that require sequential decision-making. Recently, vision--language--action (VLA) models have emerged as a promising approach for multi-step decision-making by directly generating control actions from visual observations and language prompts. Although VLA-based control has been extensively researched for manipulators, to the best of our knowledge, its application to forklifts remains unexplored. Therefore, this study demonstrates the integration of VLA control for an autonomous forklift unloading task with limited real-world data. Moreover, training VLA models typically requires large-scale datasets. As there is currently no public dataset for forklift operations, we use a VLA model pretrained primarily on robotic manipulator data and construct a training dataset via simulation, which can be scaled up at low cost. We then adapt the pretrained VLA model to forklift control using 9.38 h of simulation data and 0.8 h of real-world demonstrations, with the latter accounting for approximately 8% of the collected forklift data by duration. The integrated system was validated through 72 real-world trials across four model variants. The results show that the proposed system can accomplish an unloading task even with limited real-world data.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#VLA",
-      "#Manipulator"
-    ],
-    "score": 18.603,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 3.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.6025258358184526,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:jgillick/genesis-forge",
     "source": "github",
     "title": "jgillick/genesis-forge",
@@ -4027,53 +3885,6 @@
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
       "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.33816",
-    "source": "arxiv",
-    "title": "$\\widetilde{\\varepsilon}$: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?",
-    "url": "http://arxiv.org/abs/2611.33816v1",
-    "summary": "In diffusion-based vision-language-action models, the initial noise consistently biases predicted robot motions in a direction that closely tracks the noise’s mean across time. The authors train the model to predict the same actions from a noise sample and its negation, then subtract the temporal mean from the initial noise at inference. This reduces action deviations and improves task performance in simulation, while raising π₀.₅’s average success rate on real-robot tasks from 40% to 68%.",
-    "published": "2026-11-25T05:46:45+00:00",
-    "updated": "2026-11-25T05:46:45+00:00",
-    "authors": [
-      "Junmyeong Lee",
-      "Dongmin Shin",
-      "Wooseok Jeon",
-      "JunGyu Lee",
-      "Seunghyun Shin",
-      "Hae-Gon Jeon"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33816v1",
-      "comment": "Project page: https://june65.github.io/Epsilon-Tilde",
-      "first_seen": "2026-11-26",
-      "full_text": "Vision-language-action models (VLAs) have widely adopted diffusion-based action generation for continuous robot motions, enabling fine-grained control across diverse tasks. However, recent studies have shown that their performance is highly sensitive to initial noise, with resulting action errors that make recovery difficult during execution. Existing approaches search for favorable noise initializations to improve performance, yet the action expert itself remains sensitive to noise. In this work, we reveal that initial noise induces a consistent directional bias in action space that closely aligns with the noise's temporal mean. We thus introduce a simple yet effective framework that improves robustness to initial noise through interventions during both training and inference. During training, we enforce consistent action predictions from antithetic noise pairs $(ε, -ε)$ and, at inference, remove the noise's temporal mean. Our method substantially reduces action deviation and improves task performance across simulation benchmarks. In real-robot experiments, our method increases the average task success rate of $π_{0.5}$ from 40% to 68%, with more stable and consistent execution.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#VLA",
-      "#Other"
-    ],
-    "score": 17.592,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 3.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 4.0,
-      "recency": 2.5918090694816467,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
       "trusted_feed": 0.0,
       "demote": -0.0
     },
@@ -4420,104 +4231,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2611.33769",
-    "source": "arxiv",
-    "title": "FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers",
-    "url": "http://arxiv.org/abs/2611.33769v1",
-    "summary": "FailPoint-X tests whether human takeovers improve offline post-training of a vision-language-action policy by giving every method the same held-out robot failure states and matching the number of policy updates. On 240 held-out failures at difficulty levels L1–L3, behavior cloning from human recoveries raised recovery rates by 29.4 percentage points over continued training on existing demonstrations, and value-based offline learning showed no clear further gain. In exploratory trials from nominal starts, cloning reduced success by 30 points relative to the base policy, and mixing in demonstrations narrowed the drop to 16.5 points at the same evaluation horizon.",
-    "published": "2026-11-25T04:48:42+00:00",
-    "updated": "2026-11-25T04:48:42+00:00",
-    "authors": [
-      "Zirui Li",
-      "Yujie Yan",
-      "Jingxuan Qian",
-      "Yangang Ren",
-      "Haizhou Yin",
-      "Haoran Xu",
-      "Chen Lv"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33769v1",
-      "comment": "34 pages (8-page main paper, references, and 24-page supplementary material), 9 figures, 20 tables. Zirui Li and Yujie Yan contributed equally. Project page: https://lzrbit.github.io/FailPoint_X/ ; Code: https://github.com/yujieyan81/failpoint-x",
-      "first_seen": "2026-11-26",
-      "full_text": "Human takeovers offer corrective supervision for vision-language-action (VLA) policies, but their contribution to offline post-training must be separated from that of continued optimization. We introduce FailPoint-X, a benchmark for offline VLA post-training with human takeovers. To represent uncertainty in failure onset, an annotator marks an interval for each failure, and training takeovers start at seeded frames sampled within it. From one fixed $π_{0.5}$ checkpoint, which also initializes post-training, we assemble 629 natural failures across 10 LIBERO-X task families at up to five difficulty levels. All 2,823 takeover attempts are logged; 2,400 are accepted recoveries, of which 2,320 are used for post-training. Evaluation restarts every method from the fixed midpoints of 384 held-out failure intervals. Under matched actor-update counts, we compare behavior cloning of recoveries, value-based offline learning on recoveries and failed rollouts, and continued training on existing demonstrations. Within 1,200 steps on the 240 L1-L3 held-out failures, cloning improves recovery by 29.4 percentage points (pp) over the demonstration-only control; the value-based learner does not establish a further gain (1.5 pp). In exploratory evaluation from L1-L5 nominal starts at the same horizon, cloning loses 30.0 pp of success relative to the base policy; mixing in demonstrations reduces the loss to 16.5 pp, a reduction that shrinks under a stricter, pre-specified horizon. Restorable failure states and a shared evaluator let all methods be compared from identical starts.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#IL",
-      "#VLA",
-      "#Other"
-    ],
-    "score": 16.583,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 4.0,
-      "recency": 2.5831706757018846,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.33733",
-    "source": "arxiv",
-    "title": "PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation",
-    "url": "http://arxiv.org/abs/2611.33733v1",
-    "summary": "PROVE uses the task instruction, starting scene, a reference image of the target object, and a generated goal image to define success, then checks those conditions against the robot’s observed final state. On 6,500 RoboCasa365 rollouts, it agreed with human judgments 96.83% of the time, compared with 69.09% for simulator checks and 86.12% for a frontier vision-language model, and it changed the ranking of open-source policies. PROVE-Lite, a 4B evaluator that needs no reference images, retained 91.20% agreement at roughly 38 times the speed, and its condition-level predictions improved PPO post-training when used to grade failures by severity.",
-    "published": "2026-11-25T03:53:49+00:00",
-    "updated": "2026-11-25T03:53:49+00:00",
-    "authors": [
-      "Bowen Lyu",
-      "Yunan Liu",
-      "Liaoyuan Fan",
-      "Qinchuan Cheng",
-      "Jiafei Duan",
-      "Cheston Tan",
-      "Shijie Li"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33733v1",
-      "comment": null,
-      "first_seen": "2026-11-26",
-      "full_text": "Judging open-world robot manipulation is hard because layouts, articulated fixtures, and valid goal configurations vary widely. On RoboCasa365, simulator predicates agree with human judgments on only 69.09\\% of rollouts, and a frontier VLM judge on 86.12\\%. We present \\textbf{PROVE} (Predict-to-Specify, Observe-to-Verify), which first specifies what success should look like and then checks the outcome. PROVE refines success conditions from the instruction, the initial scene, a target-object reference image, and a generated goal image. The goal image only sharpens the conditions and never serves as evidence. On 6,500 human-annotated rollouts over 65 atomic actions, PROVE reaches \\textbf{96.83\\%} agreement. Applied to open-source policies, it reports far lower success than native checks and changes their ranking. To reduce evaluation overhead in policy learning, we distill PROVE into \\textbf{PROVE-Lite}, a 4B evaluator that needs no reference images. In one forward pass, PROVE-Lite predicts the outcome and the terminal state of each task condition. It reaches \\textbf{91.20\\%} agreement while running about 38$\\times$ faster than PROVE. Mapped to a severity-aware reward, its diagnoses improve PPO post-training over both simulator and binary rewards.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#RL",
-      "#Manipulator",
-      "#MobileManipulator"
-    ],
-    "score": 16.575,
-    "score_breakdown": {
-      "title_keyword": 6.0,
-      "abstract_keyword": 3.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.57500351265625,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -6.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:GTLIDAR/ImitationLab",
     "source": "github",
     "title": "GTLIDAR/ImitationLab",
@@ -4754,50 +4467,6 @@
       "real_robot": 0.0,
       "trusted_feed": 0.0,
       "demote": -6.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "arxiv:2611.33722",
-    "source": "arxiv",
-    "title": "Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models",
-    "url": "http://arxiv.org/abs/2611.33722v1",
-    "summary": "FLUENT teaches looped models to make usable predictions in fewer iterations without additional task labels or rewards. It uses the original model’s final prediction to train both early and final outputs, while an exit gate trades off agreement with the current final prediction against the cost of another iteration. On a real robot, success rose from 62.3% to 74.6%, and mean completion time for successful episodes fell from 69 to 31 seconds.",
-    "published": "2026-11-25T03:36:01+00:00",
-    "updated": "2026-11-25T03:36:01+00:00",
-    "authors": [
-      "Minseok seo",
-      "Hee-Seon Kim",
-      "Changick Kim"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2611.33722v1",
-      "comment": "11pages, 4 figures",
-      "first_seen": "2026-11-26",
-      "full_text": "People become faster at a task through practice, but models that improve with experience do not necessarily learn to use less computation. We train looped models, whose intermediate predictions allow earlier exits, to perform tasks with fewer iterations through practice. This is difficult because shared-weight updates can degrade the final-loop prediction while improving early ones, and the exit gate must track early predictions as their quality changes. We propose FLUENT, which requires no additional task labels or rewards: it distills the initial model's final-loop prediction into early predictions, anchors the current final-loop prediction to the same frozen teacher, and trains the exit gate to balance disagreement with the current final-loop prediction against computation cost. FLUENT improves performance at shallower depth in new Crafter worlds, raises LIBERO success with fewer action-head iterations, and maintains language-model accuracy at lower selected depth. On a real robot, success rises from 62.3\\% to 74.6\\% while mean time over successful episodes falls from 69\\,s to 31\\,s. The project page is available at https://msseok96-cpu.github.io/FLUENT/.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 12.572,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 1.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.5723547028000993,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
     },
     "priority": "must_read"
   },
@@ -5683,44 +5352,6 @@
     "priority": "save_for_later"
   },
   {
-    "id": "news:6bd0f866d9b0",
-    "source": "news",
-    "title": "It’s time to think bigger!",
-    "url": "https://www.youtube.com/shorts/fS8Itw4yM4g",
-    "summary": "LimX Dynamics announced LimX Day 2026 for November 30 in Shenzhen. The announcement tags the event as embodied AI and gives no details about the program or planned demos.",
-    "published": "2026-11-25T03:00:26+00:00",
-    "updated": "2026-11-25T03:00:26+00:00",
-    "authors": [
-      "LimX Dynamics"
-    ],
-    "extra": {
-      "feed": "LimX Dynamics (YouTube)",
-      "trusted": true,
-      "thumbnail": "https://i3.ytimg.com/vi/fS8Itw4yM4g/hqdefault.jpg",
-      "first_seen": "2026-11-25",
-      "full_text": "LIMX DAY 2026 See you in Shenzhen on 30 November. 👋 #LimXDynamics #LIMXDAY2026 #EmbodiedAI",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 7.567,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 0.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.567059538172123,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 5.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
     "id": "news:4eae7dbda351",
     "source": "news",
     "title": "LGU+, 현대차·기아 배송로봇에 5G 단독모드 실증",
@@ -5967,43 +5598,6 @@
       "research_interest_title": 0.0,
       "research_interest_abstract": 0.0,
       "recency": 2.771975214263393,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
-    "id": "news:b399a81b8542",
-    "source": "news",
-    "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-    "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
-    "summary": "An Amazon Prime Air drone crashed onto a garage after delivering shampoo, prompting an FAA investigation. The crash comes as Amazon says its drones made hundreds of thousands of deliveries in 2026.",
-    "published": "2026-11-24T18:47:57+00:00",
-    "updated": "2026-11-24T18:47:57+00:00",
-    "authors": [
-      "Jeremy Hsu"
-    ],
-    "extra": {
-      "feed": "Ars Technica",
-      "thumbnail": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/prime-air-mk30-drone-package-loading-500x500.jpg",
-      "first_seen": "2026-11-25",
-      "full_text": "Amazon says Prime Air drones made “hundreds of thousands” of deliveries in 2026.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 6.494,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 1.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.4937733315625,
       "has_code": 0.0,
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
