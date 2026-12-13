@@ -2724,59 +2724,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2612.04162",
-    "source": "arxiv",
-    "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale",
-    "url": "http://arxiv.org/abs/2612.04162v1",
-    "summary": "DexScale separates simulation, a shared GPU data buffer, and policy optimization so researchers can update, replace, or scale each component without stopping reinforcement learning. Researchers and LLM agents can use the policy’s observed behavior to revise tasks, rewards, and data sources mid-run, specifying which training state to keep or reset as a single high-frequency motor control policy learns from a changing mix of tasks.",
-    "published": "2026-12-02T16:55:51+00:00",
-    "updated": "2026-12-02T16:55:51+00:00",
-    "authors": [
-      "Sam Mady",
-      "Mohak Bhardwaj",
-      "Asif Rana",
-      "Nicholas Blauch",
-      "Jessica Yin",
-      "Jayjun Lee",
-      "Patrick Yin",
-      "Karl Van Wyk",
-      "Ankur Handa",
-      "Nathan Ratliff"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2612.04162v1",
-      "comment": null,
-      "first_seen": "2026-12-03",
-      "full_text": "Training a single high-frequency motor control policy that captures many skills with reinforcement learning (RL) increasingly requires many GPUs working together. Yet today's pipelines run simulation, data storage, and policy optimization as one tightly coupled job, making training at this scale both fragile and rigid: a single failed GPU or process brings down the entire job; every environment must be designed and tuned in advance; curricula are fixed before training starts; and correcting an environment error means restarting the entire job from its last checkpoint. We present DexScale, a framework that turns RL training from a fixed job into a persistent, live-editable process directed by researchers and large language model (LLM) agents. DexScale splits training into separate components (simulators that produce training data, a shared GPU buffer that stores it, and learners that update the policy) so that any of them can be updated, replaced, or scaled without stopping the job. Each edit specifies which parts of the running job it preserves and which it resets. LLM agents monitor the job continuously and revise its tasks, objectives, data sources, and compute on the fly, turning each observed behavior into the next experiment without a restart. This enables elastic co-training, in which one policy learns from a changing mix of tasks and data sources while the compute behind it grows or shrinks. We open-source the framework at [https://dex-scale-framework.github.io/](https://dex-scale-framework.github.io/), alongside reusable instructions that guide LLM agents in diagnosing failures, tuning rewards, and warm-starting new training stages from earlier policies. We hope DexScale not only enables practical scaling for continuous-control RL, but also ushers in a new paradigm of agentic orchestration for long-running autoresearch and continual learning.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2612.04162.jpg"
-    },
-    "tags": [
-      "#RL",
-      "#Other"
-    ],
-    "score": 19.75,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 1.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.750450585751488,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:zpyc1oud/EmbodiedUE",
     "source": "github",
     "title": "zpyc1oud/EmbodiedUE",
@@ -3165,63 +3112,6 @@
     "priority": "must_read"
   },
   {
-    "id": "github:timfmartin/egohand-live",
-    "source": "github",
-    "title": "timfmartin/egohand-live",
-    "url": "https://github.com/timfmartin/egohand-live",
-    "summary": "EgoHand Live uses a single camera and NVIDIA EgoHand to track a person’s hand movements in real time and drive robot hands in Isaac Sim and Isaac Lab. The whole setup runs on one laptop, so you can try hand teleoperation in simulation without a VR headset.",
-    "published": "2026-11-13T11:50:02Z",
-    "updated": "2026-12-02T16:38:22Z",
-    "authors": [
-      "timfmartin"
-    ],
-    "extra": {
-      "stars": 15,
-      "forks": 1,
-      "language": "Python",
-      "topics": [
-        "computer-vision",
-        "dexterous-manipulation",
-        "egocentric-vision",
-        "hand-pose-estimation",
-        "hand-tracking",
-        "imitation-learning",
-        "isaac-lab",
-        "isaac-sim",
-        "nvidia",
-        "openxr",
-        "pytorch",
-        "realsense",
-        "robot-learning",
-        "robotics",
-        "teleoperation"
-      ],
-      "open_issues": 0,
-      "license": "Apache-2.0",
-      "first_seen": "2026-11-28",
-      "full_text": "One camera instead of a VR headset: real-time NVIDIA EgoHand hand tracking that teleoperates robot hands in Isaac Sim / Isaac Lab, on a single laptop.",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#Manipulator"
-    ],
-    "score": 17.371,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.747848889466766,
-      "has_code": 6.0,
-      "github_stars_log": 6.020599913279624,
-      "github_forks_log": 0.6020599913279624,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:GTLIDAR/ImitationLab",
     "source": "github",
     "title": "GTLIDAR/ImitationLab",
@@ -3517,52 +3407,6 @@
       "research_interest_abstract": 0.0,
       "recency": 2.80218667828125,
       "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
-    "id": "arxiv:2612.04142",
-    "source": "arxiv",
-    "title": "VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction",
-    "url": "http://arxiv.org/abs/2612.04142v1",
-    "summary": "VIStream fuses geometry predicted by a streaming 3D model with camera and inertial measurements in a single optimization, using a shared geometric alignment and per-frame depth-scale corrections to track motion and reconstruct dense 3D scenes at metric scale in real time. On Oxford Spires, it cut absolute trajectory error by 13% and raised reconstruction F1 at a 10 cm threshold from 0.16 to 0.45. It also achieved the highest tracking success rate under degraded visual conditions on UMA-VI.",
-    "published": "2026-12-02T16:43:27+00:00",
-    "updated": "2026-12-02T16:43:27+00:00",
-    "authors": [
-      "Yuantai Zhang",
-      "Artem Voronov",
-      "Hongjia Zhai",
-      "Xingxing Zuo"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2612.04142v1",
-      "comment": null,
-      "first_seen": "2026-12-03",
-      "full_text": "Streaming 3D models enable online dense reconstruction, but accumulated pose drift and inconsistent scale limit their reliability in robotics. Visual-inertial estimators provide metric motion information yet remain vulnerable to degraded visual observations. We present VIStream, a tightly coupled system that combines a streaming 3D model with a visual-inertial estimator for robust pose estimation and real-time metric-scale dense reconstruction. VIStream incorporates a feature-free visual-inertial initialization method that robustly and reliably estimates the minimal set of initial states from predicted geometry and inertial measurements within short observation windows. During streaming estimation, we introduce model-derived factors that tightly fuse model predictions with sensory measurements within a unified graph optimization framework. To accommodate drift and scale variation in model predictions, we propose model adaptation parameters comprising shared geometric alignment and per-frame depth-scale. A hybrid keyframe architecture and asynchronous CPU-GPU execution enable real-time estimation alongside streaming model inference. Extensive experiments across indoor and outdoor environments, varied motion regimes, and visually degraded conditions demonstrate accurate odometry, robust tracking, and finely detailed metric reconstruction. Compared with baselines, VIStream reduces ATE by 13% on Oxford Spires and mean relative translation error by 32% on KITTI-360. It also significantly improves dense reconstruction quality on the Oxford Spires dataset, increasing the F1 score at a 10 cm from 0.16 to 0.45. On UMA-VI, VIStream achieves the highest success rate under visually degraded conditions. More visualization results and source code will be made available on our project page: https://rcl-robotics.github.io/VIStream/.",
-      "summary_kind": "llm",
-      "thumbnail_path": "thumbnails/arxiv/2612.04142.jpg"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 10.749,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.748605345277778,
-      "has_code": 6.0,
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
       "real_robot": 0.0,
@@ -4226,42 +4070,6 @@
       "research_interest_title": 0.0,
       "research_interest_abstract": 0.0,
       "recency": 2.766261574325397,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
-    "id": "news:f22887693396",
-    "source": "news",
-    "title": "美 메모리즈닷에이아이, 로봇훈련 위한 표준화된 1인칭시점 동영상 플랫폼 구축",
-    "url": "https://www.irobotnews.com/news/articleView.html?idxno=49912",
-    "summary": "Memories.ai is building a data pipeline that turns first-person video of everyday activities into training data for robotics companies. It pairs standardized video collection with AI-assisted annotation so robot developers can use footage of how people interact with the physical world.",
-    "published": "2026-12-02T17:51:19+00:00",
-    "updated": "2026-12-02T17:51:19+00:00",
-    "authors": [
-      "이재구 기자"
-    ],
-    "extra": {
-      "feed": "로봇신문 (irobotnews)",
-      "first_seen": "2026-12-02",
-      "full_text": "미국 메모리즈닷에이아이(Memories.ai)가 표준화된 수집 영상과 인공지능(AI) 기반 주석 작업을 결합한 로보틱스 기업용 데이터 파이프라인을 구축하고 있다고 더로봇리포트가 최근 보도했다.이는 일상 속 1인칭 시점(egocentric) 동영상을 로봇 학습 데이터로 전환할 수 있도록 돕기 위해서다.샌프란시스코에 본사를 둔 이 기업은 로봇이 물리적 세계를 이해하도록 돕는 소프트웨어와 AI를 개발하고 있다. 이 회사는 영상 이해 모델과 데이터 인프라를 구축한 후 1인칭 시점 영상을 수집한 후 주석을 달아 로보틱스 기업에 고품질 학습",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 6.759,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 1.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.7587045305902778,
       "has_code": 0.0,
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
