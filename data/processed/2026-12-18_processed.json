@@ -46,7 +46,7 @@
     "source": "github",
     "title": "Jiaaqiliu/Awesome-VLA-Robotics",
     "url": "https://github.com/Jiaaqiliu/Awesome-VLA-Robotics",
-    "summary": "A comprehensive list of excellent research papers, models, datasets, and other resources on Vision-Language-Action (VLA) models in robotics.",
+    "summary": "Awesome-VLA-Robotics curates papers, models, datasets, and other resources on vision-language-action models for robotics. It gives researchers a single place to survey the literature and find models and datasets for their own experiments.",
     "published": "2025-04-21T11:03:51Z",
     "updated": "2026-12-17T16:55:49Z",
     "authors": [
@@ -61,7 +61,7 @@
       "license": "MIT",
       "first_seen": "2026-05-18",
       "full_text": "A comprehensive list of excellent research papers, models, datasets, and other resources on Vision-Language-Action (VLA) models in robotics.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://api.star-history.com/svg?repos=Jiaaqiliu/Awesome-VLA-Robotics&amp;type=Date"
     },
     "tags": [
@@ -648,7 +648,7 @@
     "source": "github",
     "title": "RobotControlStack/robot-control-stack",
     "url": "https://github.com/RobotControlStack/robot-control-stack",
-    "summary": "A lean, ROS-free sim-to-real framework for training and deploying Vision-Language-Action (VLA) models and RL agents. Native MuJoCo Gymnasium wrappers with synchronous execution for Franka, UR5e, xArm, SO101, YAM and Rizon.",
+    "summary": "Robot Control Stack lets you train vision-language-action models and reinforcement learning agents in MuJoCo and deploy them on physical robots without ROS. It provides native Gymnasium wrappers for MuJoCo and supports synchronous execution across Franka, UR5e, xArm, SO101, YAM, and Rizon robots.",
     "published": "2024-02-29T12:40:59Z",
     "updated": "2026-12-17T17:47:26Z",
     "authors": [
@@ -673,7 +673,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-05-18",
       "full_text": "A lean, ROS-free sim-to-real framework for training and deploying Vision-Language-Action (VLA) models and RL agents. Native MuJoCo Gymnasium wrappers with synchronous execution for Franka, UR5e, xArm, SO101, YAM and Rizon.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://raw.githubusercontent.com/RobotControlStack/robotcontrolstack.github.io/refs/heads/master/static/videos/grid.webp"
     },
     "tags": [
@@ -784,7 +784,7 @@
     "source": "arxiv",
     "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
     "url": "http://arxiv.org/abs/2612.25745v1",
-    "summary": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas open Internet videos offer rich objects, scenes, and skills yet consist largely of uncontrolled third-person footage, challenging action supervision extraction and cross-viewpoint, cross-embodiment transfer.",
+    "summary": "Web-VLA estimates 3D hand motion in mostly third-person Internet videos, turning 1.5 million hours of raw footage into 85,000 hours of action-supervised data for robot policy pretraining. That pretraining improves performance even when the model also trains on large datasets of first-person human demonstrations and robot trajectories. Web-VLA averaged 76.22% success on RoboTwin 2.0 C2R and consistently outperformed π₀.₅ on out-of-distribution real-world tests with tabletop arms and dexterous hands.",
     "published": "2026-12-16T02:02:16+00:00",
     "updated": "2026-12-16T02:02:16+00:00",
     "authors": [
@@ -819,7 +819,7 @@
       "comment": "22 pages, 11 figures, 12 tables. Project page: https://fffstrong.github.io/Web-VLA/",
       "first_seen": "2026-12-18",
       "full_text": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas open Internet videos offer rich objects, scenes, and skills yet consist largely of uncontrolled third-person footage, challenging action supervision extraction and cross-viewpoint, cross-embodiment transfer. We present Web-VLA to systematically investigate whether third-person-rich in-the-wild Internet videos provide effective, complementary supervision for VLA action pretraining. We build an automated curation pipeline integrating coarse-to-fine manipulation clip extraction, 3D hand motion estimation, quality filtering, and distribution resampling to distill 85K hours of pretraining data with explicit action supervision from 1.5M hours of raw videos. Within a unified state-action space, Web-VLA follows a three-stage training paradigm: action pretraining on the 85K-hour Internet corpus, heterogeneous mid-training on open-source egocentric human, real-robot, and simulation trajectories to bridge toward physical robot control, and downstream adaptation via agent-guided recursive self-improvement (RSI) that optimizes multi-source fine-tuning mixtures from task feedback. Ablations show that even atop large-scale egocentric human and robot data, third-person-dominated Internet pretraining yields substantial complementary gains across domain gaps. Web-VLA achieves a 76.22% mean success rate on RoboTwin 2.0 C2R---ranking first among evaluated VLA methods---and consistently outperforms $π_{0.5}$ in real-world out-of-distribution evaluations across tabletop arm and dexterous hand platforms. Project page: https://fffstrong.github.io/Web-VLA/.",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#VLA",
@@ -1450,7 +1450,7 @@
     "source": "github",
     "title": "facebookresearch/project_superdex",
     "url": "https://github.com/facebookresearch/project_superdex",
-    "summary": "SuperDex brings together a purpose-built physics engine, robotics authoring tools, VR-based teleoperation, and a scalable reinforcement learning interface in a unified simulation platform.",
+    "summary": "SuperDex is a robot simulation platform that combines a purpose-built physics engine with tools for authoring robots and controlling them in VR. It also provides a scalable reinforcement learning interface, so researchers can build robots, operate them manually, and train policies in the same simulator.",
     "published": "2026-08-20T02:04:05Z",
     "updated": "2026-12-18T00:02:57Z",
     "authors": [
@@ -1465,7 +1465,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-08-24",
       "full_text": "SuperDex brings together a purpose-built physics engine, robotics authoring tools, VR-based teleoperation, and a scalable reinforcement learning interface in a unified simulation platform.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://private-user-images.githubusercontent.com/65318034/638617740-ddac8a5f-2f72-4ca0-b555-a090513f224a.webp?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc1NTMyNjksIm5iZiI6MTc5NzU1Mjk2OSwicGF0aCI6Ii82NTMxODAzNC82Mzg2MTc3NDAtZGRhYzhhNWYtMmY3Mi00Y2EwLWI1NTUtYTA5MDUxM2YyMjRhLndlYnA_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIxOFQwMDE2MDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00MTIyYWUyMWRjOGFhZmIyNzU2NDM1ZmI2YjdjMzNkNmJmNjUxODZiZTlmNGU3NDY1MzAyZWI1Y2U4ZTY5ZjQxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZ3ZWJwIn0.dS01FNW6IGjuTy-7h517KDAY1i1r7EkAfxXK-lP7eeI"
     },
     "tags": [
@@ -1493,7 +1493,7 @@
     "source": "arxiv",
     "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
     "url": "http://arxiv.org/abs/2612.26675v1",
-    "summary": "In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence. On-policy distillation (OPD) provides dense teacher guidance but does not directly optimize task success and can constrain later improvements.",
+    "summary": "ReOPD starts robot policy training with dense guidance from a larger teacher, gradually shifts priority to task rewards, and uses the secondary signal only when it agrees with the primary signal on how to update the policy. On LIBERO and RoboTwin 2.0, the 1B student policies learned faster than with reinforcement learning alone and ultimately outperformed their 4B teachers. A variant that incorporates human corrections improved success and generalization over supervised fine-tuning and reinforcement learning across four real-world tasks on two robot embodiments, with students running inference 2.1× as fast as their teachers.",
     "published": "2026-12-16T14:39:22+00:00",
     "updated": "2026-12-16T14:39:22+00:00",
     "authors": [
@@ -1516,7 +1516,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence. On-policy distillation (OPD) provides dense teacher guidance but does not directly optimize task success and can constrain later improvements. We propose Reinforced On-Policy Distillation (ReOPD), which dynamically shifts priority from teacher guidance to environmental feedback and retains secondary credits only when they favor the same policy update direction as the leading signal. This supports rapid initial learning by the student policy and continued exploration to surpass the teacher. ReOPD supports both parallel discrete and flow-matching continuous action generation, instantiated as ReOPD-OFT and ReOPD-Flow. We further introduce HIL-ReOPD, which incorporates human-corrected trajectory segments alongside autonomous rollouts for efficient real-world robot learning. On LIBERO and RoboTwin 2.0 benchmarks, both instantiations converge rapidly and outperform RL-only training, with the resulting 1B student policies ultimately surpassing their corresponding 4B teachers in task performance. Across four real-world tasks on two robot embodiments, HIL-ReOPD improves task success and generalization over supervised fine-tuning and RL baselines, while the trained student policies achieve a 2.1x inference speedup over their teachers. Project page: https://zzzyzh.github.io/reopd.github.io/",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26675.jpg"
     },
     "tags": [
@@ -1595,7 +1595,7 @@
     "source": "github",
     "title": "motional/SpanVLA",
     "url": "https://github.com/motional/SpanVLA",
-    "summary": "SpanVLA: Efficient Action Bridging and Learning from Negative-Recovery Samples for Vision-Language-Action Model",
+    "summary": "SpanVLA is a vision-language-action model that uses efficient action bridging and learns from negative-recovery samples. Those samples give the model examples of how to recover when an action goes wrong.",
     "published": "2026-04-29T00:35:08Z",
     "updated": "2026-12-17T20:59:33Z",
     "authors": [
@@ -1615,7 +1615,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-12-18",
       "full_text": "SpanVLA: Efficient Action Bridging and Learning from Negative-Recovery Samples for Vision-Language-Action Model",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://raw.githubusercontent.com/motional/SpanVLA/HEAD/images/spanvla_logo.png"
     },
     "tags": [
@@ -1886,7 +1886,7 @@
     "source": "github",
     "title": "cair-vinuni/FoldQuantVLA",
     "url": "https://github.com/cair-vinuni/FoldQuantVLA",
-    "summary": "FoldQuant: offline folding for W4A4 / W8A8 vision-language-action inference on edge GPUs",
+    "summary": "FoldQuant uses offline folding to prepare vision-language-action models for low-precision inference on edge GPUs. It supports W4A4 and W8A8, using either 4 bits or 8 bits for both weights and activations.",
     "published": "2026-09-04T01:41:30Z",
     "updated": "2026-12-17T09:07:38Z",
     "authors": [
@@ -1901,7 +1901,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-09-30",
       "full_text": "FoldQuant: offline folding for W4A4 / W8A8 vision-language-action inference on edge GPUs",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#VLA",
@@ -2057,7 +2057,7 @@
     "source": "github",
     "title": "eetmie/jetson-orin-nano-vla",
     "url": "https://github.com/eetmie/jetson-orin-nano-vla",
-    "summary": "Benchmarking Vision-Language-Action (VLA) models on an 8GB NVIDIA Jetson Orin Nano. Now with WAMs included!",
+    "summary": "The project benchmarks vision-language-action models and world action models on an 8 GB NVIDIA Jetson Orin Nano. It gives robotics researchers a way to compare how the two kinds of models run on the same memory-constrained edge device.",
     "published": "2026-08-24T20:28:39Z",
     "updated": "2026-12-17T14:45:57Z",
     "authors": [
@@ -2080,7 +2080,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-10-28",
       "full_text": "Benchmarking Vision-Language-Action (VLA) models on an 8GB NVIDIA Jetson Orin Nano. Now with WAMs included!",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#VLA",
@@ -2257,7 +2257,7 @@
     "source": "github",
     "title": "linker-bot/linker-sim-isaac",
     "url": "https://github.com/linker-bot/linker-sim-isaac",
-    "summary": "Isaac Sim workspace for LinkerBot robotic manipulation, real-world replay, motion planning, and GPU-parallel reinforcement learning.",
+    "summary": "LinkerBot’s Isaac Sim workspace supports robotic manipulation, replay of real-world robot motions, and motion planning. It also supports GPU-parallel reinforcement learning, so researchers can train manipulation policies across many simulated environments at once.",
     "published": "2026-07-09T02:24:02Z",
     "updated": "2026-12-17T03:37:19Z",
     "authors": [
@@ -2285,7 +2285,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-12-02",
       "full_text": "Isaac Sim workspace for LinkerBot robotic manipulation, real-world replay, motion planning, and GPU-parallel reinforcement learning.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://raw.githubusercontent.com/linker-bot/linker-sim-isaac/HEAD/docs/images/banner.png"
     },
     "tags": [
@@ -2445,7 +2445,7 @@
     "source": "arxiv",
     "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
     "url": "http://arxiv.org/abs/2612.26920v1",
-    "summary": "Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from human supervisors. Recent work introduces intervention agents that automate these interventions by replaying demonstrations or learning from human recovery experience.",
+    "summary": "TrustIntervene automates corrective interventions during real-robot reinforcement learning by having a hierarchy of recovery skills propose actions and an action-conditioned world model, RoleWorld, predict their effects before execution. RoleWorld forecasts task-role masks and metric depth, letting the agent reject corrections predicted to set back task progress or disrupt relationships between task-relevant objects. Across six real-robot manipulation tasks, TrustIntervene achieved a 93.8% success rate and reduced the human intervention rate by 9.0%.",
     "published": "2026-12-16T16:40:32+00:00",
     "updated": "2026-12-16T16:40:32+00:00",
     "authors": [
@@ -2469,7 +2469,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from human supervisors. Recent work introduces intervention agents that automate these interventions by replaying demonstrations or learning from human recovery experience. However, existing agents intervene open-loop, without anticipating the consequences of their corrections. Unverified corrections waste costly robot interaction and contaminate the replay buffer, trading sample efficiency for reduced human effort. We propose TrustIntervene, a closed-loop agentic intervention framework in which a hierarchical policy proposes corrections and a world model certifies them before execution. Specifically, we train RoleWorld, an action-conditioned world model that imagines the future as task-role masks with metric depth and estimates task progress. We then compose skills for stage recognition, progress recovery, and safe fallback into a training-free intervention hierarchy. Finally, the agent imagines each correction with RoleWorld and filters out those that would reduce progress and degrade task-role relations before execution. Experiments on six real-robot tasks show that TrustIntervene achieves the highest 93.8% task success rate and reduces the human intervention rate by 9.0%, substantially improving the training efficiency of real-world RL.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26920.jpg"
     },
     "tags": [
@@ -2497,7 +2497,7 @@
     "source": "github",
     "title": "intel/ros2_openvino_toolkit",
     "url": "https://github.com/intel/ros2_openvino_toolkit",
-    "summary": "This repository provides a set of tools and libraries to integrate Intel® OpenVINO™ Toolkit with ROS 2 (Robot Operating System), enabling efficient deployment of deep learning models for computer vision applications on Intel® hardware.",
+    "summary": "Intel’s ros2_openvino_toolkit connects OpenVINO to ROS 2 so developers can run deep learning models for robot vision on Intel hardware. It provides the tools and libraries to integrate OpenVINO inference into a ROS 2 perception pipeline.",
     "published": "2018-09-12T17:32:50Z",
     "updated": "2026-12-14T20:51:34Z",
     "authors": [
@@ -2520,7 +2520,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-11-18",
       "full_text": "This repository provides a set of tools and libraries to integrate Intel® OpenVINO™ Toolkit with ROS 2 (Robot Operating System), enabling efficient deployment of deep learning models for computer vision applications on Intel® hardware.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://raw.githubusercontent.com/intel/ros2_openvino_toolkit/HEAD/./data/images/implementation_logic.PNG"
     },
     "tags": [
@@ -2631,7 +2631,7 @@
     "source": "github",
     "title": "roboninecom/SO-ARM102",
     "url": "https://github.com/roboninecom/SO-ARM102",
-    "summary": "An open-source SO-ARM102 robot arm, successor to SO-ARM100 and SO-ARM101. LeRobot-compatible leader-follower kit for teleoperation and imitation learning, with improved rigidity, parallel gripper, STEP/STL files and BOM.",
+    "summary": "The SO-ARM102 is an open-source successor to the SO-ARM100 and SO-ARM101, with a stiffer arm and a parallel gripper. The LeRobot-compatible leader–follower kit lets users teleoperate the arm and record demonstrations for imitation learning, and comes with STEP and STL files and a bill of materials for building it.",
     "published": "2026-09-19T05:30:23Z",
     "updated": "2026-12-17T23:54:48Z",
     "authors": [
@@ -2662,7 +2662,7 @@
       "license": "CC-BY-4.0",
       "first_seen": "2026-10-29",
       "full_text": "An open-source SO-ARM102 robot arm, successor to SO-ARM100 and SO-ARM101. LeRobot-compatible leader-follower kit for teleoperation and imitation learning, with improved rigidity, parallel gripper, STEP/STL files and BOM.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/HEAD/assets/images/photos/so-arm-102-live.jpg"
     },
     "tags": [
@@ -2731,7 +2731,7 @@
     "source": "arxiv",
     "title": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
     "url": "http://arxiv.org/abs/2612.26856v1",
-    "summary": "Precise robotic manipulation requires adapting learned skills to the poses, contacts, and execution errors encountered in deployment.",
+    "summary": "GigaBrain-R0 adapts a pretrained vision-language-action model to precise manipulation tasks by keeping the model frozen and training a lightweight actor-critic on new robot trials. In autonomous runs, a fixed GPT-6 Astra supervisor checks outcomes, resets the scene and robot arm, and handles unexpected states so the robot can keep practicing. Across five tasks on three robot platforms, all reported online runs reached 10 consecutive successes between episodes 27 and 49.",
     "published": "2026-12-16T15:58:17+00:00",
     "updated": "2026-12-16T15:58:17+00:00",
     "authors": [
@@ -2759,7 +2759,7 @@
       "comment": "Project page: https://gigaai.cc/blog/gigabrain-r0 Code: https://github.com/open-gigaai/giga-brain-r0",
       "first_seen": "2026-12-18",
       "full_text": "Precise robotic manipulation requires adapting learned skills to the poses, contacts, and execution errors encountered in deployment. We present GigaBrain-R0, a flexible and effective online reinforcement learning framework for precise robotic manipulation that supports both Human-in-the-Loop (HIL) and Agent-in-the-Loop (AIL), with AIL enabling Recursive Self-Improvement (RSI). For robotic RSI, we use a fixed GPT-6 Astra supervisor to assess task outcomes, reset the scene and robot arm, and handle unexpected states, enabling continuous experience collection and autonomous evolution. GigaBrain-R0 consists of two stages: offline preparation and online learning. During offline preparation, joint action and task-progress supervision establishes a manipulation prior, reusable task features, and progress estimates. Online learning freezes the VLA and progress branch and updates a lightweight actor-critic from new interaction. Training-time real-time chunking (RTC) conditions subsequent action generation on committed commands after online adjustment, allowing inference and execution to overlap. Experiments cover five precise manipulation tasks across multiple robot platforms, including the AgileX PiPER, AgileX PiPER-X, and Maker H01. All reported online runs reach a trailing window of 10 successful attempts, first attained between episodes 27 and 49. As a demonstration of performance, we performed at least 10 consecutive trials for each task, achieving a success rate close to 100% across all tasks. Recorded RSI sequences further demonstrate repeated practice, scene-dependent resets, and exception handling. The results demonstrate that the proposed framework can improve precise robotic manipulation through continuous interaction under both human supervision and autonomous supervision. Training code will be released.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26856.jpg"
     },
     "tags": [
@@ -2788,7 +2788,7 @@
     "source": "arxiv",
     "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
     "url": "http://arxiv.org/abs/2612.26114v1",
-    "summary": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin.",
+    "summary": "Narcissus builds robot digital twins from ordinary video and known robot geometry, running fast contact physics separately from photorealistic rendering so controllers can practice under simulated hardware faults and use real robot logs to refine the twin. On a bimanual YAM workstation, a controller refined its tile-assembly rules in simulation without updating model weights, then transferred unchanged to five unseen physical layouts after calibration on a single mosaic, with zero safety halts or human resets.",
     "published": "2026-12-16T08:09:37+00:00",
     "updated": "2026-12-16T08:09:37+00:00",
     "authors": [
@@ -2816,7 +2816,7 @@
       "comment": "Project page and code: https://jin-cao-tma.github.io/narcissus/",
       "first_seen": "2026-12-18",
       "full_text": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin. We present Narcissus, an open-source framework for any-video, any-robot real-to-sim built for sim-to-real agent evolution. From ordinary robot video and known robot geometry (with joint or depth logs when available), Narcissus decouples fast physics from offline path-traced camera optics, unifies rigid bodies with elastic plush, cables, and thin sheets in one weld-free friction solver, and pairs a configurable hardware stress suite and autonomous recovery with real-feedback calibration. Across diverse tabletop, bimanual, mobile, and humanoid robots, Narcissus builds faithful twins where blind vision-language judges classify real and rendered frames near chance, an unmodified $π_{0.5}$ policy runs zero-shot, and a harness-equipped coding agent passes physics and visual checks that the base model fails unaided. On our bimanual YAM workstation, failure-driven rule evolution solves full-board tile assembly in simulation without weight updates, and calibrating once on a single physical mosaic transfers unmodified to five unseen layouts with zero safety halts or human resets, while zero-shot and one-shot real-to-sim baselines fail on hardware.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26114.jpg"
     },
     "tags": [
@@ -2887,7 +2887,7 @@
     "source": "github",
     "title": "inspatio/InSpatio-R2S2R",
     "url": "https://github.com/inspatio/InSpatio-R2S2R",
-    "summary": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
+    "summary": "InSpatio-R2S2R is an open-source system that reconstructs a real robot workcell in simulation and generates manipulation demonstrations there. It closes the loop by supporting deployment back on the physical robot, so teams can generate demonstrations in simulation using a model of their own workcell.",
     "published": "2026-12-14T09:17:38Z",
     "updated": "2026-12-15T07:19:26Z",
     "authors": [
@@ -2914,7 +2914,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-12-15",
       "full_text": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://raw.githubusercontent.com/inspatio/InSpatio-R2S2R/HEAD/docs/assets/teaser.webp"
     },
     "tags": [
@@ -3299,7 +3299,7 @@
     "source": "arxiv",
     "title": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing",
     "url": "http://arxiv.org/abs/2612.25949v1",
-    "summary": "Vision-language-action (VLA) policies degrade under different deployment configurations such as repositioned cameras or reoriented robot bases even when tasks remain unchanged. Adapting to new configurations often requires new demonstrations.",
+    "summary": "ProBE adapts vision-language-action policies to changes like a repositioned camera or a rotated robot base without collecting new task demonstrations. The robot makes simple, task-agnostic motions in the new setup, and ProBE trains the policy’s existing manipulation action expert to infer the executed action from pairs of observations while limiting updates to layers less likely to be shared by the two tasks. Average success rose from 54.0% to 87.7% across six configuration changes in LIBERO and from 54.2% to 92.4% on a real UR10e.",
     "published": "2026-12-16T05:52:45+00:00",
     "updated": "2026-12-16T05:52:45+00:00",
     "authors": [
@@ -3319,7 +3319,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Vision-language-action (VLA) policies degrade under different deployment configurations such as repositioned cameras or reoriented robot bases even when tasks remain unchanged. Adapting to new configurations often requires new demonstrations. Some demonstration-free methods instead train auxiliary predictors that adapt the policy's representations while leaving the task action expert unchanged. To address these, we propose Probing-Based Environment Adaptation for VLAs (ProBE), which combines policy-based inverse dynamics learning from task-agnostic probing with task-preserving layer regularization. A robot records its actions and resulting observations during simple motions in the new configuration. The policy then learns inverse dynamics by inferring executed actions from observation pairs with the same action expert used for manipulation. To retain manipulation skills, we allow layers likely to encode knowledge common to manipulation and inverse dynamics to adapt more freely, while tempering the others. Without demonstrations, ProBE improves average success rates of 54.0% -> 87.7% across six configuration changes in LIBERO and 54.2% -> 92.4% on a real UR10e robot. Project page: https://donghyun1228.github.io/projects/probe/",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25949.jpg"
     },
     "tags": [
@@ -3347,7 +3347,7 @@
     "source": "arxiv",
     "title": "World-Model-Based System Identification and Adaptive Humanoid Control",
     "url": "http://arxiv.org/abs/2612.25700v1",
-    "summary": "Efficient and reliable system identification is essential for bridging the sim-to-real gap and adapting robot policies to changing physical conditions. We present WMsysID, which leverages differentiable world models for system identification in both model-based and model-free reinforcement learning.",
+    "summary": "WMsysID estimates a robot’s dynamics parameters by minimizing multi-step prediction errors on hardware rollouts, taking gradients through a learned world model without running a simulator. It uses calibrated loss curvature to flag unreliable estimates, and using that uncertainty to refine the training parameter ranges cut unwanted stepping on a real humanoid from 24.9% to 5.9%. Estimating payload dynamics online and feeding the updated parameters to the controller reduced post-stop stepping while carrying a payload from 32.2% to 19.0%.",
     "published": "2026-12-16T00:53:32+00:00",
     "updated": "2026-12-16T00:53:32+00:00",
     "authors": [
@@ -3366,7 +3366,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Efficient and reliable system identification is essential for bridging the sim-to-real gap and adapting robot policies to changing physical conditions. We present WMsysID, which leverages differentiable world models for system identification in both model-based and model-free reinforcement learning. By optimizing dynamics parameter inputs to minimize multi-step prediction errors on hardware rollouts, WMsysID enables gradient-based identification without requiring simulator evaluations. WMsysID generalizes across diverse robot morphologies, including humanoids, quadrupeds, and robotic manipulators, achieving accurate identification within seconds in simulation. WMsysID scales from 5 to 94 domain randomization (DR) parameters with only a modest increase in computation time, achieving a normalized identification error of 0.073 when jointly estimating 65 humanoid dynamics parameters. Through an extensive identifiability analysis, we demonstrate that calibrated loss curvature provides a meaningful measure of identification uncertainty and enables the detection of unreliable parameter estimates. On humanoid hardware, uncertainty-aware DR refinement facilitates real-to-sim iteration, reducing unwanted stepping from 24.9\\% to 5.9\\%. The computational efficiency of WMsysID further enables online payload identification and provides updated dynamics parameter estimates as privileged observations to a dynamics-conditioned policy, reducing post-stop stepping from 32.2\\% to 19.0\\% when carrying a payload.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25700.jpg"
     },
     "tags": [
@@ -3632,7 +3632,7 @@
     "source": "news",
     "title": "로브로스, 'CES 2027'에서 휴머노이드 전신 원격조작·피지컬 AI 데이터 수집 시연",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50164",
-    "summary": "국내 풀스택 AI 휴머노이드 로봇 전문기업 로브로스(대표 노승준)가 오는 2027년 1월 6일부터 9일까지(현지시간) 미국 라스베이거스에서 개최되는 세계 최대 IT·가전 전시회 ‘CES 2027’에 참가한다.로브로스는 지난해 CES에 이어 2년 연속 자체 개발한 이족보행 AI 휴머노이드 로봇 ‘이그리스-C(IGRIS-C)’와 함께 행사장을 찾는다. 그간 축적해 온 기술 개발 및 생산·공급 역량을 바탕으로 휴머노이드의 실질적인 활용 가능성과 피지컬 AI(Physical AI) 개발 방향을 글로벌 시장에 소개할 예정이다.이번 전시에서는",
+    "summary": "Robros plans to demonstrate whole-body teleoperation and physical AI data collection at CES 2027 in Las Vegas using IGRIS-C, its in-house bipedal humanoid. The demo brings together two practical uses of the platform: letting a human control the robot remotely and collecting data for physical AI development.",
     "published": "2026-12-17T14:53:21+00:00",
     "updated": "2026-12-17T14:53:21+00:00",
     "authors": [
@@ -3642,7 +3642,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "국내 풀스택 AI 휴머노이드 로봇 전문기업 로브로스(대표 노승준)가 오는 2027년 1월 6일부터 9일까지(현지시간) 미국 라스베이거스에서 개최되는 세계 최대 IT·가전 전시회 ‘CES 2027’에 참가한다.로브로스는 지난해 CES에 이어 2년 연속 자체 개발한 이족보행 AI 휴머노이드 로봇 ‘이그리스-C(IGRIS-C)’와 함께 행사장을 찾는다. 그간 축적해 온 기술 개발 및 생산·공급 역량을 바탕으로 휴머노이드의 실질적인 활용 가능성과 피지컬 AI(Physical AI) 개발 방향을 글로벌 시장에 소개할 예정이다.이번 전시에서는",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50164_106583_4947.png"
     },
     "tags": [
@@ -3791,7 +3791,7 @@
     "source": "arxiv",
     "title": "FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives",
     "url": "http://arxiv.org/abs/2612.26546v1",
-    "summary": "Humanoid badminton couples whole-body balance, precise racket--shuttle contact, and control of the outgoing shuttle. We present FreeStrike, a reinforcement learning system that trains whole-body policies to satisfy these objectives jointly.",
+    "summary": "FreeStrike uses reinforcement learning to train a humanoid to return badminton shots, rewarding balance across a range of striking postures and scoring the racket’s closest approach as the shuttle descends. It rewards the outgoing shot only when the intended racket face makes contact and the robot is in a valid body state. In simulation, separately trained clear, drop, and lift policies reached their target regions on 64.65–82.23% of attempts, while on hardware 54 of 84 feeds (64.3%) produced returns that met the speed and direction criteria.",
     "published": "2026-12-16T13:20:38+00:00",
     "updated": "2026-12-16T13:20:38+00:00",
     "authors": [
@@ -3811,7 +3811,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Humanoid badminton couples whole-body balance, precise racket--shuttle contact, and control of the outgoing shuttle. We present FreeStrike, a reinforcement learning system that trains whole-body policies to satisfy these objectives jointly. Its balance reward admits a range of striking postures, and its approach reward scores the closest racket--shuttle encounter within a descending flight window. The outgoing-shot reward is conditional on contact with the intended racket face and a valid body state at the time of reward. In earlier court-return simulations, a clear policy hit the shuttle without a fall or excessive-tilt termination on 99.84% of attempts, and separately trained clear, drop, and lift policies reached their target regions on 64.65-82.23% of attempts. Across 27 hardware sessions, 54 of 84 identified feeds (64.3%) met the outgoing speed and direction criteria, with a median outgoing speed of 12.48 m/s among the qualifying shots. (https://github.com/ailab-pku/BadmintonLab-Motion/tree/main)",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26546.jpg"
     },
     "tags": [
@@ -3946,7 +3946,7 @@
     "source": "github",
     "title": "ubi-coro/MagBotSim",
     "url": "https://github.com/ubi-coro/MagBotSim",
-    "summary": "Magnetic Robotics simulation including reinforcement learning environments based on MuJoCo",
+    "summary": "MagBotSim uses MuJoCo to simulate magnetic robots and provides reinforcement learning environments for them. It gives researchers a place to train and test control policies for magnetic robots in simulation.",
     "published": "2025-11-08T17:46:19Z",
     "updated": "2026-12-17T23:23:21Z",
     "authors": [
@@ -3971,7 +3971,7 @@
       "license": "GPL-3.0",
       "first_seen": "2026-09-14",
       "full_text": "Magnetic Robotics simulation including reinforcement learning environments based on MuJoCo",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://github.com/ubi-coro/MagBotSim/raw/main/docs/_static/visual_abstract.png"
     },
     "tags": [
@@ -4093,7 +4093,7 @@
     "source": "arxiv",
     "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
     "url": "http://arxiv.org/abs/2612.26742v1",
-    "summary": "Robot manipulation often requires information from past observations to guide current actions. We present a self-evolving harness that combines GPT-6 Astra with the official RoboMME GroundSG vision-language-action model (VLA) for memory-dependent manipulation. Astra reasons over task history to determine subgoals and delegates their execution to the VLA.",
+    "summary": "GPT-6 Astra uses task history to set subgoals for RoboMME’s GroundSG vision-language-action model, deciding how long it can act before review and which robot-state changes should trigger an earlier check or intervention. The harness refines those supervision decisions from experience across episodes without changing GroundSG’s weights. Across 800 evaluation episodes covering all 16 RoboMME tasks, it achieved 97.1% success while 54.9% of control steps ran without additional Astra review.",
     "published": "2026-12-16T15:09:25+00:00",
     "updated": "2026-12-16T15:09:25+00:00",
     "authors": [
@@ -4113,7 +4113,7 @@
       "comment": "Project page: https://legend717.github.io/astra-guide-vla-website/",
       "first_seen": "2026-12-18",
       "full_text": "Robot manipulation often requires information from past observations to guide current actions. We present a self-evolving harness that combines GPT-6 Astra with the official RoboMME GroundSG vision-language-action model (VLA) for memory-dependent manipulation. Astra reasons over task history to determine subgoals and delegates their execution to the VLA. To balance execution autonomy with supervision, Astra assigns execution budgets that specify the maximum number of control steps before the next review, selects robot-state monitors that can trigger earlier review, and directly intervenes when corrective control is needed. Starting from subtask-duration priors, the harness accumulates and revises experience across episodes, progressively informing supervision decisions without updating the VLA weights. Across 800 evaluation episodes spanning all 16 RoboMME tasks, our harness achieves 97.1% success, with 54.9% of control steps executed without additional Astra review. These results demonstrate that high task success can coexist with reduced supervision frequency, highlighting the potential of experience-guided coordination between high-level reasoning and low-level robot control.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26742.jpg"
     },
     "tags": [
@@ -4141,7 +4141,7 @@
     "source": "arxiv",
     "title": "MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids",
     "url": "http://arxiv.org/abs/2612.26521v1",
-    "summary": "Scaling humanoid control requires executable motion across diverse inputs and robot morphologies. Yet conventional pipelines first reconstruct or generate human motion and then retarget it to each robot, creating an information bottleneck that can compound errors across two inference stages.",
+    "summary": "MooM maps monocular video, SMPL motion capture, text, and sparse keyframes into a shared motion space, then uses lightweight robot-specific decoders to predict joint trajectories directly. Across four benchmarks, it improves pose accuracy, kinetic fidelity, and keyframe adherence over retargeting pipelines, with pose gains persisting during closed-loop Unitree G1 tracking in MuJoCo. A new humanoid can handle all four input modalities by training just one decoder on motion capture.",
     "published": "2026-12-16T13:01:17+00:00",
     "updated": "2026-12-16T13:01:17+00:00",
     "authors": [
@@ -4160,7 +4160,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Scaling humanoid control requires executable motion across diverse inputs and robot morphologies. Yet conventional pipelines first reconstruct or generate human motion and then retarget it to each robot, creating an information bottleneck that can compound errors across two inference stages. We present MooM, a unified motion engine whose Many-to-one, one-to-Many architecture maps monocular video, SMPL motion capture, text, and sparse keyframes into a shared space from which lightweight decoders directly predict robot joint trajectories. We jointly train observation encoders and robot decoders under cross-embodiment kinematic supervision, using one-way stop-gradient alignment to anchor visual features to motion capture. With this interface frozen, a heading-local diffusion prior with grouped channel masks unifies text-driven synthesis, keyframe control, and cross-modal continuation without generating intermediate SMPL sequences. Across four benchmarks, MooM improves pose accuracy, kinetic fidelity, and keyframe adherence over retargeting pipelines, with pose gains persisting in closed-loop G1 tracking in MuJoCo. Training just one decoder on motion capture extends all four modalities to a new humanoid. Project page: MooM.",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Humanoid"
@@ -4186,7 +4186,7 @@
     "source": "arxiv",
     "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
     "url": "http://arxiv.org/abs/2612.25825v1",
-    "summary": "Vision-Language-Action (VLA) models perform strongly across diverse language-conditioned manipulation tasks but remain sensitive to camera viewpoint changes. Recent 3D-aware augmentation methods address this challenge by generating observations from novel viewpoints through learned view synthesis or 3D reconstruction.",
+    "summary": "SHARP makes vision-language-action policies more robust to camera shifts by applying random 2D homographies to third-person images during fine-tuning while keeping wrist-camera images and action labels fixed. It matched or approached the success rates of the evaluated view-synthesis methods at substantially lower augmentation cost, improving average success over fine-tuning without augmentation by 11.8 percentage points on RLBench, 16.4 on LIBERO, and 12.2 across two shifted camera viewpoints on a real robot.",
     "published": "2026-12-16T03:34:07+00:00",
     "updated": "2026-12-16T03:34:07+00:00",
     "authors": [
@@ -4208,7 +4208,7 @@
       "comment": "33 pages, 20 figures",
       "first_seen": "2026-12-18",
       "full_text": "Vision-Language-Action (VLA) models perform strongly across diverse language-conditioned manipulation tasks but remain sensitive to camera viewpoint changes. Recent 3D-aware augmentation methods address this challenge by generating observations from novel viewpoints through learned view synthesis or 3D reconstruction. However, generating these views is computationally expensive and requires additional pretrained models. To address these limitations, we propose SHARP (Simple Homography Augmentation for Robust Policies), a lightweight view-augmentation method that improves VLA robustness to unseen third-person camera viewpoints. For VLAs that combine third-person and wrist-camera observations, SHARP applies randomly sampled homographies to third-person images during policy finetuning while preserving the paired wrist observations and action labels. These inexpensive 2D transformations enable online augmentation of demonstrations from a single third-person viewpoint, without additional pretrained synthesis or reconstruction models. Evaluations on RLBench, LIBERO, and three real-robot tasks show that SHARP achieves success rates competitive with the evaluated view-synthesis methods at substantially lower augmentation cost. Compared with policies finetuned on the same data without augmentation, SHARP improves average success by 11.8 percentage points on RLBench and 16.4 percentage points on LIBERO across all evaluated viewpoints. On the real robot, the gain is 12.2 percentage points averaged over two shifted viewpoints. Our analyses indicate complementary roles for wrist-grounded control and geometric variation approximating viewpoint changes. These results suggest that lightweight geometric augmentation can suffice without faithful novel-view reconstruction when useful wrist observations remain available.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25825.jpg"
     },
     "tags": [
@@ -4236,7 +4236,7 @@
     "source": "arxiv",
     "title": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
     "url": "http://arxiv.org/abs/2612.25728v1",
-    "summary": "Conditional variational autoencoder (CVAE) action heads enable single-pass continuous action generation, but have largely been replaced in recent vision-language-action (VLA) systems by diffusion, flow-matching, or discrete-token heads. ACT-style CVAE heads deploy a fixed, observation-independent latent prior, creating a train-inference mismatch.",
+    "summary": "ADAPT-M keeps single-pass action generation in a CVAE action head and reduces the gap between training and deployment by predicting the latent prior from the robot’s current observations. Changing the prior alone raised success from 94.8% to 97.5% on LIBERO and from 58.3% to 65.8% on RoboTwin2.0 before reinforcement learning. Residual refinement pushed those rates to 98.6% and 79.5%, and the refined policy transferred to a physical dual-arm robot without real-robot fine-tuning.",
     "published": "2026-12-16T01:45:09+00:00",
     "updated": "2026-12-16T01:45:09+00:00",
     "authors": [
@@ -4261,7 +4261,7 @@
       "comment": "Accepted to AAAI 2027. 15 pages. Project page: https://ru-arcl.github.io/ADAPT-M/",
       "first_seen": "2026-12-18",
       "full_text": "Conditional variational autoencoder (CVAE) action heads enable single-pass continuous action generation, but have largely been replaced in recent vision-language-action (VLA) systems by diffusion, flow-matching, or discrete-token heads. ACT-style CVAE heads deploy a fixed, observation-independent latent prior, creating a train-inference mismatch. We propose ADAPT-M, a CVAE action head with an adaptive prior that predicts latent statistics from deployable observations. For a fixed posterior and decoder, the expected posterior-prior Kullback-Leibler (KL) divergence splits into an irreducible conditional-information term and a reducible prior-approximation term, and any adaptive prior family containing the fixed prior attains a KL no larger than it. Changing only the prior, ADAPT-M improves average supervised fine-tuning (SFT) success from 94.8% to 97.5% on LIBERO and from 58.3% to 65.8% on RoboTwin2.0 before any reinforcement learning. Residual refinement over the frozen adaptive-prior policy reaches 98.6% and 79.5% while cutting steps to success by 16.2%, and transfers to a physical dual-arm platform without real-robot fine-tuning. Under a matched budget, the adaptive-prior head also outperforms diffusion, flow-matching, and normalizing-flow heads, positioning adaptive-prior CVAEs as competitive and extensible VLA action heads.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25728.jpg"
     },
     "tags": [
@@ -4291,7 +4291,7 @@
     "source": "arxiv",
     "title": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
     "url": "http://arxiv.org/abs/2612.25410v1",
-    "summary": "We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation. A shared whole-body action space connects public videos, task demonstrations recorded without a robot, and teleoperated episodes.",
+    "summary": "EgoTrack learns humanoid loco-manipulation from first-person human video by replacing the demonstrator’s arms with retargeted robot arms and using 308,000 rendered episodes to pretrain a 6B-parameter model that predicts future video and motion. For task adaptation, it replays demonstrations through the humanoid’s controller in simulation, corrects wrist and pelvis commands, and pairs them with images from the resulting head-camera poses before fine-tuning on those examples and a few teleoperated demonstrations. Across three real-world tasks on a Unitree G1, EgoTrack achieved 63.2% mean process success, which gives partial credit for intermediate stages, versus 32.9% for training on teleoperation alone with the same teleoperation budget.",
     "published": "2026-12-15T19:49:01+00:00",
     "updated": "2026-12-15T19:49:01+00:00",
     "authors": [
@@ -4319,7 +4319,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation. A shared whole-body action space connects public videos, task demonstrations recorded without a robot, and teleoperated episodes. In public videos, we preserve the recorded viewpoint and replace the demonstrator's arms with robot arms that follow the retargeted motion. We use the resulting 308K rendered episodes to pretrain a 6B-parameter world action model that jointly predicts future video and motion. When a humanoid follows a demonstration, tracking errors can shift both its hands and its viewpoint. For task adaptation, we replay the retargeted motion through the deployment controller in simulation and correct wrist and pelvis commands with iterative learning control. We pair the corrected commands with simulated body states and images reconstructed from the head-camera poses of the same rollout. We adapt the model on these examples and a few teleoperated demonstrations. EgoInfra connects capture, alignment, training, and closed-loop deployment through a common episode format. We evaluate a Unitree G1 on three real-world tasks, giving partial credit for completing intermediate stages. With the same teleoperation budget, EgoTrack achieves a mean process success rate of 63.2%, compared with 32.9% for teleoperation alone. Our code and demo are coming soon.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25410.jpg"
     },
     "tags": [
@@ -4445,7 +4445,7 @@
     "source": "github",
     "title": "jgillick/genesis-forge",
     "url": "https://github.com/jgillick/genesis-forge",
-    "summary": "A modular robot training framework for Genesis inspired by Isaac Lab and Gymnasium",
+    "summary": "Genesis Forge is a modular framework for training robots in the Genesis simulator. Its design draws on Isaac Lab and Gymnasium.",
     "published": "2025-09-03T07:17:57Z",
     "updated": "2026-12-17T22:12:54Z",
     "authors": [
@@ -4464,7 +4464,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-05-18",
       "full_text": "A modular robot training framework for Genesis inspired by Isaac Lab and Gymnasium",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://raw.githubusercontent.com/jgillick/genesis-forge/main/docs/media/logo_text.png"
     },
     "tags": [
@@ -4491,7 +4491,7 @@
     "source": "arxiv",
     "title": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
     "url": "http://arxiv.org/abs/2612.26459v1",
-    "summary": "Vision-language-action policies process long visual sequences each time they predict a new action chunk. Many tokens describe the same surface and add to prediction cost, while a few patches carry distinct cues about the end effector or target.",
+    "summary": "KGOT-VLA compresses visual tokens in frozen vision-language-action policies without retraining, using visual similarity and time-aligned action queries from the previous prediction to select representative patches and merge features into them via optimal transport. On LIBERO, pruning 87.5% of visual tokens sped up prediction by 1.62× for OpenVLA-OFT and 1.20× for π₀.₅, with success rates dropping by 0.45 and 1.15 percentage points, respectively. On a physical robot, π₀.₅ matched its unpruned success rates on bottle pick-and-place and BinFill with 75% of visual tokens pruned.",
     "published": "2026-12-16T12:17:20+00:00",
     "updated": "2026-12-16T12:17:20+00:00",
     "authors": [
@@ -4512,7 +4512,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Vision-language-action policies process long visual sequences each time they predict a new action chunk. Many tokens describe the same surface and add to prediction cost, while a few patches carry distinct cues about the end effector or target. We propose KGOT-VLA, a training-free method that compresses visual tokens at the input to a frozen policy's language backbone. It probes current visual features with time-aligned action queries from the last prediction adopted by the controller. A joint affinity kernel combines visual similarity and query responses to select complementary anchors and guide optimal transport of source features to them. The compressed visual tokens retain anchor positions and use mass-dependent attention biases. We measure prediction latency on an RTX~4090. At 87.5% pruning on LIBERO, KGOT-VLA speeds up prediction by $1.62\\times$ for OpenVLA-OFT and $1.20\\times$ for $π_{0.5}$. Their success rates are 96.55% and 95.75%, compared with 97.00% and 96.90% unpruned. At 75% pruning on RoboTwin 2.0, FlashVLA $π_{0.5}$ and DM0.5 achieve $1.47\\times$ and $1.41\\times$ speedups, with success rates of 88.86% and 92.28%, respectively. On a physical robot, $π_{0.5}$ at 75% pruning succeeds in 28 of 30 bottle pick-and-place trials and 25 of 30 BinFill trials, matching its unpruned success rates on both tasks.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26459.jpg"
     },
     "tags": [
@@ -4540,7 +4540,7 @@
     "source": "arxiv",
     "title": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving",
     "url": "http://arxiv.org/abs/2612.25945v1",
-    "summary": "In real-world robot deployment, objects are often in motion and the same task repeats, so a policy must act on targets that move. Existing tabletop benchmarks for vision-language-action models mostly run in worlds that hold still. We present LIBERO-Belt, a simulated benchmark that extends LIBERO along two time axes to measure where current models stand.",
+    "summary": "LIBERO-Belt tests vision-language-action models on simulated conveyor-belt tasks where objects or their destination move at controlled speeds and a single instruction can require multiple repetitions without specifying a count. Accounting for measured inference delays in the simulation changes the model rankings, and every model struggles to generalize far beyond its training speeds or repetition counts. πΔ, a π₀.₅ variant that uses differences between frames and runs on an optimized inference path, scores 13.7 points above the strongest baseline on average and records the most successes among five policies tested on a real conveyor belt.",
     "published": "2026-12-16T05:50:11+00:00",
     "updated": "2026-12-16T05:50:11+00:00",
     "authors": [
@@ -4564,7 +4564,7 @@
       "comment": "26 pages",
       "first_seen": "2026-12-18",
       "full_text": "In real-world robot deployment, objects are often in motion and the same task repeats, so a policy must act on targets that move. Existing tabletop benchmarks for vision-language-action models mostly run in worlds that hold still. We present LIBERO-Belt, a simulated benchmark that extends LIBERO along two time axes to measure where current models stand. Objects, or their goal container, ride a conveyor belt at controlled speeds, and multi-instance scenes demand repeated cycles under an instruction that does not state the count. Every policy runs as an asynchronous server and is charged its measured inference latency in simulated time. The evaluation of six general-purpose models, two-frame variants, and two models built for moving objects yields three findings. First, a second input frame is the largest single improvement we measure on two of the three models. Second, charged latency changes the ranking of the models. Third, no model generalizes far beyond its training range on either held-out axis. The public $π_{0.5}$, finetuned with two differenced-image channels and served on an optimized path, which we call $π_Δ$, has the highest mean over the ten evaluation settings, 13.7 points above the strongest VLA baseline, the two-frame $π_{0.5}$, with the largest margins on held-out speeds and unseen repetition depths. On a real conveyor belt, $π_Δ$ has the most successes of the five deployed policies.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25945.jpg"
     },
     "tags": [
@@ -4700,7 +4700,7 @@
     "source": "github",
     "title": "fshamsfakhr/fr3-isaac-lab",
     "url": "https://github.com/fshamsfakhr/fr3-isaac-lab",
-    "summary": "Real-time RGB-only object localisation and manipulation with the Franka FR3 in NVIDIA Isaac Sim, using known object geometry without depth images or point clouds.",
+    "summary": "The Franka FR3 localises and manipulates objects in real time in NVIDIA Isaac Sim. It combines RGB images with known object geometry to estimate object locations without depth images or point clouds.",
     "published": "2026-12-01T09:07:33Z",
     "updated": "2026-12-11T18:10:02Z",
     "authors": [
@@ -4726,7 +4726,7 @@
       "license": "Apache-2.0",
       "first_seen": "2026-12-07",
       "full_text": "Real-time RGB-only object localisation and manipulation with the Franka FR3 in NVIDIA Isaac Sim, using known object geometry without depth images or point clouds.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://raw.githubusercontent.com/fshamsfakhr/fr3-isaac-lab/HEAD/readme_assets/tea-cup/sequence.webp"
     },
     "tags": [
@@ -4849,7 +4849,7 @@
     "source": "arxiv",
     "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
     "url": "http://arxiv.org/abs/2612.27068v1",
-    "summary": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions.",
+    "summary": "Lyncia-o1 learns to conduct multi-session counseling in Chinese through supervised fine-tuning and interactive reinforcement learning with a simulated client whose hidden state changes in response to the counselor’s interventions, shaping what the client discloses in later sessions. It came close to Claude Fable 5.2 under both judges on the Omni-PsyBench text track and scored 9.41 on the speech track across five simulated clients, ahead of the strongest baseline at 9.16. It also had the highest four-scale mean on PsychEval among the systems evaluated, at 7.85.",
     "published": "2026-12-16T17:55:25+00:00",
     "updated": "2026-12-16T17:55:25+00:00",
     "authors": [
@@ -4874,7 +4874,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions. We introduce Lyncia-o1, a Chinese counseling model that combines SFT with interactive reinforcement learning (RL) on Qwen3-Omni-30B-A3B. We build a simulated client whose hidden state evolves with the conversation and controls what the client discloses. We pair the simulator with a counselor agent to synthesize multi-session dialogues for SFT and check their format, speaker alternation, repetition, and skill annotations. Our RL curriculum progressively introduces reward criteria, increases client difficulty, and extends sessions before adding dynamic rubrics. On the Omni-PsyBench text track, Lyncia-o1 scored 7.45 and 9.23 under two judges, compared with 7.49 and 9.28 for Claude Fable 5.2, the highest-scoring system under both. On the speech track, Lyncia-o1 with Talker scored 9.41 across five simulated clients, compared with 9.16 for the highest-scoring baseline, Claude Opus 5.5 with text-to-speech synthesis. On PsychEval, Lyncia-o1 achieved the highest four-scale mean among the systems we evaluated (7.85). We release the model and training code at https://github.com/Lingxi-mental-health/Lyncia-o1",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.27068.jpg"
     },
     "tags": [
@@ -4902,7 +4902,7 @@
     "source": "arxiv",
     "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
     "url": "http://arxiv.org/abs/2612.27067v1",
-    "summary": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance.",
+    "summary": "MolmoWeb2 is a fully open family of 2B–27B visual agents that operate a browser, with an 8 GB GPU memory requirement for the smallest model. Reinforcement learning on live websites delivered the largest gains, cutting repetition loops and teaching the agents to backtrack after mistakes, while an asynchronous training loop with a single-call LLM judge made each RL step about three times as fast as in OpenWebRL. The 27B model scored 75.3% on Online-Mind2Web and fully solved 46.0% of the long-horizon tasks in Odysseys.",
     "published": "2026-12-16T17:54:57+00:00",
     "updated": "2026-12-16T17:54:57+00:00",
     "authors": [
@@ -4929,7 +4929,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual web agents at 2B, 4B, 9B, and 27B parameters that sits on the Pareto frontier of size and performance. MolmoWeb2-27B is competitive with GPT-6.2 Astra and Fable 5.2, reaching 75.3% on Online-Mind2Web and perfectly solving 46.0% of tasks on the long-horizon Odysseys benchmark, while MolmoWeb2-2B, the smallest released web agent, needs 8GB of GPU memory and runs on consumer hardware. We analyze every stage of the recipe: training data, harness design, supervised fine-tuning (SFT), reinforcement learning (RL), and safety. RL on live websites drives the largest gains. An asynchronous training loop with a single-call LLM judge as reward makes each RL step about 3x faster than the synchronous OpenWebRL loop it builds on, and RL fixes the main failure modes of the SFT model: repetition loops drop by up to 3.7x, and the agent finishes with an answer far more often (64.7% to 84.2% on DeepShop) while requiring fewer steps. RL also brings out behaviors SFT does not: the agent backtracks to recover from mistakes and reasons 3-4x more per step, lifting the 27B model from 32.7% to 41.6% on WebTailBench2. Safety is cheap to add and robust to RL: a small amount of refusal data in SFT is enough for the 2B model to refuse 96.7% of harmful tasks on WebTailBench-Refusals, and RL, which rewards task success alone, lowers this rate only slightly. We release the final models, intermediate checkpoints, data, and code, along with a Chrome extension for running MolmoWeb2 directly in the browser.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.27067.jpg"
     },
     "tags": [
@@ -5029,7 +5029,7 @@
     "source": "arxiv",
     "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
     "url": "http://arxiv.org/abs/2612.25986v1",
-    "summary": "Recent vision-language-action (VLA) models leverage future prediction to enhance robotic manipulation. However, many existing approaches predict future observations from vision-language representations, leaving the relationship between actions and the resulting environmental changes largely implicit.",
+    "summary": "EffectVLA trains a robot policy’s action expert to predict how its actions will change the scene in latent visual space. This auxiliary objective adds no computation at inference, and the method extends to dexterous bimanual manipulation with structured action representations and paired action refinement. EffectVLA performs competitively on LIBERO, LIBERO-Plus, and DexJoCo, with gains across several generalization and dexterous manipulation settings.",
     "published": "2026-12-16T06:26:45+00:00",
     "updated": "2026-12-16T06:26:45+00:00",
     "authors": [
@@ -5048,7 +5048,7 @@
       "comment": "13 pages, 3 figures, 9 tables",
       "first_seen": "2026-12-18",
       "full_text": "Recent vision-language-action (VLA) models leverage future prediction to enhance robotic manipulation. However, many existing approaches predict future observations from vision-language representations, leaving the relationship between actions and the resulting environmental changes largely implicit. We introduce EffectVLA, a framework that grounds action representations through action-conditioned effect prediction. Rather than directly predicting future observations, EffectVLA predicts action-induced changes in latent visual space from the internal representations of the action expert, explicitly connecting action generation with its observable consequences. This auxiliary objective requires no additional computation during inference. We further extend EffectVLA to high-dimensional dexterous manipulation through structured bimanual action representations and paired action refinement. Experiments on LIBERO, LIBERO-Plus, and DexJoCo demonstrate competitive performance, with improvements across multiple generalization and dexterous manipulation settings.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25986.jpg"
     },
     "tags": [
@@ -5485,7 +5485,7 @@
     "source": "news",
     "title": "中 휴머노이드 로봇 관련 기업 1500개 넘어서",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50166",
-    "summary": "중국에서 휴머노이드 로봇 관련 사업을 영위하는 기업 수가 1500개를 넘어섰다는 통계가 나왔다.16일 중국 언론 차이중서가 인용한 중국 기업 정보 플랫폼 치차차(企查查) 데이터에 따르면, 14일 기준 중국 휴머노이드 로봇 관련 기업이 1549개에 이른 것으로 나타났다.등록 기업 수는 2022년 이래 급속히 성장했다. 특히 2024년 등록 기업 수는 전년 대비 41.86% 늘어나면서 2016년 이래 가장 높은 증가율을 보였다. 2025년 등록 수는 전년 대비 32.7% 늘어나 연간 등록 기업 수 역대 최대치를 기록했다. 휴머노이드 관",
+    "summary": "China now has 1,549 companies engaged in humanoid robotics, according to business registry data from Qichacha. New registrations rose 41.86% year over year in 2024, the fastest growth since 2016, then climbed another 32.7% in 2025 to set a record for annual registrations.",
     "published": "2026-12-18T00:34:47+00:00",
     "updated": "2026-12-18T00:34:47+00:00",
     "authors": [
@@ -5495,7 +5495,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "중국에서 휴머노이드 로봇 관련 사업을 영위하는 기업 수가 1500개를 넘어섰다는 통계가 나왔다.16일 중국 언론 차이중서가 인용한 중국 기업 정보 플랫폼 치차차(企查查) 데이터에 따르면, 14일 기준 중국 휴머노이드 로봇 관련 기업이 1549개에 이른 것으로 나타났다.등록 기업 수는 2022년 이래 급속히 성장했다. 특히 2024년 등록 기업 수는 전년 대비 41.86% 늘어나면서 2016년 이래 가장 높은 증가율을 보였다. 2025년 등록 수는 전년 대비 32.7% 늘어나 연간 등록 기업 수 역대 최대치를 기록했다. 휴머노이드 관",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50166_106586_634.jpeg"
     },
     "tags": [
@@ -5522,7 +5522,7 @@
     "source": "news",
     "title": "Interview: Humanoid robot hands face a manufacturing test as production scales",
     "url": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/",
-    "summary": "MISUMI Americas executive Todd Taylor discusses the engineering, manufacturing and service challenges behind dexterous humanoid robot hands.",
+    "summary": "MISUMI Americas executive Todd Taylor discusses what it takes to engineer dexterous hands for humanoid robots, manufacture them at scale, and service them in the field. As production ramps up, the challenge extends beyond getting a prototype to move with dexterity to making hands that can be built consistently and kept working.",
     "published": "2026-12-17T18:14:12+00:00",
     "updated": "2026-12-17T18:14:12+00:00",
     "authors": [
@@ -5532,7 +5532,7 @@
       "feed": "Robotics and Automation News",
       "first_seen": "2026-12-18",
       "full_text": "MISUMI Americas executive Todd Taylor discusses the engineering, manufacturing and service challenges behind dexterous humanoid robot hands.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/MISUMI-Americas-humanoid-parts-1.jpeg"
     },
     "tags": [
@@ -5655,7 +5655,7 @@
     "source": "arxiv",
     "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
     "url": "http://arxiv.org/abs/2612.26246v1",
-    "summary": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck.",
+    "summary": "HOI2ROI lets a humanoid execute indoor pick-and-place motions from an off-the-shelf human–object interaction generator. It steers the SONIC motion tracker online to stay in sync and avoid obstacles, switching to a version fine-tuned on flawed motion references when the robot needs to interact with an object. On the 346-task HOI2ROI-Bench, pickup success rose from 0% to 88.7% in single rooms and 87.1% in multi-room houses, and the system achieved 88.3% on a real Unitree G1.",
     "published": "2026-12-16T09:50:39+00:00",
     "updated": "2026-12-16T09:50:39+00:00",
     "authors": [
@@ -5684,7 +5684,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26246.jpg"
     },
     "tags": [
@@ -5712,7 +5712,7 @@
     "source": "arxiv",
     "title": "Extending Behavior Foundation Models for Interaction-Aware Humanoid Control",
     "url": "http://arxiv.org/abs/2612.26057v1",
-    "summary": "Humanoid control requires accurate responses to diverse commands, coordinated whole-body motion, and robust generalization across environments. Behavior Foundation Models (BFMs) have recently emerged as a promising paradigm for achieving these capabilities.",
+    "summary": "ExtendBFM pretrains a humanoid controller to coordinate whole-body motion under kinematic constraints while learning how the environment responds to the robot’s actions. Its control interface specifies when and where contact should occur without naming what the robot should touch. Across simulation and real-world experiments, ExtendBFM improved performance on both locomotion and interaction tasks.",
     "published": "2026-12-16T07:30:06+00:00",
     "updated": "2026-12-16T07:30:06+00:00",
     "authors": [
@@ -5735,7 +5735,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Humanoid control requires accurate responses to diverse commands, coordinated whole-body motion, and robust generalization across environments. Behavior Foundation Models (BFMs) have recently emerged as a promising paradigm for achieving these capabilities. By decoupling behavior learning from task specifications, BFMs enable large-scale pretraining of general humanoid controllers that respond reliably to diverse behavioral specifications. Despite their strong performance in locomotion, however, existing BFMs struggle to achieve comparable proficiency in interaction tasks. In this work, we present \\textbf{ExtendBFM}, a novel pretraining framework that extends BFMs to interaction-aware humanoid control. First, we identify limitations in the existing pretraining paradigm and introduce a unified objective that jointly learns how the humanoid should satisfy kinematic constraints through coordinated whole-body motions and how the surrounding environment should evolve in response to the humanoid's behavior. Second, we extend the current control interface with reference contact labels that convey when and where contact is expected without exposing the contacted entity, preserving a humanoid-centric formulation while providing sufficient expressiveness to capture diverse interaction patterns. Third, we conduct extensive experiments in simulation and the real world to validate the proposed unified paradigm and control interface design, and develop a deployment scheme that delineates the role of BFMs in sim-to-real transfer. Our method achieves superior performance across both locomotion and interaction tasks, establishing ExtendBFM as a promising step toward general-purpose humanoid whole-body control.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26057.jpg"
     },
     "tags": [
@@ -5763,7 +5763,7 @@
     "source": "arxiv",
     "title": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
     "url": "http://arxiv.org/abs/2612.25782v1",
-    "summary": "How reliably can robots retrieve objects from cluttered shelves, drawers, and deep bins without collisions? We audit six manipulation paradigms on 52 FetchBench tasks in 74 runs, including 64 open-source runs on NVIDIA GeForce RTX 4090 GPUs and 10 local runs (five pairs) with computer-use agents powered by two cloud model families.",
+    "summary": "FetchBench++ compares six approaches to retrieving objects from cluttered shelves, drawers, and deep bins across 52 tasks, using exact mesh checks to catch collisions. GraspGen with VAMP RRT-Connect solved 11 of 52 tasks from partial point clouds without oracle grasps, while OMPL RRT-Connect solved 33 of 52 when given exact meshes and oracle grasps. Adding depth-based pregrasp poses, lateral alignment, and VAMP planning raised a GUI agent’s collision-free retrieval rate from 3.8% to 25.0%.",
     "published": "2026-12-16T02:48:10+00:00",
     "updated": "2026-12-16T02:48:10+00:00",
     "authors": [
@@ -5780,7 +5780,7 @@
       "comment": "19 pages, 5 figures, 10 tables. Interactive leaderboard at https://irmvlab.github.io/fetchbench-leaderboard/ and protocol SDK at https://github.com/IRMVLab/fetchbench-protocol",
       "first_seen": "2026-12-18",
       "full_text": "How reliably can robots retrieve objects from cluttered shelves, drawers, and deep bins without collisions? We audit six manipulation paradigms on 52 FetchBench tasks in 74 runs, including 64 open-source runs on NVIDIA GeForce RTX 4090 GPUs and 10 local runs (five pairs) with computer-use agents powered by two cloud model families. We measure strictly collision-free retrieval (StrictCF) using exact triangle-mesh checks with FCL. With partial point clouds and no ground-truth grasps, the best open-source modular pipeline, GraspGen + VAMP RRT-Connect, solves 21.2% of tasks (11/52). Given oracle grasps, OMPL RRT-Connect leads on exact meshes at 63.5% (33/52). On partial point clouds, Neural MP (30.8%), OMPL (28.8%), and VAMP (26.9%) differ by at most two tasks. With OMPL held fixed, VN-EdgeGraspNet leads 6-DoF grasp generation on exact meshes (48.1%) and ties EdgeGraspNet on partial point clouds (17.3%). Under occlusion, three GraspNet-1Billion detectors score 7.7% to 13.5%. Three zero-shot vision-language-action models score 0.0%, while Fast-RUA-4B and Fast-RUA-9B each reach 15.4% (8/52) with VAMP. Computer-use agents relying on Cartesian GUI clicks alone achieve 0.0% to 3.8% and solve none of 22 shelf tasks. Adding depth-based pregrasp poses, lateral alignment, and VAMP planning raises gpt-6.3-astra's StrictCF score from 3.8% to 25.0% (13/52, including 6/22 shelf tasks) via Codex CLI. With streaming Freefall, the same model scores 42.3% under the original protocol but only 13.5% under StrictCF, a gap of 28.8 percentage points. DeepSeek-V4.1-Flash reaches 9.6% StrictCF with maximum reasoning and no time cap, versus 0.0% with low reasoning and a 300 s cap. These results suggest combining closed-loop control with semantic and geometric planning and local contact skills. We release FetchBench++, our drop-free 35 N MuJoCo evaluation stack, and a signed public leaderboard.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25782.jpg"
     },
     "tags": [
@@ -5808,7 +5808,7 @@
     "source": "arxiv",
     "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
     "url": "http://arxiv.org/abs/2612.25287v1",
-    "summary": "Robot-use agents powered by foundation models have emerged as a promising paradigm for general-purpose robotic manipulation, bringing strong reasoning and planning capabilities to physical tasks. However, their substantial inference latency threatens reliable deployment in dynamic environments where scenes evolve continuously under finite temporal windows.",
+    "summary": "RUABench tests robot-use agents on 73 dynamic manipulation task configurations across four robot embodiments, keeping the simulation moving while agents think so that inference delays can cause them to miss their window to act. Performance drops sharply under real-time constraints, and the gains from deeper reasoning shrink as agents spend much of their available time waiting for inference to finish.",
     "published": "2026-12-15T18:59:24+00:00",
     "updated": "2026-12-15T18:59:24+00:00",
     "authors": [
@@ -5870,7 +5870,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Robot-use agents powered by foundation models have emerged as a promising paradigm for general-purpose robotic manipulation, bringing strong reasoning and planning capabilities to physical tasks. However, their substantial inference latency threatens reliable deployment in dynamic environments where scenes evolve continuously under finite temporal windows. Existing manipulation benchmarks either freeze simulation during inference or approximate latency without capturing continuous closed-loop interaction, obscuring how decision delays govern execution. To bridge this gap, we introduce the Robot-Use Agent Benchmark (RUABench), comprising 73 dynamic task configurations across household, logistics, and laboratory scenarios, four robot embodiments pairing single or dual arms with grippers or dexterous hands, and five core manipulation capabilities. Across four progressive timing modes from offline execution to real-time pacing, RUABench binds physical simulation time to wall-clock inference latency so that action timing becomes a direct criterion for task success. To sustain accurate real-time simulation, we introduce systematic runtime optimizations with strict timing monitoring and a unified non-blocking interface. Evaluating representative robot-use agents and end-to-end policies reveals steep real-time degradation and complementary trade-offs between generalization and responsiveness across paradigms. Our diagnostic analysis further shows that while deeper reasoning brings substantial gains under relaxed timing, its advantage over low-effort reasoning narrows sharply under real-time deadlines, as synchronous turn-based execution leaves most online time blocked on inference. The project page is available at https://ruabench.github.io/ .",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25287.jpg"
     },
     "tags": [
@@ -5899,7 +5899,7 @@
     "source": "news",
     "title": "Why this robot has magnet grippers instead of fingers",
     "url": "https://www.youtube.com/watch?v=hj4gCmnuCgM",
-    "summary": "Many components of a car are made of multiple pieces of stamped and formed sheet metal that are welded together. Moving and assembling those metal pieces before welding is an ideal task for autonomous robots. People currently pick up and move sheet metal parts by hand, wearing safety gloves, of course!",
+    "summary": "Toyota Research Institute roboticist Lukas Kaul demonstrates how factory robots use magnetic grippers to pick up and position stamped sheet-metal car parts before welding. The magnets give the robot a simple way to hold the parts securely without having to mimic a worker’s gloved hand.",
     "published": "2026-12-17T16:00:33+00:00",
     "updated": "2026-12-17T16:00:33+00:00",
     "authors": [
@@ -5911,7 +5911,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/hj4gCmnuCgM/hqdefault.jpg",
       "first_seen": "2026-12-18",
       "full_text": "Many components of a car are made of multiple pieces of stamped and formed sheet metal that are welded together. Moving and assembling those metal pieces before welding is an ideal task for autonomous robots. People currently pick up and move sheet metal parts by hand, wearing safety gloves, of course! But a robot’s hands, or “end effectors,” as roboticists call them, can be simpler. For Lukas Kaul, a robotics researcher at TRI, the most useful end-effector isn’t always a five-fingered humanoid hand. For certain industrial tasks, like moving sheet metal components, magnetic grippers are the best solution. In this video, Kaul explains how he and his robotics colleagues deploy these magnetic hands for smart manipulation in factory settings.",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Manipulator",
@@ -5938,7 +5938,7 @@
     "source": "arxiv",
     "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
     "url": "http://arxiv.org/abs/2612.26425v1",
-    "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.",
+    "summary": "TwinTrial measures how often action-conditioned world models agree with the real robot by starting imagined rollouts from the same initial frames as 419 real Franka DROID trials across three policies. A model could rank all three policies correctly while getting 46% of individual verdicts wrong, and closed-loop agreement was just 48–52%, compared with 71% between repeated real trials. Pretraining on egocentric human video and longer post-training reduced false failures, but single-rollout confidence signals still missed convincing-looking failures on trials the real robot had completed successfully.",
     "published": "2026-12-16T11:52:18+00:00",
     "updated": "2026-12-16T11:52:18+00:00",
     "authors": [
@@ -5960,7 +5960,7 @@
       "comment": "25 pages, 10 figures, 20 tables. Supplementary material included as appendix",
       "first_seen": "2026-12-18",
       "full_text": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, and real policy rollouts. We find that correlation is not agreement: a world model can rank policies in the exact real order ($τ=1$) while getting 46% of its verdicts wrong and underestimating success rates by 43 points. Even on measured motion, world models reproduce only 39-61% of real verdicts, and almost all errors are real successes rendered as clean failures, contrary to the optimism reported in prior work. In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from. Finally, single-rollout trust signals catch degraded videos and hesitant verdicts but miss the clean false failures on which the judge is most confident, so they must be validated against real outcomes for each world model.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26425.jpg"
     },
     "tags": [
@@ -5988,7 +5988,7 @@
     "source": "arxiv",
     "title": "EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
     "url": "http://arxiv.org/abs/2612.26362v1",
-    "summary": "Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs.",
+    "summary": "EventGate helps a robot infer when a person might need assistance by focusing on moments when their manipulation task changes state. Its InteractFormer combines object-centric prediction with hand–object interaction weighting to pinpoint those transitions amid background motion, so the robot only reasons about assistance during selected windows. Experiments in dynamic assembly scenes, real-world manipulation tasks, and physical tool delivery showed that this selective reasoning can reduce redundant inference while supporting timely assistance.",
     "published": "2026-12-16T11:01:12+00:00",
     "updated": "2026-12-16T11:01:12+00:00",
     "authors": [
@@ -6005,7 +6005,7 @@
       "comment": "9 pages, 4 figures",
       "first_seen": "2026-12-18",
       "full_text": "Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs. In dynamic workspaces, background motion can obscure task-state transitions, and continuous semantic reasoning incurs computation outside task-relevant event windows. We propose EventGate, a world model-based gating framework that selects event windows from observed human behavior for targeted assessment of assistance needs. The proposed InteractFormer combines object-centric prediction with hand--object interaction weighting to localize task-state transitions within coarse motion intervals. Evaluations spanning dynamic assembly scenes, real-world manipulation tasks, and physical tool delivery demonstrate the feasibility of the proposed framework. By restricting semantic reasoning to selected event windows, EventGate limits redundant inference and supports timely proactive robotic assistance.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26362.jpg"
     },
     "tags": [
@@ -6161,7 +6161,7 @@
     "source": "news",
     "title": "[제6회 국방로봇학회 학술대회] 기조강연-조규진 서울대 교수, “피지컬 AI 시대 로봇 경쟁력, 현장·사람·제도가 돌리는 플라이휠에서 나온다”",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50173",
-    "summary": "[제주=조규남 전문기자] “피지컬 AI 시대의 로봇 경쟁력은 기술 자체에만 있는 것이 아니라 기술을 지속적으로 만들어내고 발전시키는 선순환 구조에서 나온다. 현장에서 문제를 정의하고, 솔루션을 개발해 적용하고, 피드백을 받아 개선하는 과정을 얼마나 빠르게 반복할 수 있느냐가 중요하다.”조규진 서울대 기계공학부 교수 겸 서울대 로보틱스연구소 소장은 17일 열린 제6회 국방로봇학회 학술대회에서 ‘피지컬 AI 시대, 로봇 경쟁력은 어디서 오는가: 현장·사람·제도가 돌리는 플라이휠’을 주제로 기조강연을 하고, 한국 로봇산업의 미래 경쟁력",
+    "summary": "At the sixth Defense Robotics Society conference, Seoul National University professor Kyu-Jin Cho argued that South Korea’s robotics competitiveness in the physical AI era depends on how quickly teams can turn problems from the field into deployed solutions and improve them using feedback. He described this cycle as a flywheel driven by real-world deployment, people, and institutions, with each round helping teams build better robots.",
     "published": "2026-12-18T03:15:53+00:00",
     "updated": "2026-12-18T03:15:53+00:00",
     "authors": [
@@ -6171,7 +6171,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "[제주=조규남 전문기자] “피지컬 AI 시대의 로봇 경쟁력은 기술 자체에만 있는 것이 아니라 기술을 지속적으로 만들어내고 발전시키는 선순환 구조에서 나온다. 현장에서 문제를 정의하고, 솔루션을 개발해 적용하고, 피드백을 받아 개선하는 과정을 얼마나 빠르게 반복할 수 있느냐가 중요하다.”조규진 서울대 기계공학부 교수 겸 서울대 로보틱스연구소 소장은 17일 열린 제6회 국방로봇학회 학술대회에서 ‘피지컬 AI 시대, 로봇 경쟁력은 어디서 오는가: 현장·사람·제도가 돌리는 플라이휠’을 주제로 기조강연을 하고, 한국 로봇산업의 미래 경쟁력",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50173_106621_1333.png"
     },
     "tags": [
@@ -6198,7 +6198,7 @@
     "source": "news",
     "title": "π₁: Expanding the Horizon of Physical Autonomy",
     "url": "https://www.youtube.com/watch?v=4-RioE5w_tM",
-    "summary": "With π₁, we're moving beyond robots that perform individual skills toward robots that can carry out entire tasks independently.",
+    "summary": "Physical Intelligence introduced π₁, a multimodal robot foundation model trained jointly on robot actions, images, videos, and language. From a single detailed prompt, it can plan and execute a multistep physical task and recover from mistakes along the way. In unseen environments, π₁ extended the company’s reported task horizon from 39 seconds to nearly seven minutes, and the team adapted it to tasks such as putting away groceries and assembling wire harnesses.",
     "published": "2026-12-17T17:02:52+00:00",
     "updated": "2026-12-17T17:02:52+00:00",
     "authors": [
@@ -6210,7 +6210,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4-RioE5w_tM/hqdefault.jpg",
       "first_seen": "2026-12-18",
       "full_text": "With π₁, we're moving beyond robots that perform individual skills toward robots that can carry out entire tasks independently. Given a single, detailed prompt, π₁ can reason through what needs to be done, execute precise physical actions, and recover from mistakes along the way. π₁ is our new action-native multimodal foundation model, trained jointly on robotic actions, images, videos, and language. This approach enables the model to combine high-level reasoning and planning with dexterous manipulation. Across a diverse set of tasks in unseen environments, π₁ achieves a physical task horizon of nearly 7 minutes, up from 39 seconds for our previous best model. We also demonstrate how π₁ can be adapted to challenging real-world tasks, from preparing meals and putting away groceries to assembling wire harnesses and dialing in espresso. Learn more on our blog post: pi.website/pi1 Interested in collaborating or joining our team? Reach out at research@physicalintelligence.company",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#VLA",
@@ -6237,7 +6237,7 @@
     "source": "news",
     "title": "Upbeat Technology Debuts Trina Twins at CES 2027 to Help Humanoid Robots Detect Slip Before Objects Fall",
     "url": "http://www.RoboticsTomorrow.com/news/2026/12/17/upbeat-technology-debuts-trina-twins-at-ces-2027-to-help-humanoid-robots-detect-slip-before-objects-fall-/27532",
-    "summary": "Fingertip-sized vibration sensing and ultra-low-power edge AI enable more reliable grip and delicate object handling",
+    "summary": "Upbeat Technology introduced Trina Twins for humanoid robots at CES 2027. The system uses fingertip-sized vibration sensors and ultra-low-power edge AI to detect when an object starts to slip, giving the robot time to adjust its grip before the object falls and helping it handle delicate items.",
     "published": "2026-12-17T12:40:47+00:00",
     "updated": "2026-12-17T12:40:47+00:00",
     "authors": [],
@@ -6245,7 +6245,7 @@
       "feed": "Robotics Tomorrow",
       "first_seen": "2026-12-18",
       "full_text": "Fingertip-sized vibration sensing and ultra-low-power edge AI enable more reliable grip and delicate object handling",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://www.roboticstomorrow.com/images/facebooknews.jpg"
     },
     "tags": [
@@ -6272,7 +6272,7 @@
     "source": "news",
     "title": "브릴스, 로봇·피지컬 AI로 중동 제조·에너지 사업 확대… 에너지엑스와 현지 AI 팩토리 구축 협력",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50155",
-    "summary": "로봇 모듈화 플랫폼 기반 솔루션 전문기업 브릴스(468670)가 한국 에너지 기술 기업 에너지엑스(EnergyX)와 지난 9일(현지시간) 카타르 도하에서 업무협약(MOU)을 체결하고, 피지컬 AI 기반 로봇 기술을 활용한 제조·에너지 분야 사업 확대에 나선다고 17일 밝혔다. 첫 협력으로 에너지엑스가 카타르에 추진 중인 AI 팩토리 구축에 참여하며, 이를 시작으로 카타르 제조·에너지 산업 전반으로 사업 영역을 넓혀갈 계획이다.에너지엑스는 AI 기반 건물 에너지 최적화 기술을 보유한 한국 에너지 기술 기업으로, 카타르를 글로벌 사업의",
+    "summary": "Brills signed an agreement with Korean energy technology company EnergyX in Doha to bring its modular robotics and physical AI technology to manufacturing and energy projects in Qatar. The first project is EnergyX’s planned AI factory, which Brills sees as a starting point for expanding into Qatar’s wider manufacturing and energy sectors.",
     "published": "2026-12-17T10:28:35+00:00",
     "updated": "2026-12-17T10:28:35+00:00",
     "authors": [
@@ -6282,7 +6282,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "로봇 모듈화 플랫폼 기반 솔루션 전문기업 브릴스(468670)가 한국 에너지 기술 기업 에너지엑스(EnergyX)와 지난 9일(현지시간) 카타르 도하에서 업무협약(MOU)을 체결하고, 피지컬 AI 기반 로봇 기술을 활용한 제조·에너지 분야 사업 확대에 나선다고 17일 밝혔다. 첫 협력으로 에너지엑스가 카타르에 추진 중인 AI 팩토리 구축에 참여하며, 이를 시작으로 카타르 제조·에너지 산업 전반으로 사업 영역을 넓혀갈 계획이다.에너지엑스는 AI 기반 건물 에너지 최적화 기술을 보유한 한국 에너지 기술 기업으로, 카타르를 글로벌 사업의",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50155_106567_431.jpg"
     },
     "tags": [
@@ -6309,7 +6309,7 @@
     "source": "arxiv",
     "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
     "url": "http://arxiv.org/abs/2612.27170v1",
-    "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can substantially degrade task success.",
+    "summary": "L1FT fine-tunes pretrained world action models to predict an entire action chunk in one denoising pass by applying an L1 loss directly to demonstrated action chunks. Across FastWAM, ImageWAM, and FasterWAM, it matched or exceeded the original multi-step policies’ success rates on LIBERO and RoboTwin 2.0 while delivering 3.3–4.3× speedups on RoboTwin 2.0. FastWAM also preserved task success in real-world dynamic grasping.",
     "published": "2026-12-16T18:43:51+00:00",
     "updated": "2026-12-16T18:43:51+00:00",
     "authors": [
@@ -6337,7 +6337,7 @@
       "comment": "Project page: https://haodong2000.github.io/L1FT",
       "first_seen": "2026-12-18",
       "full_text": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can substantially degrade task success. We introduce L1FT ($L_1$-based one-step fine-tuning), a simple fine-tuning recipe that turns pretrained WAMs from iterative action denoising to one-pass prediction. L1FT directly supervises one-step denoised actions with only an $L_1$ loss against demonstrated action chunks. It retains the architecture, task conditioning, and non-action training objectives, without relying on teacher distillation or additional critic models. We evaluate L1FT on FastWAM, ImageWAM, and FasterWAM, where multi-step action denoising dominates the inference time. On LIBERO and RoboTwin 2.0, L1FT matches or exceeds all three models' original multi-step success rates with one-pass action prediction. On RoboTwin 2.0, it improves success over native one-step denoising by 22.2, 57.4, and 24.6 percentage points, respectively, and achieves 3.3$\\sim$4.3$\\times$ speedups over the original multi-step policies. With hardware acceleration, the speedup further becomes 15.6$\\sim$24.4$\\times$ (I/O excluded). Real-world dynamic grasping results with FastWAM also support L1FT's ability to replace iterative action denoising with one-pass prediction while preserving task success. Project page: https://haodong2000.github.io/L1FT.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.27170.jpg"
     },
     "tags": [
@@ -6571,7 +6571,7 @@
     "source": "arxiv",
     "title": "EventReasoner: Event-based Visual Reasoning with Verifiable Rewards",
     "url": "http://arxiv.org/abs/2612.26759v1",
-    "summary": "Event cameras capture visual changes with high temporal resolution and dynamic range, but understanding event observations requires more than recognizing objects or describing scenes. Event-conditioned reasoning raises two challenges: questions must require evidence from the events, and models must learn from the correctness of their own inferences.",
+    "summary": "EventReasoner trains models to reason from event-camera recordings using 24,000 questions that identify objects through contextual, functional, or spatial clues, after filtering out questions a text-only language model could answer. It uses group relative policy optimization to reward correct answers, raising accuracy from 19.10% after supervised fine-tuning to 32.00% on 4,000 validation questions, and extends the same approach to counting, direction, and distance tasks in event videos.",
     "published": "2026-12-16T15:15:50+00:00",
     "updated": "2026-12-16T15:15:50+00:00",
     "authors": [
@@ -6590,7 +6590,7 @@
       "comment": "5 pages, 5 figures",
       "first_seen": "2026-12-18",
       "full_text": "Event cameras capture visual changes with high temporal resolution and dynamic range, but understanding event observations requires more than recognizing objects or describing scenes. Event-conditioned reasoning raises two challenges: questions must require evidence from the events, and models must learn from the correctness of their own inferences. We present EventReasoner, which addresses them through reasoning-oriented data construction and reinforcement learning with verifiable rewards. We construct EventReasoner-24K, 24,000 questions on N-ImageNet recordings that refer to target objects through contextual, functional, or spatial cues, keep category labels as verifiable answers, and exclude questions answerable by a text-only language model. We then apply group relative policy optimization, which rewards model-generated answers for their correctness, and extend it to counting, direction, and distance tasks on event videos. On the 4,000 validation questions, EventReasoner improves accuracy from 19.10% after supervised fine-tuning to 32.00%. Code and data are available at https://github.com/GregXu247/EventReasoner.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26759.jpg"
     },
     "tags": [
@@ -6618,7 +6618,7 @@
     "source": "news",
     "title": "Atlas Doing End-to-End Work at HMGMA | Boston Dynamics",
     "url": "https://www.youtube.com/watch?v=icy5PYYiqi8",
-    "summary": "Atlas recently completed another POC deployment at HMGMA, conducting full end to end sequencing workflows.",
+    "summary": "In a pilot at HMGMA, Boston Dynamics’ Atlas humanoid took work orders from the manufacturing execution system and carried out the full parts-sequencing workflow, locating parts, scanning barcodes, and placing each part in its assigned location. Operators could track performance and work metrics in Orbit while Atlas handled exceptions such as dropped parts autonomously, showing how the robot can manage disruptions within a factory workflow.",
     "published": "2026-12-16T15:00:01+00:00",
     "updated": "2026-12-16T15:00:01+00:00",
     "authors": [
@@ -6630,7 +6630,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/icy5PYYiqi8/hqdefault.jpg",
       "first_seen": "2026-12-18",
       "full_text": "Atlas recently completed another POC deployment at HMGMA, conducting full end to end sequencing workflows. For this pilot, Atlas was ingesting work from Manufacturing Execution Systems, finding and placing specific parts in the correct locations, scanning bar codes, displaying performance and work metrics through Orbit for operators, and managing exceptions like dropped parts autonomously. Aya Durbin, Director of Product - Atlas and Daniel Martin, Tech Lead - Data Flywheel discuss what’s new in this deployment, how we’re building general purpose robots and AI, and what humanoids need to deliver value for real customers. Learn more about agents for long horizon workflows: https://bit.ly/4ALsDq2",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Humanoid"
@@ -6656,7 +6656,7 @@
     "source": "arxiv",
     "title": "Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning",
     "url": "http://arxiv.org/abs/2612.25726v1",
-    "summary": "Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measuring their quality is essential. There is no single correct way to segment or caption a video since event boundaries can be ambiguous, and descriptions can vary in detail.",
+    "summary": "Quorum benchmarks egocentric video captioning on 25 hours of footage, using ten independent human annotations per clip to score goal boundaries and captions according to how many annotators agree, with finer hand–object action annotations on a 10-hour subset. Using a single reference, the choice of annotator changed which of two captions scored higher in a third of comparisons. The best models matched human annotators at segmenting goals but misidentified actions or objects two to three times as often.",
     "published": "2026-12-16T01:41:44+00:00",
     "updated": "2026-12-16T01:41:44+00:00",
     "authors": [
@@ -6684,7 +6684,7 @@
       "comment": "9 pages main paper (6 figures, 2 tables), 90 pages total including references and appendices",
       "first_seen": "2026-12-18",
       "full_text": "Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measuring their quality is essential. There is no single correct way to segment or caption a video since event boundaries can be ambiguous, and descriptions can vary in detail. Existing benchmarks typically score against one reference annotation, treating legitimate variation as error. We introduce Quorum, 25 hours of in-the-wild egocentric video from 19 different environments. Ten annotators independently segment and caption each clip from scratch, at two levels of granularity: higher-order goals over all 25 hours, and the hand-object actions that achieve them, over a 10-hour subset. In total, we provide 250 and 100 respective hours of reference annotation from about 7,700 hours of annotation effort. While annotators vary widely over how finely to segment, where to segment, and what content to mention, an audit against the video finds their captions wrong far less often than they differ, so most of this diversity is due to legitimate annotator choice. We introduce segmentation and caption metrics that credit each boundary and each described event by how many annotators agree with it. With a single reference, the choice of annotator changes which of two captions scores higher in a third of cases under our metric. The best models segment goals as well as annotators but fall short in what they describe, misidentifying the action or object two to three times as often. Different models also tend to miss the same events, so scoring models against model-drafted references would likely hide these omissions. To let models be scored against a wide range of human annotation rather than a single or model-drafted reference, we release the multi-reference egocentric video annotations, the evaluation metric, and a leaderboard.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.25726.jpg"
     },
     "tags": [
@@ -6899,7 +6899,7 @@
     "source": "news",
     "title": "中 이스툰, 홍콩과기대와 '산업 피지컬 AI 연구소' 세웠다",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50167",
-    "summary": "중국 주요 산업용 로봇 기업이 홍콩 대학과 피지컬 AI 공동 연구에 나선다.17일 중국 로봇 전문 포털 중국로봇망에 따르면 홍콩과학기술대(이하 홍콩과기대)와 이스툰(ESTUN, 埃斯顿)이 협력해 '산업 피지컬 AI 공동 실험실'을 설립했다. 실험실은 홍콩과기대에서 개최됐다. 양측이 산업용 피지컬 AI와 로봇 및 임바디드 인텔리전스 기술을 위해 협력하면서 산학 협동 플랫폼을 마련했다는 데 큰 의미가 있다.실험실은 산업용 피지컬 AI 연구 성과를 실전에 응용하고 상용화하는 데 가장 큰 목표를 둔다.홍콩과기대는 AI 로봇 및 자율 제어",
+    "summary": "Chinese industrial robot maker ESTUN and the Hong Kong University of Science and Technology have opened a joint lab at the university to study industrial physical AI, robotics, and embodied intelligence. The partnership gives the two teams a way to move research into factory applications, with real-world deployment and commercialization as the lab’s main goals.",
     "published": "2026-12-18T00:36:25+00:00",
     "updated": "2026-12-18T00:36:25+00:00",
     "authors": [
@@ -6909,7 +6909,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "중국 주요 산업용 로봇 기업이 홍콩 대학과 피지컬 AI 공동 연구에 나선다.17일 중국 로봇 전문 포털 중국로봇망에 따르면 홍콩과학기술대(이하 홍콩과기대)와 이스툰(ESTUN, 埃斯顿)이 협력해 '산업 피지컬 AI 공동 실험실'을 설립했다. 실험실은 홍콩과기대에서 개최됐다. 양측이 산업용 피지컬 AI와 로봇 및 임바디드 인텔리전스 기술을 위해 협력하면서 산학 협동 플랫폼을 마련했다는 데 큰 의미가 있다.실험실은 산업용 피지컬 AI 연구 성과를 실전에 응용하고 상용화하는 데 가장 큰 목표를 둔다.홍콩과기대는 AI 로봇 및 자율 제어",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50167_106587_836.jpg"
     },
     "tags": [
@@ -6936,7 +6936,7 @@
     "source": "news",
     "title": "Pneura develops soft robotic arm for automatic home EV charging",
     "url": "https://roboticsandautomationnews.com/2026/12/17/pneura-develops-soft-robotic-arm-for-automatic-home-ev-charging/108888/",
-    "summary": "Pneura is preparing to demonstrate a home electric vehicle charging robot that connects and disconnects a charging plug automatically. The system, called Arc, uses a flexible robotic arm designed to accommodate variations in how a vehicle is parked. Initial support is planned for Tesla vehicles, with additional models to follow. Arc has been named a […]",
+    "summary": "Pneura is preparing to demonstrate Arc, a home EV charging robot that plugs and unplugs the vehicle automatically. Its flexible arm is designed to accommodate variations in parking position, with Tesla vehicles slated for initial support and other models to follow.",
     "published": "2026-12-17T22:37:51+00:00",
     "updated": "2026-12-17T22:37:51+00:00",
     "authors": [
@@ -6946,7 +6946,7 @@
       "feed": "Robotics and Automation News",
       "first_seen": "2026-12-18",
       "full_text": "Pneura is preparing to demonstrate a home electric vehicle charging robot that connects and disconnects a charging plug automatically. The system, called Arc, uses a flexible robotic arm designed to accommodate variations in how a vehicle is parked. Initial support is planned for Tesla vehicles, with additional models to follow. Arc has been named a […]",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Pneura-image-1.jpg"
     },
     "tags": [
@@ -6974,7 +6974,7 @@
     "source": "news",
     "title": "산업 현장 84% 여전히 수작업 점검 의존…보스턴 다이내믹스, 피지컬 AI 전환이 기업 경쟁력 좌우",
     "url": "https://www.aitimes.kr/news/articleView.html?idxno=43280",
-    "summary": "지난 10여 년간 산업계가 디지털 전환과 스마트팩토리 구축에 지속적으로 투자해 왔지만, 산업 현장의 설비 점검과 데이터 수집은 여전히 사람의 노동력에 크게 의존하는 것으로 나타났다. 인공지능(AI)이 자율적으로 판단하고 행동하는 에이전틱 AI 시대에 접어들면서 로봇을 활용한 자율 점검과 데이터 수집, 예지보전 등 피지컬 AI 전환이 산업 경쟁력을 결정하는 새로운 변수로 부상하고 있다.현대자동차그룹의 로봇 전문기업 보스턴 다이내믹스(Boston Dynamics)는 북미와 유럽 산업계 의사결정권자 및 고위 경영진 930명을 대상으로 로",
+    "summary": "A Boston Dynamics survey of 930 industrial decision-makers and senior executives in North America and Europe found that 84% still rely on manual equipment inspections despite years of investment in smart factories. The report frames that gap as an opening for autonomous robots to inspect equipment and collect the data needed to predict when maintenance is due.",
     "published": "2026-12-17T12:05:25+00:00",
     "updated": "2026-12-17T12:05:25+00:00",
     "authors": [
@@ -6984,7 +6984,7 @@
       "feed": "인공지능신문",
       "first_seen": "2026-12-18",
       "full_text": "지난 10여 년간 산업계가 디지털 전환과 스마트팩토리 구축에 지속적으로 투자해 왔지만, 산업 현장의 설비 점검과 데이터 수집은 여전히 사람의 노동력에 크게 의존하는 것으로 나타났다. 인공지능(AI)이 자율적으로 판단하고 행동하는 에이전틱 AI 시대에 접어들면서 로봇을 활용한 자율 점검과 데이터 수집, 예지보전 등 피지컬 AI 전환이 산업 경쟁력을 결정하는 새로운 변수로 부상하고 있다.현대자동차그룹의 로봇 전문기업 보스턴 다이내믹스(Boston Dynamics)는 북미와 유럽 산업계 의사결정권자 및 고위 경영진 930명을 대상으로 로",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43280_64953_431_v150.jpg"
     },
     "tags": [
@@ -7225,7 +7225,7 @@
     "source": "news",
     "title": "China to impose export controls on certain legged robot items",
     "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
-    "summary": "China's new rules cover specified legged robots and related components, software and technology; they do not impose a blanket ban on humanoid robots.",
+    "summary": "China plans to impose export controls on specified legged robots and related components, software, and technology. The rules apply to particular items, so whether a humanoid robot is covered depends on whether it meets the specified criteria.",
     "published": "2026-12-17T18:04:35+00:00",
     "updated": "2026-12-17T18:04:35+00:00",
     "authors": [
@@ -7235,7 +7235,7 @@
       "feed": "Robotics and Automation News",
       "first_seen": "2026-12-18",
       "full_text": "China's new rules cover specified legged robots and related components, software and technology; they do not impose a blanket ban on humanoid robots.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/unitree-robot-dog-1.jpg"
     },
     "tags": [
@@ -7262,7 +7262,7 @@
     "source": "arxiv",
     "title": "LORE: Streaming 3D Reconstruction with Local Recurrent Memory",
     "url": "http://arxiv.org/abs/2612.26849v1",
-    "summary": "Mobile robots need to estimate their motion and reconstruct nearby geometry from continuous observation streams while keeping computation and memory use bounded in each time step. Recurrent geometry models compress an expanding image observation history into a fixed-size state, but often exhibit drift on long trajectories.",
+    "summary": "LORE uses local geometric supervision to train a fixed-size recurrent state for streaming 3D reconstruction. As the camera moves, the state implicitly re-anchors around the current viewpoint, retaining nearby geometry and gradually forgetting regions that leave view. In experiments, LORE made more accurate predictions over long trajectories than prior recurrent methods while using standard state updates and a fixed memory budget.",
     "published": "2026-12-16T15:55:23+00:00",
     "updated": "2026-12-16T15:55:23+00:00",
     "authors": [
@@ -7279,7 +7279,7 @@
       "comment": null,
       "first_seen": "2026-12-18",
       "full_text": "Mobile robots need to estimate their motion and reconstruct nearby geometry from continuous observation streams while keeping computation and memory use bounded in each time step. Recurrent geometry models compress an expanding image observation history into a fixed-size state, but often exhibit drift on long trajectories. While recent methods refine state updates to better preserve historical context, we reconsider what the state should retain. We introduce LORE, which uses local geometric supervision to train its recurrent state as observer-centric working memory. We demonstrate that the state implicitly re-anchors as the camera moves, retaining nearby geometry while gradually forgetting regions that leave view. In our experiments, our method improves long-horizon prediction accuracy over prior recurrent approaches without additional memory-management modules or specialized update rules. Project page: https://embodiedvision.github.io/lore/",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail_path": "thumbnails/arxiv/2612.26849.jpg"
     },
     "tags": [
@@ -7488,7 +7488,7 @@
     "source": "news",
     "title": "[제6회 국방로봇학회 학술대회] 16일부터 18일까지 제주에서 역대 최대 규모로 개최",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50171",
-    "summary": "[제주=조규남 전문기자] 국방로봇학회가 주최/주관한 제6회 국방로봇학회 학술대회가 16일부터 18일까지 “피지컬 AI, 국방 무인체계의 미래를 열다”를 주제로 제주 중문 부영호텔에서 성대하게 개막했다.이번 학술대회에서는 총 302편의 논문이 발표되었고, 역대 최대 규모인 600여명이 참석해 러시아-우크라이나 전쟁으로 인한 국방로봇에 대한 뜨거운 열기를 느낄수 있었다.첫날 워크샵·특별세션·튜토리얼 등에 이어 개막 이튿날인 17일에는 오전 초청강연을 시작으로 개막식 등 본격적인 행사가 시작되었다.17일 오후에 열린 개막식에는 손재홍 국",
+    "summary": "The sixth Defense Robotics Society conference convened in Jeju from the 16th to the 18th, drawing a record crowd of about 600 attendees and featuring 302 paper presentations. The program focused on how physical AI could shape unmanned defense systems, amid heightened interest in military robotics following Russia’s war in Ukraine.",
     "published": "2026-12-18T03:00:14+00:00",
     "updated": "2026-12-18T03:00:14+00:00",
     "authors": [
@@ -7498,7 +7498,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "[제주=조규남 전문기자] 국방로봇학회가 주최/주관한 제6회 국방로봇학회 학술대회가 16일부터 18일까지 “피지컬 AI, 국방 무인체계의 미래를 열다”를 주제로 제주 중문 부영호텔에서 성대하게 개막했다.이번 학술대회에서는 총 302편의 논문이 발표되었고, 역대 최대 규모인 600여명이 참석해 러시아-우크라이나 전쟁으로 인한 국방로봇에 대한 뜨거운 열기를 느낄수 있었다.첫날 워크샵·특별세션·튜토리얼 등에 이어 개막 이튿날인 17일에는 오전 초청강연을 시작으로 개막식 등 본격적인 행사가 시작되었다.17일 오후에 열린 개막식에는 손재홍 국",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50171_106593_4347.jpg"
     },
     "tags": [
@@ -7739,7 +7739,7 @@
     "source": "news",
     "title": "π₁ preparing a dish of seasoned roasted vegetables (at 4x speed)",
     "url": "https://www.youtube.com/watch?v=6b6LZpB9D_s",
-    "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "summary": "A YouTube demo shows the π₁ robot preparing a dish of seasoned roasted vegetables. The footage plays at four times normal speed.",
     "published": "2026-12-17T22:14:58+00:00",
     "updated": "2026-12-17T22:14:58+00:00",
     "authors": [
@@ -7751,7 +7751,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/6b6LZpB9D_s/hqdefault.jpg",
       "first_seen": "2026-12-18",
       "full_text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Other"
@@ -7777,7 +7777,7 @@
     "source": "news",
     "title": "π₁ dialing in espresso",
     "url": "https://www.youtube.com/watch?v=GqeLjYCdS6E",
-    "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "summary": "A YouTube video shows the π₁ robot dialing in espresso, a task that involves adjusting the brewing setup to get the desired shot. The description gives no details about which settings π₁ adjusted or how it evaluated the result.",
     "published": "2026-12-17T17:33:59+00:00",
     "updated": "2026-12-17T17:33:59+00:00",
     "authors": [
@@ -7789,7 +7789,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/GqeLjYCdS6E/hqdefault.jpg",
       "first_seen": "2026-12-18",
       "full_text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Other"
@@ -7815,7 +7815,7 @@
     "source": "news",
     "title": "π₁ preparing packaged kits",
     "url": "https://www.youtube.com/watch?v=BSkw7M7VvqM",
-    "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "summary": "A YouTube video shows π₁ preparing packaged kits. The listing leaves the kit contents and the steps π₁ performs unspecified.",
     "published": "2026-12-17T17:33:53+00:00",
     "updated": "2026-12-17T17:33:53+00:00",
     "authors": [
@@ -7827,7 +7827,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/BSkw7M7VvqM/hqdefault.jpg",
       "first_seen": "2026-12-18",
       "full_text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Other"
@@ -7853,7 +7853,7 @@
     "source": "news",
     "title": "π₁ assembling a wire harness",
     "url": "https://www.youtube.com/watch?v=4XQxdyU71dk",
-    "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "summary": "A video shows the π₁ robot assembling a wire harness. The task involves manipulating flexible wires whose shape changes as the robot moves them.",
     "published": "2026-12-17T17:29:12+00:00",
     "updated": "2026-12-17T17:29:12+00:00",
     "authors": [
@@ -7865,7 +7865,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4XQxdyU71dk/hqdefault.jpg",
       "first_seen": "2026-12-18",
       "full_text": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Other"
@@ -7891,7 +7891,7 @@
     "source": "news",
     "title": "Loops of Steel",
     "url": "https://www.skild.ai/blogs/loops-of-steel",
-    "summary": "How Steel represents and solves closed-loop linkages, from gripper fingers and parallel ankles to walking legs, accurately and at GPU scale.",
+    "summary": "Steel represents and solves the closed-loop linkages found in robotic gripper fingers, parallel ankles, and walking legs. It keeps the joints in each loop moving consistently with one another while scaling the computation across GPUs.",
     "published": "2026-12-17T00:00:00",
     "updated": "2026-12-17T00:00:00",
     "authors": [],
@@ -7902,7 +7902,7 @@
       "thumbnail": "https://assets.skild.ai/site/v1/blog/ls-4fa383a12e37ffe0ccce/hero/strandbeest_rc040.jpg",
       "full_text": "How Steel represents and solves closed-loop linkages, from gripper fingers and parallel ankles to walking legs, accurately and at GPU scale.",
       "first_seen": "2026-12-18",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Other"
@@ -8176,7 +8176,7 @@
     "source": "news",
     "title": "[제6회 국방로봇학회 학술대회] 최우수논문상에 'LIG D&A 박근필, 김주영 팀'",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50174",
-    "summary": "[제주=조규남 전문기자] 제6회 국방로봇학회 학술대회 폐막을 하루 앞둔 17일 저녁에는 전체 참가자들의 네트워킹을 위한 만찬 행사가 열렸다.이날 만찬에서는 이번 학술대회 프로그램위원장을 맡은 계명대학교 유승열 교수가 학술대회 현황 보고를 하였다.유 프로그램위원장은 \"올해 학술대회에는 22개 세션에서 구두발표 109편, 4개 세션에서 포스터 발표 175편, 특별세션 및 워크숍에서 18편 등 총 302편의 논문이 발표되었다\"고 보고했다. 올해 학술대회에서는 지난해 210편보다 43.8% 증가한 총 302편의 논문이 발표됐다. 또한 \"기",
+    "summary": "LIG D&A’s Park Geun-pil and Kim Ju-young won the Best Paper Award at the sixth Defense Robotics Society conference. The conference featured 302 papers, up 43.8% from 210 the previous year.",
     "published": "2026-12-18T04:36:14+00:00",
     "updated": "2026-12-18T04:36:14+00:00",
     "authors": [
@@ -8186,7 +8186,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "[제주=조규남 전문기자] 제6회 국방로봇학회 학술대회 폐막을 하루 앞둔 17일 저녁에는 전체 참가자들의 네트워킹을 위한 만찬 행사가 열렸다.이날 만찬에서는 이번 학술대회 프로그램위원장을 맡은 계명대학교 유승열 교수가 학술대회 현황 보고를 하였다.유 프로그램위원장은 \"올해 학술대회에는 22개 세션에서 구두발표 109편, 4개 세션에서 포스터 발표 175편, 특별세션 및 워크숍에서 18편 등 총 302편의 논문이 발표되었다\"고 보고했다. 올해 학술대회에서는 지난해 210편보다 43.8% 증가한 총 302편의 논문이 발표됐다. 또한 \"기",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50174_106623_2532.png"
     },
     "tags": [
@@ -8213,7 +8213,7 @@
     "source": "news",
     "title": "CreateMe launches robot-made T-shirt without a single stitch",
     "url": "https://roboticsandautomationnews.com/2026/12/17/createme-launches-robot-made-t-shirt-without-a-single-stitch/108886/",
-    "summary": "CreateMe Technologies has introduced its first direct-to-consumer T-shirt, assembled by robots using adhesive bonding instead of conventional sewing. The black crewneck costs $75 and is manufactured at the company’s factory in Newark, California, using American-grown cotton processed by US mills.",
+    "summary": "CreateMe Technologies launched a $75 black crewneck T-shirt that robots assemble by bonding fabric with adhesive, without a single stitch. Made at the company’s Newark, California, factory from U.S.-grown, U.S.-milled cotton, the shirt brings robotic garment assembly to a product consumers can buy directly.",
     "published": "2026-12-17T22:35:17+00:00",
     "updated": "2026-12-17T22:35:17+00:00",
     "authors": [
@@ -8223,7 +8223,7 @@
       "feed": "Robotics and Automation News",
       "first_seen": "2026-12-18",
       "full_text": "CreateMe Technologies has introduced its first direct-to-consumer T-shirt, assembled by robots using adhesive bonding instead of conventional sewing. The black crewneck costs $75 and is manufactured at the company’s factory in Newark, California, using American-grown cotton processed by US mills. The launch provides a commercial example of the company’s approach to automating garment assembly, a […]",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/CreateMe-Technologies-1.jpg"
     },
     "tags": [
@@ -8250,7 +8250,7 @@
     "source": "news",
     "title": "日 도쿄대, 피부·과일 경도 측정하는 웨어러블 소프트 로봇 센서 개발",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50168",
-    "summary": "일본 도쿄대 연구팀이 사람의 손가락처럼 피부나 물체를 가볍게 집어 '단단한 정도(경도, stiffness)'를 측정할 수 있는 초소형 웨어러블 소프트 로봇 센서를 개발했다. 피부 조직의 경도 변화를 장시간 측정할 수 있어 질병 조기 감지, 건강 모니터링, 농산물의 숙성 상태 등을 확인하는데 쓰일 수 있다. 도쿄대 산업과학연구소(Institute of Industrial Science) 연구팀은 피부 표면을 직접 집어 조직의 경도를 측정하는 웨어러블 소프트 로봇 센서를 개발했다고 밝혔다. 연구 성과는 학술지 '디바이스(Device)'",
+    "summary": "University of Tokyo researchers developed a miniature wearable soft robotic sensor that measures stiffness by gently pinching skin or other objects the way fingers do. It can track changes in skin stiffness over extended periods, which could help detect early signs of disease, and could also gauge fruit ripeness by measuring firmness.",
     "published": "2026-12-17T16:29:06+00:00",
     "updated": "2026-12-17T16:29:06+00:00",
     "authors": [
@@ -8260,7 +8260,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "일본 도쿄대 연구팀이 사람의 손가락처럼 피부나 물체를 가볍게 집어 '단단한 정도(경도, stiffness)'를 측정할 수 있는 초소형 웨어러블 소프트 로봇 센서를 개발했다. 피부 조직의 경도 변화를 장시간 측정할 수 있어 질병 조기 감지, 건강 모니터링, 농산물의 숙성 상태 등을 확인하는데 쓰일 수 있다. 도쿄대 산업과학연구소(Institute of Industrial Science) 연구팀은 피부 표면을 직접 집어 조직의 경도를 측정하는 웨어러블 소프트 로봇 센서를 개발했다고 밝혔다. 연구 성과는 학술지 '디바이스(Device)'",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50168_106589_2810.png"
     },
     "tags": [
@@ -8287,7 +8287,7 @@
     "source": "news",
     "title": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=218571",
-    "summary": "앤트로픽과 Arm이 AI 에이전트와 로봇, 공장 설비 등 물리적 장비를 연결하는 공통 표준 개발에 협력한다. 앤트로픽이 '모델 컨텍스트 프로토콜(MCP)'을 통해 AI와 소프트웨어의 연결을 표준화한 데 이어 물리적 장비에서도 공통 규격 마련에 나선 것이다.앤트로픽은 16일(현지시간) 반도체 설계 기업 Arm과 '모델 하드웨어 표준(MHS·Model Hardware Standard)'을 공동 개발하고 있다고 밝혔다.양사는 지난 1년간 하워드 휴스 의학연구소(HHMI) 자넬리아 연구 캠퍼스와 함께 MHS를 개발해 왔다. 지난 8월27일",
+    "summary": "앤트로픽과 Arm은 하워드 휴스 의학연구소(HHMI) 자넬리아 연구 캠퍼스와 함께 지난 1년간 AI 에이전트를 로봇과 공장 설비에 연결하는 모델 하드웨어 표준(MHS)을 개발해 왔다. 앤트로픽이 모델 컨텍스트 프로토콜(MCP)로 AI와 소프트웨어를 연결하는 방식을 표준화한 데 이어, 물리적 장비에도 공통 인터페이스를 마련하려는 시도다.",
     "published": "2026-12-17T16:02:27+00:00",
     "updated": "2026-12-17T16:02:27+00:00",
     "authors": [
@@ -8297,7 +8297,7 @@
       "feed": "AI타임스",
       "first_seen": "2026-12-18",
       "full_text": "앤트로픽과 Arm이 AI 에이전트와 로봇, 공장 설비 등 물리적 장비를 연결하는 공통 표준 개발에 협력한다. 앤트로픽이 '모델 컨텍스트 프로토콜(MCP)'을 통해 AI와 소프트웨어의 연결을 표준화한 데 이어 물리적 장비에서도 공통 규격 마련에 나선 것이다.앤트로픽은 16일(현지시간) 반도체 설계 기업 Arm과 '모델 하드웨어 표준(MHS·Model Hardware Standard)'을 공동 개발하고 있다고 밝혔다.양사는 지난 1년간 하워드 휴스 의학연구소(HHMI) 자넬리아 연구 캠퍼스와 함께 MHS를 개발해 왔다. 지난 8월27일",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218571_223240_4339.png"
     },
     "tags": [
@@ -8324,7 +8324,7 @@
     "source": "news",
     "title": "\"에이전트를 넘어 피지컬로\"… CES 2027 '6대 핵심 관전 포인트'",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50159",
-    "summary": "내년 1월 6일부터 9일까지 미국 라스베이거스에서 열리는 'CES 2027'은 인공지능(AI)이 로봇 등 물리적 기기와 결합해 실제 성과를 낼 수 있는지를 가늠하는 무대가 될 전망이다.SK증권 리서치센터는 17일 발간한 보고서(제목:CES 2027 프리뷰:AI, 이제 행동한다. 일하는 AI, 움직이는 AI)에서 핵심 관전 포인트로, △공장 문 앞까지 온 로봇 △로봇 손 :보행에서 정밀 조작으로 △중국의 경쟁력: 휴머노이드 양산 및 원가 주도권 확보 △ 대립과 공존 △전통 디바이스 역성장:주목받는 신규 디바이스 △병목:모델(미국)·하",
+    "summary": "SK Securities’ CES 2027 preview frames the January 6–9 show in Las Vegas as a test of whether AI-powered robots are ready to do useful work on factory floors. The report points to robot hands as a sign that the focus is shifting from walking to precise manipulation, and highlights China’s push to mass-produce humanoids and gain a cost advantage.",
     "published": "2026-12-17T13:43:17+00:00",
     "updated": "2026-12-17T13:43:17+00:00",
     "authors": [
@@ -8334,7 +8334,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "내년 1월 6일부터 9일까지 미국 라스베이거스에서 열리는 'CES 2027'은 인공지능(AI)이 로봇 등 물리적 기기와 결합해 실제 성과를 낼 수 있는지를 가늠하는 무대가 될 전망이다.SK증권 리서치센터는 17일 발간한 보고서(제목:CES 2027 프리뷰:AI, 이제 행동한다. 일하는 AI, 움직이는 AI)에서 핵심 관전 포인트로, △공장 문 앞까지 온 로봇 △로봇 손 :보행에서 정밀 조작으로 △중국의 경쟁력: 휴머노이드 양산 및 원가 주도권 확보 △ 대립과 공존 △전통 디바이스 역성장:주목받는 신규 디바이스 △병목:모델(미국)·하",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50159_106570_3426.png"
     },
     "tags": [
@@ -8361,7 +8361,7 @@
     "source": "news",
     "title": "First on Scene: Axon Air Drone as First Responder Programs Cutting Response Times up to 65%",
     "url": "http://www.RoboticsTomorrow.com/news/2026/12/17/first-on-scene-axon-air-drone-as-first-responder-programs-cutting-response-times-up-to-65/27533",
-    "summary": "Hundreds of law enforcement agencies nationwide embrace aerial response with Skydio drones for safer, smarter coordination",
+    "summary": "Hundreds of U.S. law enforcement agencies are using Skydio drones through Axon Air’s Drone as First Responder programs to get an aerial view of incidents and coordinate the response. Axon reports that the programs have cut response times by up to 65%.",
     "published": "2026-12-17T13:21:23+00:00",
     "updated": "2026-12-17T13:21:23+00:00",
     "authors": [],
@@ -8369,7 +8369,7 @@
       "feed": "Robotics Tomorrow",
       "first_seen": "2026-12-18",
       "full_text": "Hundreds of law enforcement agencies nationwide embrace aerial response with Skydio drones for safer, smarter coordination",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://www.roboticstomorrow.com/images/facebooknews.jpg"
     },
     "tags": [
@@ -8579,7 +8579,7 @@
     "source": "news",
     "title": "[제6회 국방로봇학회 학술대회] 초청강연 1, 2, 3, 4",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50172",
-    "summary": "[제주=조규남 전문기자] 개막 이튿날인 17일에는 오전 초청강연을 시작으로 본격적인 행사가 시작되었다.이번 학술대회 첫 번째 초청강연은 해군 미래혁신연구단 김진우 단장이 “미래 다영역 통합 해양전 구현을 위한 AI기반 해양 유무인 복합전투체계 발전발향”을 주제로 강연했다.김 단장은 김 단장은 러시아·우크라이나 전쟁과 홍해 교전 등 현대전의 사례를 통해 저비용 무인체계의 부상과 단일 핵심 거점에 의존하는 전투체계의 취약성을 지적하고, 미래 해군의 AI 기반 유·무인 복합전투체계(MUM-T) 구축 필요성을 강조했다.수상·수중·공중·우주",
+    "summary": "At the sixth Defense Robotics Society conference, Kim Jin-woo of the Navy’s Future Innovation Research Group called for AI-enabled teaming between crewed and uncrewed naval systems. He drew on the Russia–Ukraine war and clashes in the Red Sea to highlight the growing role of low-cost uncrewed systems and the vulnerability of forces that depend on a single critical hub.",
     "published": "2026-12-18T03:09:14+00:00",
     "updated": "2026-12-18T03:09:14+00:00",
     "authors": [
@@ -8589,7 +8589,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "[제주=조규남 전문기자] 개막 이튿날인 17일에는 오전 초청강연을 시작으로 본격적인 행사가 시작되었다.이번 학술대회 첫 번째 초청강연은 해군 미래혁신연구단 김진우 단장이 “미래 다영역 통합 해양전 구현을 위한 AI기반 해양 유무인 복합전투체계 발전발향”을 주제로 강연했다.김 단장은 김 단장은 러시아·우크라이나 전쟁과 홍해 교전 등 현대전의 사례를 통해 저비용 무인체계의 부상과 단일 핵심 거점에 의존하는 전투체계의 취약성을 지적하고, 미래 해군의 AI 기반 유·무인 복합전투체계(MUM-T) 구축 필요성을 강조했다.수상·수중·공중·우주",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50172_106606_11.jpg"
     },
     "tags": [
@@ -8616,7 +8616,7 @@
     "source": "news",
     "title": "\"하나의 AI보다 협업하는 AI가 강하다\"…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개",
     "url": "https://www.aitimes.kr/news/articleView.html?idxno=43294",
-    "summary": "과학적 발견과 새로운 지식의 창출은 한 사람의 지적 능력뿐 아니라 여러 연구자의 협업을 통해 이뤄져 왔다. 인공지능(AI)도 개별 모델의 지능을 높이는 것을 넘어 여러 에이전트가 연구팀을 구성하고 스스로 업무를 분담하며 서로의 오류를 검증하는 방향으로 발전하고 있다.미국 AI 검색 및 연구 플랫폼 기업 퍼플렉시티(Perplexity)는 16일(현지시간) 여러 AI 에이전트가 실시간 웹 환경에서 협력하며 개방형 연구(Open-Ended Research)를 수행할 수 있는 멀티에이전트 강화학습 시스템 ‘히드라(Hydra)’와 3210억",
+    "summary": "Perplexity unveiled Hydra, a multi-agent reinforcement learning system, alongside a 321-billion-parameter multi-agent AI model. Hydra lets agents divide up open-ended research on the live web and check one another’s work, giving them a way to catch errors as the investigation unfolds.",
     "published": "2026-12-17T22:42:00+00:00",
     "updated": "2026-12-17T22:42:00+00:00",
     "authors": [
@@ -8626,7 +8626,7 @@
       "feed": "인공지능신문",
       "first_seen": "2026-12-18",
       "full_text": "과학적 발견과 새로운 지식의 창출은 한 사람의 지적 능력뿐 아니라 여러 연구자의 협업을 통해 이뤄져 왔다. 인공지능(AI)도 개별 모델의 지능을 높이는 것을 넘어 여러 에이전트가 연구팀을 구성하고 스스로 업무를 분담하며 서로의 오류를 검증하는 방향으로 발전하고 있다.미국 AI 검색 및 연구 플랫폼 기업 퍼플렉시티(Perplexity)는 16일(현지시간) 여러 AI 에이전트가 실시간 웹 환경에서 협력하며 개방형 연구(Open-Ended Research)를 수행할 수 있는 멀티에이전트 강화학습 시스템 ‘히드라(Hydra)’와 3210억",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43294_64972_4139_v150.jpg"
     },
     "tags": [
@@ -8653,7 +8653,7 @@
     "source": "news",
     "title": "AI, 디지털 세계 넘어 물리적 세계 직접 제어한다…앤트로픽·Arm, 모델 하드웨어 표준 개발",
     "url": "https://www.aitimes.kr/news/articleView.html?idxno=43283",
-    "summary": "인공지능 에이전트가 소프트웨어와 데이터를 다루는 디지털 세계를 넘어 센서와 실험 장비, 산업용 기계, 로봇 등 물리적 세계의 다양한 장치를 직접 제어하는 시대가 열리고 있다. 제조사와 하드웨어 종류에 관계없이 AI가 물리적 장치를 탐색하고 제어할 수 있는 공통 기술 규격 개발이 본격화하면서 피지컬 AI 생태계의 확장에도 속도가 붙을 전망이다.앤트로픽(Anthropic)은 16일(현지시간) 글로벌 반도체 설계 기업 Arm, 하워드휴즈의학연구소 자넬리아 연구캠퍼스(HHMI Janelia Research Campus)와 함께 AI 에이전",
+    "summary": "Anthropic, Arm, and HHMI’s Janelia Research Campus are developing a common standard that would let AI agents discover and control sensors, lab instruments, industrial machinery, and robots. A shared interface could let the same agent work with hardware from different manufacturers without a separate integration for each device.",
     "published": "2026-12-17T14:19:31+00:00",
     "updated": "2026-12-17T14:19:31+00:00",
     "authors": [
@@ -8663,7 +8663,7 @@
       "feed": "인공지능신문",
       "first_seen": "2026-12-18",
       "full_text": "인공지능 에이전트가 소프트웨어와 데이터를 다루는 디지털 세계를 넘어 센서와 실험 장비, 산업용 기계, 로봇 등 물리적 세계의 다양한 장치를 직접 제어하는 시대가 열리고 있다. 제조사와 하드웨어 종류에 관계없이 AI가 물리적 장치를 탐색하고 제어할 수 있는 공통 기술 규격 개발이 본격화하면서 피지컬 AI 생태계의 확장에도 속도가 붙을 전망이다.앤트로픽(Anthropic)은 16일(현지시간) 글로벌 반도체 설계 기업 Arm, 하워드휴즈의학연구소 자넬리아 연구캠퍼스(HHMI Janelia Research Campus)와 함께 AI 에이전",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.aitimes.kr/news/thumbnail/202612/43283_64956_1853_v150.jpg"
     },
     "tags": [
@@ -8758,7 +8758,7 @@
     "source": "news",
     "title": "Who is at Fault When Automated Parking Goes Wrong?",
     "url": "https://roboticsandautomationnews.com/2026/12/17/who-is-at-fault-when-automated-parking-goes-wrong/108848/",
-    "summary": "Automation is moving into the parking lot. Many new cars can park themselves. Robotic valets shuffle vehicles through tight garages. Small delivery bots roll across lots and curbs. The goal is fewer mistakes. But parking lots are messy places, and machines now share them with people. Parking Lots Were Risky Before the Robots The National […]",
+    "summary": "Self-parking cars, robotic valets that move vehicles through tight garages, and delivery robots are bringing automation into lots they share with drivers and pedestrians. Their growing presence raises a question about an already risky setting: who’s responsible when an automated system is involved in a collision?",
     "published": "2026-12-17T14:51:13+00:00",
     "updated": "2026-12-17T14:51:13+00:00",
     "authors": [
@@ -8768,7 +8768,7 @@
       "feed": "Robotics and Automation News",
       "first_seen": "2026-12-18",
       "full_text": "Automation is moving into the parking lot. Many new cars can park themselves. Robotic valets shuffle vehicles through tight garages. Small delivery bots roll across lots and curbs. The goal is fewer mistakes. But parking lots are messy places, and machines now share them with people. Parking Lots Were Risky Before the Robots The National […]",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/parking-lot-accident-1.png"
     },
     "tags": [
@@ -8795,7 +8795,7 @@
     "source": "news",
     "title": "From waste to walls: Growing buildings out of seaweed",
     "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
-    "summary": "MIT Media Lab researchers use robotic electrospinning to turn algae-derived nanofibers into ultralight building membranes.",
+    "summary": "MIT Media Lab researchers used robotic electrospinning to form algae-derived nanofibers into ultralight building membranes. The technique gives seaweed-derived materials a potential use in lightweight construction.",
     "published": "2026-12-17T05:00:00+00:00",
     "updated": "2026-12-17T05:00:00+00:00",
     "authors": [
@@ -8806,7 +8806,7 @@
       "thumbnail": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-medialab-electrospun.jpg?itok=QqUGev0I",
       "first_seen": "2026-12-18",
       "full_text": "MIT Media Lab researchers use robotic electrospinning to turn algae-derived nanofibers into ultralight building membranes.",
-      "summary_kind": "truncation"
+      "summary_kind": "llm"
     },
     "tags": [
       "#Other"
@@ -8868,7 +8868,7 @@
     "source": "news",
     "title": "CynLr and Tech Mahindra partner on adaptive factory automation",
     "url": "https://roboticsandautomationnews.com/2026/12/17/cynlr-tech-mahindra-adaptive-factory-automation/108843/",
-    "summary": "CynLr will bring its adaptive robot vision platform together with Tech Mahindra’s manufacturing and systems integration capabilities in a new go-to-market partnership.",
+    "summary": "CynLr and Tech Mahindra are partnering to bring adaptive robot vision to factory automation. CynLr will supply the vision platform, while Tech Mahindra brings the manufacturing and systems integration expertise to fit it into factory workflows.",
     "published": "2026-12-17T18:17:32+00:00",
     "updated": "2026-12-17T18:17:32+00:00",
     "authors": [
@@ -8878,7 +8878,7 @@
       "feed": "Robotics and Automation News",
       "first_seen": "2026-12-18",
       "full_text": "CynLr will bring its adaptive robot vision platform together with Tech Mahindra’s manufacturing and systems integration capabilities in a new go-to-market partnership.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/cynlr-robot-1.jpg"
     },
     "tags": [
@@ -8905,7 +8905,7 @@
     "source": "news",
     "title": "KAIST GCC, 텔로스, AI 기반 드론 통합 관제 솔루션 활용 경찰 순찰·수색 현장 실증…최종 기술검증(PoC)",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50156",
-    "summary": "한국과학기술원 글로벌기술사업화센터(KAIST GCC)는 지난 11일 광주 북구 소재 거징이쉼터에서 AI 기반 드론을 활용한 경찰 순찰·수색 현장 3차 기술검증(PoC)을 진행했다고 밝혔다. 이날 로봇 통합 관제 솔루션 기업 텔로스는 드론 자율 순찰 및 AI 기반 이상 상황 탐지 기능을 고도화하고, 경찰 업무 현장에서의 적용 가능성을 점검했다.이번 실증은 중소벤처기업부 소관으로 창업진흥원이 전담하는 ‘정부 첫 실증·구매 프로젝트(모두의 챌린지 로봇)’의 일환으로, 주관기관인 KAIST GCC와 수요기관 측인 광주경찰청, 선정기업인 텔",
+    "summary": "KAIST’s Global Technology Commercialization Center and Telos conducted a third and final field trial of Telos’s integrated drone control system for police patrol and search operations in Gwangju. The trial tested autonomous patrol and AI-based detection of unusual situations in the field to assess how the system could fit into police workflows.",
     "published": "2026-12-17T10:29:39+00:00",
     "updated": "2026-12-17T10:29:39+00:00",
     "authors": [
@@ -8915,7 +8915,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "한국과학기술원 글로벌기술사업화센터(KAIST GCC)는 지난 11일 광주 북구 소재 거징이쉼터에서 AI 기반 드론을 활용한 경찰 순찰·수색 현장 3차 기술검증(PoC)을 진행했다고 밝혔다. 이날 로봇 통합 관제 솔루션 기업 텔로스는 드론 자율 순찰 및 AI 기반 이상 상황 탐지 기능을 고도화하고, 경찰 업무 현장에서의 적용 가능성을 점검했다.이번 실증은 중소벤처기업부 소관으로 창업진흥원이 전담하는 ‘정부 첫 실증·구매 프로젝트(모두의 챌린지 로봇)’의 일환으로, 주관기관인 KAIST GCC와 수요기관 측인 광주경찰청, 선정기업인 텔",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50156_106568_740.png"
     },
     "tags": [
@@ -9084,7 +9084,7 @@
     "source": "news",
     "title": "피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개...2조원 투자 유치",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=218575",
-    "summary": "로봇 AI 스타트업 피지컬 인텔리전스(Physical Intelligence)가 전작 대비 작업 지속 시간을 10배 이상 늘린 로봇 파운데이션 모델 '파이1(π1)'을 공개했다. 이와 함께 206억달러(약 28조원)의 기업가치를 인정받아 15억달러(약 2조원) 이상의 투자도 유치한 것으로 알려졌다.피지컬 인텔리전스는 16일(현지시간) 공식 블로그를 통해 이미지와 영상, 언어는 물론 로봇의 실제 동작 데이터까지 통합해 학습한 파이1을 공개했다.기존에는 사전학습된 비전언어모델(VLM)에 로봇 제어 기능을 추가하는 방식이 일반적이었지만,",
+    "summary": "Physical Intelligence unveiled π1, a robot foundation model trained jointly on images, video, language, and data from real robot movements. The company says π1 can sustain work more than ten times as long as its predecessor, and it reportedly raised more than $1.5 billion at a $20.6 billion valuation.",
     "published": "2026-12-17T16:25:00+00:00",
     "updated": "2026-12-17T16:25:00+00:00",
     "authors": [
@@ -9094,7 +9094,7 @@
       "feed": "AI타임스",
       "first_seen": "2026-12-18",
       "full_text": "로봇 AI 스타트업 피지컬 인텔리전스(Physical Intelligence)가 전작 대비 작업 지속 시간을 10배 이상 늘린 로봇 파운데이션 모델 '파이1(π1)'을 공개했다. 이와 함께 206억달러(약 28조원)의 기업가치를 인정받아 15억달러(약 2조원) 이상의 투자도 유치한 것으로 알려졌다.피지컬 인텔리전스는 16일(현지시간) 공식 블로그를 통해 이미지와 영상, 언어는 물론 로봇의 실제 동작 데이터까지 통합해 학습한 파이1을 공개했다.기존에는 사전학습된 비전언어모델(VLM)에 로봇 제어 기능을 추가하는 방식이 일반적이었지만,",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.aitimes.com/news/photo/202612/218575_223247_3011.png"
     },
     "tags": [
@@ -9122,7 +9122,7 @@
     "source": "news",
     "title": "싱가포르 알리샤봇, 선체 유지보수용 자율 로봇으로 시리즈A 투자 유치",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50152",
-    "summary": "싱가포르 알리샤봇(AliciaBots)이 선체 유지보수용 자율 로봇 기술로 시리즈 A 투자를 유치했다고 AI인사이더가 14일 보도했다.이번 투자는 스웬 캐피털 파트너스(SWEN Capital Partners) 주도하에 기존 투자자인 빅 파이 벤처스(Big Pi Ventures)와 스톨트 벤처스(Stolt Ventures)가 가세하면서 이뤄졌다. 앞서 빅 파이 벤처스는 이 회사의 시드 투자를 주도한 바 있다.알리샤봇은 이 투자금으로 예방적 선박 선체 정비용 자율 수중 로봇인 로버클린(RoverClean)의 상업적 보급 확대에 나선다.",
+    "summary": "Singapore-based AliciaBots raised a Series A round led by SWEN Capital Partners, with participation from existing investors Big Pi Ventures and Stolt Ventures. The company will use the funding to expand commercial deployment of RoverClean, an autonomous underwater robot designed for preventive maintenance of ship hulls.",
     "published": "2026-12-17T00:19:55+00:00",
     "updated": "2026-12-17T00:19:55+00:00",
     "authors": [
@@ -9132,7 +9132,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "싱가포르 알리샤봇(AliciaBots)이 선체 유지보수용 자율 로봇 기술로 시리즈 A 투자를 유치했다고 AI인사이더가 14일 보도했다.이번 투자는 스웬 캐피털 파트너스(SWEN Capital Partners) 주도하에 기존 투자자인 빅 파이 벤처스(Big Pi Ventures)와 스톨트 벤처스(Stolt Ventures)가 가세하면서 이뤄졌다. 앞서 빅 파이 벤처스는 이 회사의 시드 투자를 주도한 바 있다.알리샤봇은 이 투자금으로 예방적 선박 선체 정비용 자율 수중 로봇인 로버클린(RoverClean)의 상업적 보급 확대에 나선다.",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50152_106562_1946.jpg"
     },
     "tags": [
@@ -9193,7 +9193,7 @@
     "source": "news",
     "title": "美 피지컬 인텔리전스, 15억달러 투자 유치...범용 인공지능 모델 ''π1'' 공개",
     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50161",
-    "summary": "미국 로봇 인공지능(AI) 스타트업 피지컬 인텔리전스(Physical Intelligence)가 15억달러(약 2조 175억원) 규모의 신규 투자를 유치했다. 이번 투자로 회사의 누적 투자 유치액은 약 35억달러(약 4조 7075억원)에 이르렀으며, 기업가치는 206억달러(약 27조 7070억원)로 평가됐다.이번 투자 라운드는 기존 투자자인 어베니어(Avenir)와 럭스 캐피털(Lux Capital)이 주도했다. 앞서 피지컬 인텔리전스는 아마존 창업자 제프 베이조스, 스라이브 캐피털(Thrive Capital), 캐피털G 등으로부터",
+    "summary": "Robotics startup Physical Intelligence unveiled π1, a general-purpose AI model for robots, and raised $1.5 billion in a round led by existing investors Avenir and Lux Capital. The round valued the company at $20.6 billion and brought its total funding to about $3.5 billion.",
     "published": "2026-12-17T14:49:42+00:00",
     "updated": "2026-12-17T14:49:42+00:00",
     "authors": [
@@ -9203,7 +9203,7 @@
       "feed": "로봇신문 (irobotnews)",
       "first_seen": "2026-12-18",
       "full_text": "미국 로봇 인공지능(AI) 스타트업 피지컬 인텔리전스(Physical Intelligence)가 15억달러(약 2조 175억원) 규모의 신규 투자를 유치했다. 이번 투자로 회사의 누적 투자 유치액은 약 35억달러(약 4조 7075억원)에 이르렀으며, 기업가치는 206억달러(약 27조 7070억원)로 평가됐다.이번 투자 라운드는 기존 투자자인 어베니어(Avenir)와 럭스 캐피털(Lux Capital)이 주도했다. 앞서 피지컬 인텔리전스는 아마존 창업자 제프 베이조스, 스라이브 캐피털(Thrive Capital), 캐피털G 등으로부터",
-      "summary_kind": "truncation",
+      "summary_kind": "llm",
       "thumbnail": "https://cdn.irobotnews.com/news/photo/202612/50161_106581_3912.png"
     },
     "tags": [
