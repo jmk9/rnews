@@ -3154,52 +3154,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2612.15351",
-    "source": "arxiv",
-    "title": "Efficient Real-World RL Post-Training in OOD Environments",
-    "url": "http://arxiv.org/abs/2612.15351v1",
-    "summary": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.",
-    "published": "2026-12-09T17:36:19+00:00",
-    "updated": "2026-12-09T17:36:19+00:00",
-    "authors": [
-      "Fan Yang",
-      "Ziqian Wang",
-      "Jialan Wu",
-      "Dmitry Berenson"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2612.15351v1",
-      "comment": null,
-      "first_seen": "2026-12-10",
-      "full_text": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
-      "summary_kind": "truncation"
-    },
-    "tags": [
-      "#RL",
-      "#VLA",
-      "#Other"
-    ],
-    "score": 21.22,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 4.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 6.0,
-      "recency": 2.21968348108879,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 3.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "github:Koorye/Inspire",
     "source": "github",
     "title": "Koorye/Inspire",
@@ -3480,7 +3434,8 @@
       "license": "MIT",
       "first_seen": "2026-11-27",
       "full_text": "Bilingual (EN/中文), daily-updated map of embodied AI & robot learning: verified papers, code, datasets, simulators, hardware + every new arXiv robotics paper. 具身智能雷达",
-      "summary_kind": "truncation"
+      "summary_kind": "truncation",
+      "thumbnail": "https://raw.githubusercontent.com/hu-zlatan/embodied-ai-radar/HEAD/docs/screenshot.png"
     },
     "tags": [
       "#VLA",
@@ -4295,72 +4250,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2612.15470",
-    "source": "arxiv",
-    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-    "url": "http://arxiv.org/abs/2612.15470v1",
-    "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads.",
-    "published": "2026-12-09T18:51:44+00:00",
-    "updated": "2026-12-09T18:51:44+00:00",
-    "authors": [
-      "Xvyuan Liu",
-      "Honglin Zhang",
-      "Zhiheng Zheng",
-      "Zhaolu Wang",
-      "Zhuohang Li",
-      "Jingbo Xu",
-      "Yuwei Du",
-      "Jianjie Fang",
-      "Xin Zhang",
-      "Rongze Tang",
-      "Wentao Jiang",
-      "Zinuo Zhang",
-      "Changxi Wen",
-      "Xinchang Zhang",
-      "Zekai Chen",
-      "Lihong Wang",
-      "Liangwei Qin",
-      "Yiping Ma",
-      "Shuohang Zhang",
-      "Haisheng Su",
-      "Fengli Xu",
-      "Chen Gao",
-      "Wei Wu",
-      "Yong Li"
-    ],
-    "extra": {
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "primary_category": "cs.RO",
-      "pdf_url": "https://arxiv.org/pdf/2612.15470v1",
-      "comment": null,
-      "first_seen": "2026-12-10",
-      "full_text": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
-      "summary_kind": "truncation"
-    },
-    "tags": [
-      "#RL",
-      "#Other"
-    ],
-    "score": 17.231,
-    "score_breakdown": {
-      "title_keyword": 6.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.230906200188492,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "arxiv:2612.17317",
     "source": "arxiv",
     "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
@@ -4683,68 +4572,6 @@
     "priority": "must_read"
   },
   {
-    "id": "arxiv:2612.15683",
-    "source": "arxiv",
-    "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
-    "url": "http://arxiv.org/abs/2612.15683v1",
-    "summary": "FORM-HOI turns 43.6 hours of markerless multiview video of 50 people interacting with 96 everyday objects into whole-body motion and 6-DoF object trajectories by fusing predictions from vision foundation models across camera views. The resulting annotations reach centimeter-level accuracy against marker-based motion capture, and training on them improves cross-domain reconstruction and motion forecasting. Retargeting the interactions to a simulated humanoid also makes loco-manipulation policy learning more reliable, yielding successful trajectories for all 96 objects.",
-    "published": "2026-12-09T19:01:28+00:00",
-    "updated": "2026-12-09T19:01:28+00:00",
-    "authors": [
-      "Daniel Zou",
-      "Shalin Jain",
-      "Xianghui Xie",
-      "Ziqiang Huang",
-      "Hang Qiu",
-      "Umar Iqbal",
-      "Jiefeng Li",
-      "Jingrui Yu",
-      "Aleksandr Efitorov",
-      "Xinghao Zhu",
-      "Huihua Zhao",
-      "Jan Kautz",
-      "Yan Chang",
-      "Soha Pouya",
-      "Stan Birchfield",
-      "Hesam Rabeti",
-      "Bowen Wen"
-    ],
-    "extra": {
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.GR",
-        "cs.RO"
-      ],
-      "primary_category": "cs.CV",
-      "pdf_url": "https://arxiv.org/pdf/2612.15683v1",
-      "comment": null,
-      "first_seen": "2026-12-11",
-      "full_text": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/",
-      "summary_kind": "llm"
-    },
-    "tags": [
-      "#VLA",
-      "#Manipulator",
-      "#Humanoid"
-    ],
-    "score": 15.232,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 5.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.2323546132093255,
-      "has_code": 6.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
     "id": "arxiv:2612.17166",
     "source": "arxiv",
     "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
@@ -4822,42 +4649,6 @@
       "research_interest_title": 5.0,
       "research_interest_abstract": 2.0,
       "recency": 2.402275227249504,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "must_read"
-  },
-  {
-    "id": "news:17a0914d3364",
-    "source": "news",
-    "title": "中 청두서 키 2m 산업용 휴머노이드 발표...\"50kg 하중 감당\"",
-    "url": "https://www.irobotnews.com/news/articleView.html?idxno=50029",
-    "summary": "중국 중서부 지역을 대표하는 지능형 로봇 산업 기지에서 키가 크고 힘도 센 동시에 정밀한 작업까지 가능한 휴머노이드 로봇이 등장했다.9일 중국 언론 훙싱신원왕에 따르면 청두휴머노이드로봇혁신센터(成都人形机器人创新中心)가 산업용 풀사이즈 휴머노이드 로봇 '훙후(鸿鹄) 2호'를 발표했다.이 로봇의 키는 2.05m에 달한다. 공개된 발표 중 세계 최장신 풀사이즈 2족 휴머노이드 로봇이다. 센터가 자체적으로 핵심 기술을 개발하고, 지능형 대뇌, 운동 성능, 고하중 성능 및 정밀 감지 등 스펙이 중국 및 세계 상위권 기록을 넘어섰다고 설명했다",
-    "published": "2026-12-09T20:46:13+00:00",
-    "updated": "2026-12-09T20:46:13+00:00",
-    "authors": [
-      "유효정 기자"
-    ],
-    "extra": {
-      "feed": "로봇신문 (irobotnews)",
-      "first_seen": "2026-12-10",
-      "full_text": "중국 중서부 지역을 대표하는 지능형 로봇 산업 기지에서 키가 크고 힘도 센 동시에 정밀한 작업까지 가능한 휴머노이드 로봇이 등장했다.9일 중국 언론 훙싱신원왕에 따르면 청두휴머노이드로봇혁신센터(成都人形机器人创新中心)가 산업용 풀사이즈 휴머노이드 로봇 '훙후(鸿鹄) 2호'를 발표했다.이 로봇의 키는 2.05m에 달한다. 공개된 발표 중 세계 최장신 풀사이즈 2족 휴머노이드 로봇이다. 센터가 자체적으로 핵심 기술을 개발하고, 지능형 대뇌, 운동 성능, 고하중 성능 및 정밀 감지 등 스펙이 중국 및 세계 상위권 기록을 넘어섰다고 설명했다",
-      "summary_kind": "truncation"
-    },
-    "tags": [
-      "#Humanoid"
-    ],
-    "score": 14.248,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 5.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.24794238938244,
       "has_code": 0.0,
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
@@ -5361,44 +5152,6 @@
     "priority": "save_for_later"
   },
   {
-    "id": "news:d6d66b66afe7",
-    "source": "news",
-    "title": "HelloRobot Stretch4 Product Overview Dec26",
-    "url": "https://www.youtube.com/watch?v=5aoSCugBi7Y",
-    "summary": "",
-    "published": "2026-12-09T20:21:39+00:00",
-    "updated": "2026-12-09T20:21:39+00:00",
-    "authors": [
-      "Hello Robot"
-    ],
-    "extra": {
-      "feed": "Hello Robot (YouTube)",
-      "trusted": true,
-      "thumbnail": "https://i2.ytimg.com/vi/5aoSCugBi7Y/hqdefault.jpg",
-      "first_seen": "2026-12-10",
-      "full_text": "",
-      "summary_kind": "truncation"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 10.244,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 0.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.244286634097222,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 5.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
     "id": "news:253464f19c93",
     "source": "news",
     "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
@@ -5425,42 +5178,6 @@
       "research_interest_title": 0.0,
       "research_interest_abstract": 2.0,
       "recency": 2.614933967428075,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
-    "id": "news:584b47572a8d",
-    "source": "news",
-    "title": "中 림엑스다이나믹스, 로봇의 가치? 'RNV'로 따지자",
-    "url": "https://www.irobotnews.com/news/articleView.html?idxno=50030",
-    "summary": "중국에서 휴머노이드 로봇의 가치를 계산할 때, 지원 인력의 가치까지 고려해야한다는 주장이 제시됐다.9일 중국 IT 언론 IT베어에 따르면 림엑스다이나믹스(LIMX DYNAMICS, 逐际动力)가 '로봇 순가치(RNV)' 개념을 제안했다. 이날 림엑스다이나믹스가 개최한 림엑스데이(LIMX DAY)에서 창업자인 장웨이(张巍)가 로봇의 성능과 가치에 대해 언급하면서 제시한 개념이다.RNV 계산 방식은, 각 직무의 작업 시간에 해당 직무의 시급을 곱해 모두 더한 뒤, 로봇 지원 인력의 투입 시간에 인건비 시급을 곱한 값을 빼는 방식이다.로봇",
-    "published": "2026-12-09T20:42:24+00:00",
-    "updated": "2026-12-09T20:42:24+00:00",
-    "authors": [
-      "유효정 기자"
-    ],
-    "extra": {
-      "feed": "로봇신문 (irobotnews)",
-      "first_seen": "2026-12-10",
-      "full_text": "중국에서 휴머노이드 로봇의 가치를 계산할 때, 지원 인력의 가치까지 고려해야한다는 주장이 제시됐다.9일 중국 IT 언론 IT베어에 따르면 림엑스다이나믹스(LIMX DYNAMICS, 逐际动力)가 '로봇 순가치(RNV)' 개념을 제안했다. 이날 림엑스다이나믹스가 개최한 림엑스데이(LIMX DAY)에서 창업자인 장웨이(张巍)가 로봇의 성능과 가치에 대해 언급하면서 제시한 개념이다.RNV 계산 방식은, 각 직무의 작업 시간에 해당 직무의 시급을 곱해 모두 더한 뒤, 로봇 지원 인력의 투입 시간에 인건비 시급을 곱한 값을 빼는 방식이다.로봇",
-      "summary_kind": "truncation"
-    },
-    "tags": [
-      "#Humanoid"
-    ],
-    "score": 9.247,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 2.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 2.0,
-      "recency": 2.24737443297371,
       "has_code": 0.0,
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
@@ -5756,44 +5473,6 @@
     "priority": "save_for_later"
   },
   {
-    "id": "news:4ddcad5b9cfb",
-    "source": "news",
-    "title": "How this AI coach teaches you to drive better",
-    "url": "https://www.youtube.com/shorts/xZJvWMOTooI",
-    "summary": "Can an AI coach novice drivers to better performance on the track? That question is at the heart of Tiffany Chen’s work at Toyota Research Institute. She and her team have been exploring how AI can be used to monitor and analyze a novice racetrack driver’s lap times and to offer specific, actionable coaching to improve performance.",
-    "published": "2026-12-09T19:40:40+00:00",
-    "updated": "2026-12-09T19:40:40+00:00",
-    "authors": [
-      "Toyota Research Institute"
-    ],
-    "extra": {
-      "feed": "Toyota Research Institute (YouTube)",
-      "trusted": true,
-      "thumbnail": "https://i1.ytimg.com/vi/xZJvWMOTooI/hqdefault.jpg",
-      "first_seen": "2026-12-10",
-      "full_text": "Can an AI coach novice drivers to better performance on the track? That question is at the heart of Tiffany Chen’s work at Toyota Research Institute. She and her team have been exploring how AI can be used to monitor and analyze a novice racetrack driver’s lap times and to offer specific, actionable coaching to improve performance. In just one minute, Chen explains how her team’s system works and offers feedback. She also explains how the technology could someday be used to teach teenage drivers just beginning their driving journeys.",
-      "summary_kind": "truncation"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 7.238,
-    "score_breakdown": {
-      "title_keyword": 0.0,
-      "abstract_keyword": 0.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.238187924094742,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 5.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
     "id": "news:280587dc7fef",
     "source": "news",
     "title": "Interview with Wells Fargo’s John Huber: ‘We need to distinguish between technological progress and commercial readiness’",
@@ -6073,42 +5752,6 @@
       "research_interest_title": 0.0,
       "research_interest_abstract": 0.0,
       "recency": 2.63140965234623,
-      "has_code": 0.0,
-      "github_stars_log": 0.0,
-      "github_forks_log": 0.0,
-      "real_robot": 0.0,
-      "trusted_feed": 0.0,
-      "demote": -0.0
-    },
-    "priority": "save_for_later"
-  },
-  {
-    "id": "news:ccd611c6e625",
-    "source": "news",
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-    "published": "2026-12-09T21:17:22+00:00",
-    "updated": "2026-12-09T21:17:22+00:00",
-    "authors": [
-      "Tim Fernholz"
-    ],
-    "extra": {
-      "feed": "TechCrunch — Robotics",
-      "first_seen": "2026-12-10",
-      "full_text": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "summary_kind": "truncation"
-    },
-    "tags": [
-      "#Other"
-    ],
-    "score": 5.253,
-    "score_breakdown": {
-      "title_keyword": 3.0,
-      "abstract_keyword": 0.0,
-      "research_interest_title": 0.0,
-      "research_interest_abstract": 0.0,
-      "recency": 2.252577813576389,
       "has_code": 0.0,
       "github_stars_log": 0.0,
       "github_forks_log": 0.0,
